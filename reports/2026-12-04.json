@@ -1,0 +1,182 @@
+{
+  "doc_token": "FLMdd6MskoAyY9xbkU7c2lHgnYf",
+  "doc_url": "https://my.feishu.cn/docx/FLMdd6MskoAyY9xbkU7c2lHgnYf",
+  "items": [
+    {
+      "id": "elementalsouls/Claude-BugHunter",
+      "owner": "elementalsouls",
+      "name": "Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 34427,
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "one_liner": "Claude-BugHunter 是面向授权安全测试的 Claude Code 技能与命令套件。",
+      "detail_md": "**解决什么问题**  \n它将分散的漏洞研究方法、报告经验与测试流程整合起来，减少泛化建议、验证不足、证据泄露和项目管理零散等问题。\n\n**核心功能**  \n提供覆盖范围确认、侦察、漏洞测试、验证、证据整理和报告的六阶段流程；51 项技能可按关键词自动加载，并配有 15 个斜杠命令及 `cbh` 命令行工具。\n\n**技术亮点**  \n按漏洞类型组织技能，结合公开披露报告整理检测模式；以七问验证关卡筛除不合格发现，并支持 Burp MCP、证据脱敏和多平台报告模板。\n\n**适合谁用**  \n适合在自有资产、明确授权的漏洞赏金范围、签约渗透测试或 CTF 环境中工作的研究人员和红队；不适用于未授权第三方测试。",
+      "degraded": false
+    },
+    {
+      "id": "obra/superpowers",
+      "owner": "obra",
+      "name": "superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 332246,
+      "description": "An agentic skills framework & software development methodology that works.",
+      "one_liner": "Superpowers：为编码智能体提供结构化开发方法论。",
+      "detail_md": "**解决什么问题**  \n它针对编码智能体收到需求后便直接写代码、需求理解不足、计划不清和缺少验证的问题，引导智能体先厘清目标，再按可审查的步骤推进开发。\n\n**核心功能**  \n提供可组合的技能，覆盖需求梳理与设计、隔离工作区、实现计划、测试驱动开发、分任务执行、代码审查及分支收尾；执行方式可选择逐任务委派子智能体，或在当前会话中顺序执行计划。\n\n**技术亮点**  \n以 `using-superpowers` 引导智能体检查并使用相关技能；采用 RED-GREEN-REFACTOR 测试循环，并通过计划、审查和验证降低偏离需求的风险。项目支持多种编码智能体平台，技能可组合使用。\n\n**适合谁用**  \n适合使用 AI 编码智能体开发软件、希望把自然语言需求转为经过设计、规划、测试和审查的实现流程的个人与团队；尤其适合需要分解多步骤任务、保持执行有据可查的开发工作。",
+      "degraded": false
+    },
+    {
+      "id": "HKUDS/CLI-Anything",
+      "owner": "HKUDS",
+      "name": "CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 70527,
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "one_liner": "把各类软件转化为 AI Agent 可直接调用的结构化 CLI。",
+      "detail_md": "**解决什么问题**  \nAI Agent 难以稳定操作专业软件，GUI 自动化易受界面变化影响，零散 API 又难以覆盖软件能力。CLI-Anything 通过生成命令行接口，让 Agent 操作真实软件后端，而非依赖截图点击或重造软件功能。\n\n**核心功能**  \n通过七阶段流水线分析软件源码、设计并实现 CLI、规划和编写测试及生成文档；生成的命令支持脚本调用、交互式 REPL 和 `--json` 结构化输出，也可安装到 PATH 使用。\n\n**技术亮点**  \n直接集成真实应用后端，以实际软件生成或处理项目文件；统一 REPL 交互体验，并提供撤销/重做、单元测试、真实后端端到端测试和 CLI 子进程验证。\n\n**适合谁用**  \n适合希望让 Agent 自动化创作、开发、办公、数据分析或科研流程的开发者与团队，也适合为已有软件或 Web API 构建 Agent 可发现、可安装、可调用工具的贡献者。",
+      "degraded": false
+    },
+    {
+      "id": "jingyaogong/minimind",
+      "owner": "jingyaogong",
+      "name": "minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "stars": 75272,
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "one_liner": "MiniMind：从零训练与理解轻量大语言模型的开源项目。",
+      "detail_md": "**解决什么问题**  \n大型语言模型训练和底层实现不易由个人上手，MiniMind 提供低成本、可复现的学习与实践路径，让开发者能够从零训练小型语言模型，而不只是在现有模型上微调。\n\n**核心功能**  \n项目涵盖 Dense 与 MoE 模型、分词器及训练数据，并提供预训练、监督微调、LoRA、DPO、PPO、GRPO、工具调用、Agent 强化学习和蒸馏流程；还支持评测、聊天 Web 界面及兼容 OpenAI API 的服务。\n\n**技术亮点**  \n核心算法以 PyTorch 原生实现，减少对第三方高层封装的依赖；主线模型对齐 Qwen3 生态，支持单机单卡、多卡训练，并提供轻量模型与快速复现数据。\n\n**适合谁用**  \n适合想学习 Transformer 与大模型训练流程的初学者、研究者和开发者，也适合希望在个人 GPU 上复现实验、修改训练数据或探索模型算法的人。",
+      "degraded": false
+    },
+    {
+      "id": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "stars": 21365,
+      "description": "Cursor plugin specification and official plugins",
+      "one_liner": "pstack：面向软件开发代理的工程工作流插件。",
+      "detail_md": "**解决什么问题**  \n它帮助代理把宽泛的开发目标转成有步骤、可检查的任务，减少盲目改代码和未经验证就宣告完成的情况。\n\n**核心功能**  \n`/poteto-mode` 会按目标选择预设 playbook，并在任务需要时调用专项技能；技能涵盖代码理解、设计、并行协作、测试验证、审查与进度汇报。它也支持长时间运行、PR 队列自动化，以及 Slack 问题报告的分流和复现修复流程。\n\n**技术亮点**  \n项目以工程原则约束执行过程，强调最小改动、根因修复和可验证结果；复杂工作可拆分并行处理，交付前通过独立验证或实际运行提供证据。\n\n**适合谁用**  \n适合希望借助 AI 代理处理日常开发、复杂改造、代码审查或跨阶段任务的工程师与团队，尤其适合重视过程可追踪、结果可复核的场景。",
+      "degraded": false
+    },
+    {
+      "id": "firecrawl/firecrawl",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": 216234,
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "one_liner": "将网页内容转化为适合 AI 使用的数据接口。",
+      "detail_md": "**解决什么问题**  \n网页和文档内容分散、格式不统一，难以直接用于搜索、分析或 AI 应用；Firecrawl 提供统一方式获取网页内容，并输出便于处理的结果。\n\n**核心功能**  \n支持网页搜索并获取结果页面内容、抓取单页或整站、发现网站 URL，以及批量抓取；可将内容转换为 Markdown、HTML、截图或结构化 JSON，也能解析 PDF、DOCX 等文档。\n\n**技术亮点**  \n提供 API 和 Python、Node.js 等 SDK，并支持异步操作；可连接 AI Agent 或 MCP 客户端。项目介绍还强调对动态网页、代理、限速及页面交互的处理，并提供开源版本和托管服务。\n\n**适合谁用**  \n适合需要构建 AI Agent、搜索与研究工具、网页数据采集或内容处理流程的开发者和团队；使用时应遵守目标网站政策，项目默认遵循 robots.txt。",
+      "degraded": false
+    },
+    {
+      "id": "nginx/nginx",
+      "owner": "nginx",
+      "name": "nginx",
+      "url": "https://github.com/nginx/nginx",
+      "stars": 34351,
+      "description": "The official NGINX Open Source repository.",
+      "one_liner": "NGINX 是高性能的 Web 服务器与流量代理平台。",
+      "detail_md": "**解决什么问题**  \n为网站和服务提供高效的请求处理与流量分发，支持静态内容服务、反向代理、负载均衡、API 网关及内容缓存，帮助应对并发访问。\n\n**核心功能**  \n可代理 HTTP、邮件及 TCP/UDP 流量；支持 TLS、限流和缓存，并通过配置指令定制行为。功能以模块扩展，模块可静态编译或动态加载。\n\n**技术亮点**  \n采用主进程管理配置和工作进程处理请求的多进程架构，工作进程数量可按配置或 CPU 核心数调整；项目以模块化方式组织，并可通过构建选项选择模块、生成构建文件。\n\n**适合谁用**  \n适合需要托管网站、搭建反向代理或负载均衡、管理 API 流量及缓存内容的运维人员和开发者；也适合希望按需编译模块、构建或扩展服务器能力的团队。",
+      "degraded": false
+    },
+    {
+      "id": "openvinotoolkit/openvino",
+      "owner": "openvinotoolkit",
+      "name": "openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "stars": 13739,
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "one_liner": "OpenVINO：面向多种硬件优化与部署 AI 推理的开源工具套件。",
+      "detail_md": "**解决什么问题**  \n帮助开发者将 AI 模型用于本地推理或服务化部署，并在不同硬件上灵活运行。\n\n**核心功能**  \n支持加载或转换模型、运行推理、模型压缩与优化；还提供面向生成式 AI 的 GenAI 库、模型服务组件及学习示例。\n\n**技术亮点**  \n提供 C、C++、Python 等接口，支持 Linux、Windows 和 macOS；可自动发现设备，并通过模型压缩、缓存编译模型等方式优化部署与启动体验。\n\n**适合谁用**  \n适合需要集成模型推理、优化边缘或云端部署的 AI 应用开发者，也适合希望学习和试验 OpenVINO 的使用者。",
+      "degraded": false
+    },
+    {
+      "id": "cathrynlavery/diagram-design",
+      "owner": "cathrynlavery",
+      "name": "diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "stars": 78558,
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "one_liner": "面向智能代理的品牌化图表设计技能。",
+      "detail_md": "**解决什么问题**  \n帮助你摆脱通用、难以融入品牌的图表，以及手动画图耗时的问题；当内容更适合用文字或表格表达时，也建议不必绘图。\n\n**核心功能**  \n可生成架构图、流程图、时序图、状态机、数据模型及多种图表，并将 draw.io、Mermaid、Excalidraw 内容重新绘制为目标格式、尺寸和细节等级的图；还可从网站提取品牌色与字体，或使用品牌配置文件。\n\n**技术亮点**  \n输出默认为离线可打开的自包含 HTML 与内嵌 SVG；采用语义模式与视觉布局分离的设计，支持可选动效、无障碍标注和品牌化样式，并以复杂度预算、4px 网格及导入保真记录约束图表质量。\n\n**适合谁用**  \n适合使用 Claude Code、Codex、Factory Droid、Pi 等兼容智能代理的设计师、开发者与技术团队，用于制作文档、演示或网站图表；也适合需要把现有图表整理成统一品牌样式的人。",
+      "degraded": false
+    },
+    {
+      "id": "mvanhorn/last30days-skill",
+      "owner": "mvanhorn",
+      "name": "last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars": 80210,
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "one_liner": "面向 AI 智能体的近 30 天多源社区研究工具。",
+      "detail_md": "**解决什么问题**  \n社交平台、社区讨论、新闻与预测市场彼此分散，传统搜索难以汇总近期真实讨论；本项目连接这些来源，帮助你快速了解某个主题近期发生了什么、哪些内容值得关注。\n\n**核心功能**  \n可研究人物、公司、产品、技术或事件，并行搜索 Reddit、X、YouTube、Hacker News、GitHub、Polymarket 等来源；结果按互动度、相关性和新鲜度评分，合并跨平台的同一事件，再生成带来源引用的简报。还支持趋势发现、主题比较、招聘信号分析、历史研究检索及定期监控。\n\n**技术亮点**  \n研究流程会先识别相关账号、仓库和社区，再并行检索、评分与聚类；可输出 Markdown、HTML 或结构化 JSON，并提供 Skill、插件及 MCP 等集成形式，适配多种 AI 智能体宿主。\n\n**适合谁用**  \n适合需要快速了解行业与社区动态、准备会议或销售沟通、比较工具、发现新趋势，或依据近期资料开展内容与产品研究的人；也适合希望把研究结果接入智能体、脚本或定期工作流的开发者。",
+      "degraded": false
+    },
+    {
+      "id": "google-labs-code/stitch-skills",
+      "owner": "google-labs-code",
+      "name": "stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "stars": 16109,
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "one_liner": "面向 Stitch 的 AI 设计与开发技能库。",
+      "detail_md": "**解决什么问题**  \n将模糊的界面想法转化为结构化提示与设计文档，并支持把 Stitch 设计衔接到多页面网站、React 组件和演示视频制作，减少从设计到实现的重复工作。\n\n**核心功能**  \n包含提示词优化、从 Stitch 项目提取设计规范并生成 `DESIGN.md`、生成多页面网站、转换 React 组件、集成 shadcn/ui，以及制作 Remotion 界面漫游视频等技能。\n\n**技术亮点**  \n技能遵循 Agent Skills 开放标准，可供多种编码代理使用；通过 Stitch MCP 获取屏幕和设计资料，并以语义化设计说明辅助后续生成。React 转换技能还强调模块化、TypeScript 类型约束与自动验证。\n\n**适合谁用**  \n适合使用 Stitch 设计界面的设计师与开发者，以及希望借助 AI 编码代理优化提示、复用设计规范、构建 React 应用或展示产品流程的团队；相关技能可通过 `skills` CLI 安装。",
+      "degraded": false
+    },
+    {
+      "id": "mjmirza/app-store-compliance",
+      "owner": "mjmirza",
+      "name": "app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "stars": 10948,
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "one_liner": "面向应用商店提交前检查与合规准备的指南和扫描工具。",
+      "detail_md": "**解决什么问题**  \n帮助你在提交 iOS 或 Android 应用前发现可能导致 Apple App Store 或 Google Play 拒审的问题，减少遗漏修复、反复提交的时间；扫描结果不代表审核通过。\n\n**核心功能**  \n本地扫描项目中的权限、隐私声明、依赖、构建配置、占位内容及支付相关风险，并给出分级发现和修复建议；提供预提交清单、拒审模式与申诉指南，也可将检查接入 AI 编程工具，在提交命令前运行。演示账号、线上后端和真实运行时数据等无法仅靠扫描确认，需人工核验。\n\n**技术亮点**  \n规则以机器可读的拒审模式数据驱动扫描，并结合本地 Bash 守卫与 AI 工具钩子；规则新鲜度会在报告中说明。扫描只检查其可见范围，人工核验结果可记录在 `.app-review-readiness.json`；守卫默认不联网，也不修改应用文件。\n\n**适合谁用**  \n适合准备发布或更新 iOS、Android 应用的开发者与团队，也适合不写代码、希望按清单逐项检查的提交者；已遭拒审者可用拒审模式和申诉指南定位改进方向。",
+      "degraded": false
+    },
+    {
+      "id": "Tracer-Cloud/opensre",
+      "owner": "Tracer-Cloud",
+      "name": "opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "stars": 18016,
+      "description": "The open-source agent for CI/CD reliability.",
+      "one_liner": "OpenSRE：面向 CI/CD 可靠性的开源 AI 运维代理。",
+      "detail_md": "**解决什么问题**  \nCI 失败时，报错往往只说明“哪里失败”，却没有解释原因或修复方法；OpenSRE 自动调查故障，帮助团队减少反复重跑和人工排查。 \n\n**核心功能**  \n分析 CI 可靠性、排查失败检查并推送修复供审查；也可调查生产事件，结合日志、指标、追踪与部署记录验证假设，并将结果发送到 Slack 等消息平台。 \n\n**技术亮点**  \n提供交互式命令行、无交互 CLI、Python 与 HTTP API；可连接 60 多种工具和服务，支持自托管及多种 LLM，并可在调用外部模型前遮蔽敏感标识符。 \n\n**适合谁用**  \n适合维护 CI/CD、云基础设施或生产服务的工程团队，尤其是希望自主管理部署与模型、缩短故障调查时间并让修复过程可审查的团队。",
+      "degraded": false
+    },
+    {
+      "id": "toeverything/AFFiNE",
+      "owner": "toeverything",
+      "name": "AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "stars": 82135,
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "one_liner": "AFFiNE 是融合文档、白板与数据库的开源工作空间。",
+      "detail_md": "**解决什么问题**  \n它将写作、绘图、规划和协作放在同一工作空间，减少在不同工具间切换；项目也强调数据自主，面向不希望受供应商锁定的个人与团队。\n\n**核心功能**  \n支持文档编辑、白板绘制、数据库与任务规划，并提供 AI 辅助写作、绘图和计划；可实时协作，也可自行部署。\n\n**技术亮点**  \nBlockSuite 以区块构建文档和白板内容；AFFiNE 采用 local-first 与 CRDT，在本地保存数据并支持多端实时同步。\n\n**适合谁用**  \n适合希望整合笔记、知识管理、任务规划和视觉协作的个人与团队，尤其重视数据掌控、实时协作或自托管的用户。",
+      "degraded": false
+    },
+    {
+      "id": "XiaoYouChR/Ghost-Downloader-3",
+      "owner": "XiaoYouChR",
+      "name": "Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "stars": 24248,
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "one_liner": "跨平台下载管理器，整合多种协议与媒体资源获取能力。",
+      "detail_md": "**解决什么问题**  \n面对下载协议分散、媒体链接难以提取、网络状况不佳时下载效率不稳定等情况，Ghost Downloader 将常见下载任务集中管理，并支持在下载过程中调整链接、请求头或代理而保留进度。\n\n**核心功能**  \n支持 HTTP、磁力/BT、FTP、M3U8、MPEG-DASH、eD2k，以及 YouTube、Bilibili、GitHub 和 HuggingFace 下载；可选画质、字幕、片段或播放列表。浏览器扩展可列出页面媒体并交由桌面端接管；另提供兼容 `aria2` 的 RPC API 和 `ghd` 命令行工具。\n\n**技术亮点**  \n智能分块无需合并文件，并可自动适配带宽；使用真实浏览器 TLS 指纹。项目提供 Windows、macOS、Linux、Android 版本，Android 支持直播录制与后台下载，并设有逐步开放的功能包插件体系。\n\n**适合谁用**  \n适合需要在多个平台集中处理多种下载任务的人，包括下载网页媒体、视频、种子或远程仓库资源的用户；也适合希望通过浏览器扩展、命令行或第三方工具管理任务的用户。",
+      "degraded": false
+    },
+    {
+      "id": "zhouxiaoka/autoclip",
+      "owner": "zhouxiaoka",
+      "name": "autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "stars": 21556,
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "one_liner": "AutoClip：用 AI 自动识别视频高光并生成切片与合集。",
+      "detail_md": "**解决什么问题**  \n长视频内容往往需要人工筛选、定位精彩段落并剪辑整理。AutoClip 支持从 YouTube、B站获取视频或上传本地文件，再自动分析内容、识别话题时间区间并生成高光片段，减少手动处理工作。\n\n**核心功能**  \n支持视频下载与本地上传、AI提取大纲和关键时间点、片段精彩度评分与标题生成，并可推荐合集；用户还能编辑片段信息、手动创建和排序合集，以及下载导出结果。处理期间可查看任务状态和实时进度。\n\n**技术亮点**  \n采用 React 与 FastAPI 前后端分离架构，使用通义千问进行内容分析，Celery 与 Redis 承担异步任务处理和状态管理，并通过 WebSocket 推送进度；视频处理使用 yt-dlp 等工具，前端基于 TypeScript、Ant Design 构建。\n\n**适合谁用**  \n适合需要从长视频中整理精华内容的创作者、视频编辑者及内容运营人员，也适合希望管理多个视频项目、批量制作主题合集的用户。项目支持本地文件和网络视频来源，并提供 Web 界面进行项目与结果管理。",
+      "degraded": false
+    }
+  ]
+}
