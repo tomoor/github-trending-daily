@@ -1,0 +1,160 @@
+{
+  "doc_token": "LExqdL3CLoLFxsx3BrfccB2bnlb",
+  "doc_url": "https://my.feishu.cn/docx/LExqdL3CLoLFxsx3BrfccB2bnlb",
+  "items": [
+    {
+      "id": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "stars": 31768,
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "one_liner": "Infisical 是一体化开源安全平台，帮助团队集中管理密钥、证书与基础设施访问。",
+      "detail_md": "**解决什么问题**  \n应用密钥、凭据和基础设施访问分散在代码、流水线与云服务中，难以追踪、轮换和管控；Infisical 将这些安全工作流集中到一个平台。\n\n**核心功能**  \n集中存储、交付、轮换和扫描密钥；签发与续期证书；管理加密密钥和特权访问；通过代理为 AI 智能体提供 API 访问而不暴露真实凭据，并记录操作审计。\n\n**技术亮点**  \n支持云端使用或自行部署；提供 CLI、API、SDK 与外部服务集成。Go 后端正在与现有 Node.js 后端并行演进，共用数据存储等基础设施。\n\n**适合谁用**  \n适合需要保护应用凭据、管理证书与密钥、治理服务器或数据库访问，以及安全运行 AI 智能体的开发、基础设施和安全团队。",
+      "degraded": false
+    },
+    {
+      "id": "jundot/omlx",
+      "owner": "jundot",
+      "name": "omlx",
+      "url": "https://github.com/jundot/omlx",
+      "stars": 24384,
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "one_liner": "oMLX：面向 Apple Silicon 的本地 AI 模型推理服务",
+      "detail_md": "**解决什么问题**  \noMLX 让你在 Mac 上部署和管理本地大语言模型，兼顾推理效率与使用便利；可通过内存管理和分层 KV 缓存，减少频繁加载模型及重复处理上下文的开销。\n\n**核心功能**  \n支持 LLM、视觉语言模型、OCR、嵌入与重排序模型；提供 OpenAI 和 Anthropic API、流式生成、工具调用与结构化输出。你可以用 Web 管理后台或 macOS 菜单栏应用管理服务，也能通过 CLI 配置模型、缓存和并发请求。\n\n**技术亮点**  \n`EnginePool` 管理多模型加载与驱逐，`Scheduler` 支持连续批处理；缓存栈包含基于块的 KV 缓存、内存热缓存和 SSD 冷缓存。项目针对 Apple Silicon 与 Metal 提供原生自定义内核。\n\n**适合谁用**  \n适合希望在 Apple Silicon Mac 上运行本地模型、构建兼容 OpenAI 或 Anthropic 接口的应用，或通过管理界面和菜单栏控制推理服务的开发者与个人用户。项目要求 Apple Silicon、macOS 15.0+ 和 Python 3.11–3.13。",
+      "degraded": false
+    },
+    {
+      "id": "unslothai/unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars": 81069,
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "one_liner": "Unsloth Studio：面向本地模型的聊天与管理工作台。",
+      "detail_md": "**解决什么问题**  \n帮助你在同一工作台中与模型对话、管理长聊天，并配置运行相关选项，减少分散处理聊天、模型和设置的负担。\n\n**核心功能**  \n支持聊天记录导入与导出、长对话自动压缩、生成时滚动、网页搜索与 HTML 页面展示；还可查看模型回复信息、生成速度和 token 数。\n\n**技术亮点**  \n提供多语言界面及缺失翻译回退；可更新模型运行引擎，并支持配置 HTML 页面访问网络，以及浏览器标签页关闭后的任务运行行为。\n\n**适合谁用**  \n适合希望在 Unsloth Studio 中运行模型、管理对话和调整工作区设置的用户；具体模型支持范围、部署要求和完整项目定位，现有材料无法确认。",
+      "degraded": false
+    },
+    {
+      "id": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars": 340224,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "one_liner": "面向 AI 编程代理的模块化技能集，帮助你更清晰、更可靠地完成开发工作。",
+      "detail_md": "**解决什么问题**  \nAI 代理可能误解需求、不了解项目术语、产出缺乏验证，或让代码结构日渐复杂。本项目将软件工程实践整理成可组合的技能，帮助代理和你对齐目标、建立反馈闭环并持续改善代码库。\n\n**核心功能**  \n工程技能覆盖需求澄清、领域术语与决策记录、规格和任务拆分、实现、TDD、调试、代码审查及架构改进；`ask-matt` 根据情境引导你选择技能或工作流。另有生产力技能，以及用于配置 issue tracker、标签和文档布局的项目初始化技能。\n\n**技术亮点**  \n技能以 `SKILL.md` 为入口，按工程、生产力等目录组织，并区分用户调用与模型调用；Claude Code 插件发布工程和生产力两类成熟技能。工作流强调小步实现、红绿重构、共享领域语言，以及在阶段边界管理上下文；项目也提供公开测试中的 beta 技能。\n\n**适合谁用**  \n使用 Claude Code、Codex、GitHub Copilot 或其他编码代理的开发者与团队，尤其适合希望规范需求到交付流程、提高测试与审查质量，并让代理更理解项目约定的人。",
+      "degraded": false
+    },
+    {
+      "id": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "stars": 91232,
+      "description": "Bitcoin Core integration/staging tree",
+      "one_liner": "Bitcoin Core 是比特币网络的节点软件，提供验证、钱包与图形界面功能。",
+      "detail_md": "**解决什么问题**  \n它连接比特币点对点网络，下载并完整验证区块与交易，帮助用户独立核验网络数据，而不只依赖第三方提供的结果。\n\n**核心功能**  \n项目包含节点程序、可选构建的钱包和图形界面；也提供 RPC 接口供其他程序调用，可用 `bitcoin-cli` 或 `bitcoin rpc` 发起请求。钱包描述符支持表达密钥派生路径、多签脚本及收款和找零地址规则。\n\n**技术亮点**  \n以完整验证为核心，提供单元测试、Python 回归与集成测试，并通过持续集成在 Windows、Linux 和 macOS 上测试；RPC 能识别 JSON-RPC 2.0 请求。私钥可用于描述符，但 RPC 也能控制钱包并花费资金，因此应谨慎配置和保护。\n\n**适合谁用**  \n适合希望运行比特币节点、验证区块与交易的用户，也适合需要钱包、图形界面或通过 RPC 集成节点的开发者；参与开发者可按项目流程提交补丁，并为改动编写测试。",
+      "degraded": false
+    },
+    {
+      "id": "Niko1221/Strata",
+      "owner": "Niko1221",
+      "name": "Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "stars": 51737,
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "one_liner": "Strata：让大型本地 AI 模型在个人电脑上运行。",
+      "detail_md": "**解决什么问题**  \n大型 MoE 模型常受显存容量限制；Strata 将模型运行任务分配到显存、系统内存和 SSD，降低单张消费级显卡运行模型的门槛。\n\n**核心功能**  \n支持本地聊天、编程和图片处理，可连接兼容 OpenAI、Anthropic API 的工具；提供桌面应用、命令行与 HTTP 服务，并支持多种模型和量化版本。\n\n**技术亮点**  \n采用分层执行与 MoE 专家缓存，在 VRAM、RAM、SSD 间调度模型数据；启用 `--vram-elastic` 后，还可按需缩放专家缓存，为其他程序腾出显存。\n\n**适合谁用**  \n希望在自有电脑上运行大模型、重视本地使用，或想将本地模型接入编程与 AI 工具的人；具体可运行的模型取决于硬件内存和兼容性。",
+      "degraded": false
+    },
+    {
+      "id": "ggml-org/llama.cpp",
+      "owner": "ggml-org",
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "stars": 137505,
+      "description": "LLM inference in C/C++",
+      "one_liner": "llama.cpp：面向多种硬件的本地与云端大模型推理项目。",
+      "detail_md": "**解决什么问题**  \n让大型语言模型及多模态模型能够以较少配置，在多种硬件上进行高性能推理，支持本地运行或云端部署。\n\n**核心功能**  \n提供命令行工具和 HTTP 服务，可进行文本生成、对话、工具调用及多模态交互；服务端支持单模型推理，也可通过路由模式管理多个推理实例。GBNF 文法可约束输出格式，例如生成符合要求的 JSON。\n\n**技术亮点**  \n核心以 C/C++ 实现，并构建于 ggml 张量库之上；提供可配置的推理服务和批处理机制，支持多个并行请求共同执行解码。项目还提供适用于命令行、补全工具和服务端的语法约束能力。\n\n**适合谁用**  \n适合希望在自己的设备上运行模型、集成推理 API，或构建聊天与多模态应用的开发者和团队；可按需使用 CLI、服务端接口或项目提供的聊天界面。",
+      "degraded": false
+    },
+    {
+      "id": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "stars": 21836,
+      "description": "Cursor plugin specification and official plugins",
+      "one_liner": "面向 AI 编程代理的工程工作流插件。",
+      "detail_md": "**解决什么问题**  \n帮助你把开发目标转化为可执行、可验证的步骤，避免任务路由不清、未经验证就宣告完成，以及长时间自动运行缺少审计依据。\n\n**核心功能**  \n以 `/poteto-mode` 为统一入口，根据目标匹配 23 种 playbook，并按任务调用其他技能；覆盖问题调查、缺陷修复、功能开发、重构、设计评审、验证交付和自主运行。\n\n**技术亮点**  \n通过原则索引和 playbook 统一任务流程；强调可通过或失败的完成条件、真实产物验证及隔离工作区。长任务可配合 `/loop`、决策日志与验证流程，便于持续执行和事后审查。\n\n**适合谁用**  \n适合使用 Cursor、希望借助 AI 代理处理日常开发任务的工程师和团队；尤其适用于需要分阶段验证的复杂改动、并行 PR、迁移任务，或希望在离线期间运行并审查工作的场景。",
+      "degraded": false
+    },
+    {
+      "id": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 17925,
+      "description": "The Open Standard for Generative UI",
+      "one_liner": "OpenUI：面向流式生成界面的全栈框架。",
+      "detail_md": "**解决什么问题**  \n让模型生成的界面不再依赖冗长 JSON，也避免必须等完整输出后才能解析渲染；通过受控组件和渐进式渲染，提升生成效率与用户等待体验。\n\n**核心功能**  \n提供 OpenUI Lang、组件库、提示词生成和流式解析渲染；支持聊天界面、仪表盘、表单、表格等应用，并可连接工具实现数据查询、状态更新和用户交互。\n\n**技术亮点**  \n语言采用紧凑、逐行的声明式语法，输出可边生成边解析；组件库约束模型可生成的界面，解析器验证结构并处理部分输出。README 报告其相较 JSON 最多可减少 67% token；核心解析与提示词能力也提供框架无关实现。\n\n**适合谁用**  \n适合希望在 React、Vue 或 Svelte 应用中构建 AI 助手、交互式产品界面、数据仪表盘或工具驱动工作流的开发者；可选用预制聊天 UI，也可组合底层解析、渲染与集成包。",
+      "degraded": false
+    },
+    {
+      "id": "Alishahryar1/free-claude-code",
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "stars": 77044,
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "one_liner": "面向编程代理的多模型统一接入代理。",
+      "detail_md": "**解决什么问题**  \n不同编程代理和模型服务的接口、配置各异，切换模型或服务商也可能中断开发流程。Free Claude Code（FCC）提供统一代理，让支持的编程代理连接多家模型服务，并兼容多种 API。\n\n**核心功能**  \n支持 Claude Code、Codex、VS Code Chat 等编程代理；可配置多家云端及本地服务商，并通过 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 和 Gemini 接口调用模型。还提供自动重试、限流、并发控制、模型与服务商回退，以及 Discord、Telegram 消息交互。\n\n**技术亮点**  \n保留原生流式响应、工具调用和交错思考；支持本地模型服务发现，并可选通过 RTK、Headroom 降低 token 用量。项目以 Python 3.14 构建，使用 uv 管理环境，提供 Ruff、ty 和 pytest 质量检查。\n\n**适合谁用**  \n适合使用 Claude Code、Codex、IDE 助手或终端编程代理，想统一管理模型与服务商、连接本地模型，或从手机通过 Discord、Telegram 发起编程任务的开发者。",
+      "degraded": false
+    },
+    {
+      "id": "figma/mcp-server-guide",
+      "owner": "figma",
+      "name": "mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "stars": 2334,
+      "description": "A guide on how to use the Figma MCP server",
+      "one_liner": "Figma MCP Server Guide：帮助 AI 将 Figma 设计转化为代码。",
+      "detail_md": "**解决什么问题**  \n它为 AI 助手提供 Figma 设计上下文，减少从视觉稿实现界面时对布局、样式和设计意图的猜测；也支持把 Make 原型中的资源和项目上下文带入代码实现。\n\n**核心功能**  \n连接后可用 `get_design_context` 获取设计结构，可用 `get_variable_defs` 提取变量与样式，并通过截图辅助视觉核对；AI 助手可依据这些信息生成或调整实现。项目还提供生成设计系统组件库、图表等工作流技能。\n\n**技术亮点**  \n通过 MCP 与支持 Streamable HTTP 的客户端连接远程 Figma 服务；Gemini CLI 扩展支持 OAuth 认证。工作流强调复用设计变量与现有组件、分步构建，并在每步后验证结构和截图。\n\n**适合谁用**  \n适合使用 AI 编码助手的设计师与开发者、需要将 Figma 稿落地到代码的产品团队，以及希望在 Figma 中构建设计系统或生成图表的团队。",
+      "degraded": false
+    },
+    {
+      "id": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars": 60879,
+      "description": "Chrome DevTools for coding agents",
+      "one_liner": "Chrome DevTools MCP：让 AI 助手通过 MCP 操控和分析 Chrome。",
+      "detail_md": "**解决什么问题**  \n它将浏览器自动化与 DevTools 调试能力接入 AI 客户端，帮助你检查页面、定位问题并分析性能，而不必只依赖手动操作。\n\n**核心功能**  \n支持页面导航与交互、控制台和网络请求检查、性能追踪及洞察分析；例如可拆解 LCP 阶段并检查相关资源请求。\n\n**技术亮点**  \n通过标准 MCP 提供与模型无关的接口；输出倾向语义化摘要，并以文件路径或资源 URI 引用大型结果，避免直接传送庞大数据。\n\n**适合谁用**  \n适合使用 MCP 客户端的开发者与 AI 编程助手，用于调试、浏览器自动化和性能诊断；访问文件或限制浏览器网络时，仍应结合操作系统沙箱，MCP 根目录和 URL 规则并非完整安全边界。",
+      "degraded": false
+    },
+    {
+      "id": "VoltAgent/awesome-design-md",
+      "owner": "VoltAgent",
+      "name": "awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "stars": 134402,
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "one_liner": "面向 AI 编程代理的设计规范文档精选集。",
+      "detail_md": "**解决什么问题**  \nAI 生成界面时，若缺少明确的视觉规范，容易出现风格不一致、细节偏差；项目以可直接使用的 `DESIGN.md`，为代理提供结构化设计参考，帮助生成更贴合目标风格的 UI。\n\n**核心功能**  \n收录来自开发者工具、AI、云基础设施、设计、金融等领域网站的设计系统；每份规范涵盖主题氛围、配色、字体、组件、布局、阴影、响应式行为及代理提示，并提供明暗主题预览页。使用时将所选 `DESIGN.md` 复制到项目根目录，再指示 AI 代理采用它。\n\n**技术亮点**  \n采用面向大语言模型的 Markdown 文本格式，无需 Figma 导出、JSON Schema 或专用解析工具；统一的九部分结构便于代理读取设计规则，配套 `preview.html` 与 `preview-dark.html` 可辅助核对视觉效果。\n\n**适合谁用**  \n适合使用 AI 编程代理或 Google Stitch 构建网页的开发者，以及希望快速借鉴成熟网站视觉风格的团队；可按项目需求挑选设计系统作为 UI 生成参考。",
+      "degraded": false
+    },
+    {
+      "id": "ArnasDon/wacrm",
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "stars": 3167,
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "one_liner": "可自托管、可定制的 WhatsApp CRM 模板。",
+      "detail_md": "**解决什么问题**  \n帮助团队集中管理 WhatsApp 客户沟通与销售流程，避免依赖按席位收费的 SaaS，并让你掌控代码、数据和部署。\n\n**核心功能**  \n提供多人共享收件箱、联系人与标签、销售看板、群发消息及无代码自动化；还支持 AI 回复助手、知识库、团队角色管理、实时仪表盘、REST API 和 MCP Server。\n\n**技术亮点**  \n基于 Next.js 16、React 19、TypeScript 与 Supabase，使用 PostgreSQL RLS 管理数据访问；AI 密钥加密存储，并具备 HMAC Webhook 验证等安全机制。\n\n**适合谁用**  \n适合希望自托管 WhatsApp CRM 的开发者、代理机构及企业团队，可从模板 fork 后定制品牌、功能与部署方式；个人也可单独使用。",
+      "degraded": false
+    }
+  ]
+}
