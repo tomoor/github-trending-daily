@@ -1,0 +1,138 @@
+{
+  "doc_token": "SfpmdBogvoyR5oxujhFcfoBHncc",
+  "doc_url": "https://my.feishu.cn/docx/SfpmdBogvoyR5oxujhFcfoBHncc",
+  "items": [
+    {
+      "id": "Niko1221/Strata",
+      "owner": "Niko1221",
+      "name": "Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "stars": 53249,
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "one_liner": "Strata：在消费级硬件上运行大型本地 AI 模型",
+      "detail_md": "**解决什么问题**  \n大型混合专家模型（MoE）通常受显存容量限制，难以在个人电脑上运行。Strata 通过分层调度 GPU 显存、系统内存与 SSD 中的模型专家，让本地推理能够适配不同硬件配置。\n\n**核心功能**  \n支持本地聊天、编程和图像处理，可运行多种模型与量化版本；提供桌面应用、命令行工具及兼容 OpenAI、Anthropic 的 API，也能连接常见编程助手。\n\n**技术亮点**  \n将常驻权重与专家缓存分配到 GPU、RAM 和 SSD；按提示处理与逐词生成采用不同执行路径。NVIDIA 服务器还可选择弹性调整专家缓存，释放或重新使用显存。\n\n**适合谁用**  \n希望在自己的电脑上运行 AI、重视本地使用，或想将模型接入现有编程工具和 API 工作流的人。可根据显存、内存和硬件平台选择安装方式及模型版本。",
+      "degraded": false
+    },
+    {
+      "id": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "stars": 91559,
+      "description": "Bitcoin Core integration/staging tree",
+      "one_liner": "Bitcoin Core 是连接比特币网络并验证区块与交易的软件。",
+      "detail_md": "**解决什么问题**  \n帮助用户接入比特币点对点网络，下载并完整验证区块和交易，运行自己的节点以参与网络。\n\n**核心功能**  \n提供节点软件 `bitcoind`、可选构建的钱包和图形界面；还包含 `bitcoin-cli` 等命令行工具，可通过 RPC 与节点交互。\n\n**技术亮点**  \n围绕安全关键软件开展测试与代码审查，提供单元测试、Python 回归和集成测试，并在 Windows、Linux、macOS 上进行持续集成。配置可通过 `bitcoin.conf`、运行时设置和命令行调整，命令行参数可覆盖配置文件选项。\n\n**适合谁用**  \n适合希望运行和验证比特币节点、使用相关钱包或图形界面的人，也适合参与软件开发、测试和代码审查的贡献者。",
+      "degraded": false
+    },
+    {
+      "id": "andrewyng/openworker",
+      "owner": "andrewyng",
+      "name": "openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "stars": 21222,
+      "description": "",
+      "one_liner": "OpenWorker 是面向工作任务的 AI 协作平台。",
+      "detail_md": "**解决什么问题**  \n它让 AI 同事在明确的任务、权限与协作流程中完成工作，减少代码修改、外部操作及团队任务中的越权和不可追溯风险。代码代理要求先理解项目、在独立 worktree 中修改并验证；团队角色则通过工作项和审查交接协作。\n\n**核心功能**  \n提供代码代理及设计、安全审查等团队角色，覆盖文件操作、Git、搜索、Shell 和待办管理；支持连接器访问配置与审批；还能压缩长会话历史、保留关键用户指令，并处理图片、PDF 和文本附件。\n\n**技术亮点**  \n通过工具目录组合代理能力；代码代理强调独立 worktree、测试验证和小步提交。会话压缩采用结构化摘要、机械保留用户消息及近期上下文；审批评测使用分层语料和决策矩阵，检查允许、询问、拒绝等判断。\n\n**适合谁用**  \n适合希望 AI 协助处理代码库、设计实现或安全检查，并需要保留人工审批、清晰任务边界和审查交接的个人与团队；代码代理要求提供项目文件夹，且强调未经明确授权不推送、不合并。",
+      "degraded": false
+    },
+    {
+      "id": "jundot/omlx",
+      "owner": "jundot",
+      "name": "omlx",
+      "url": "https://github.com/jundot/omlx",
+      "stars": 24671,
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "one_liner": "oMLX 是面向 Apple Silicon 的本地大语言模型推理服务器。",
+      "detail_md": "**解决什么问题**  \n它让你在 Mac 本地运行和管理多种模型，并通过兼容 OpenAI、Anthropic 的 API 接入应用；分层缓存可复用历史上下文，提升长对话及编码场景的实用性。\n\n**核心功能**  \n支持文本、视觉语言、OCR、嵌入和重排序模型；提供连续批处理、热内存与冷 SSD KV 缓存、多模型管理、模型固定与自动卸载，以及 Web 管理后台和 macOS 菜单栏应用。\n\n**技术亮点**  \n以 MLX 推理为基础，采用前缀共享和写时复制的分页 KV 缓存，并将冷缓存持久化到 SSD；连续批处理支持并发请求，内存管理则结合 LRU 驱逐、模型级 TTL 和进程内存限制。\n\n**适合谁用**  \n适合使用 Apple Silicon Mac、希望本地部署模型并通过标准 API 或管理界面使用模型的开发者与个人用户，也适合需要长上下文缓存、并发推理或在多种模型间切换的场景。",
+      "degraded": false
+    },
+    {
+      "id": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "stars": 32419,
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "one_liner": "Infisical 提供集中式安全管理平台，覆盖密钥、证书、密钥管理与 AI 代理访问控制。",
+      "detail_md": "**解决什么问题**  \n帮助组织集中管理不同安全需求下的资源与访问权限。证书管理在组织级提供统一工作区，并通过应用划分服务的证书与团队职责；Agent Vault 则通过代理转发 AI 代理的 API 调用，避免代理直接持有真实凭据。\n\n**核心功能**  \n涵盖密钥管理、X.509 证书签发与轮换、证书应用和审批流程、PAM、KMS、密钥扫描，以及 Agent Vault 的凭据代理能力。\n\n**技术亮点**  \n按产品选择组织级工作区或项目隔离；证书应用可分别配置成员、证书、告警、同步和审批策略。Agent Vault 通过出口代理注入凭据，并以限时会话令牌和访问包授权。\n\n**适合谁用**  \n适合需要统一治理凭据与证书的组织、负责证书生命周期的服务团队，以及希望限制 AI 代理凭据暴露并管理其外联访问的企业。",
+      "degraded": false
+    },
+    {
+      "id": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars": 61255,
+      "description": "Chrome DevTools for coding agents",
+      "one_liner": "Chrome DevTools MCP：让 AI 助手通过 MCP 操控 Chrome 并分析网页。",
+      "detail_md": "**解决什么问题**  \n它连接 AI 客户端与 Chrome DevTools，帮助开发者检查网页、调试问题和分析性能；输出兼顾机器可读的结构化数据与人类可读的摘要。\n\n**核心功能**  \n可自动化浏览器操作、检查页面与网络活动，并生成性能追踪摘要；也能分析 LCP 等性能洞察。可连接已运行的 Chrome，适用于无法启动新浏览器的环境。\n\n**技术亮点**  \n采用 MCP 标准以支持不同客户端；工具设计强调小而确定、可组合，并优先返回语义摘要。性能追踪通过 DevTools Trace Engine 相关格式化器生成结果。\n\n**适合谁用**  \n适合希望让 AI 助手参与网页自动化、调试和性能排查的开发者，也适合需要从 MCP 客户端连接 Chrome 的工作流。使用时应注意：远程调试端口会允许本机应用控制浏览器，应避免在端口开放时浏览敏感网站。",
+      "degraded": false
+    },
+    {
+      "id": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "stars": 124162,
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "one_liner": "VoiceStudio：本地运行的 AI 语音创作与制作工作室。",
+      "detail_md": "**解决什么问题**  \n帮助你在本机完成语音生成、转录、配音与长篇音频制作，减少对云端服务的依赖；应用将语音档案、项目和生成内容保存在本机。\n\n**核心功能**  \n支持参考音频克隆与语音设计、文本转语音、音频转录、多角色故事与有声书制作，以及视频配音、翻译和导出；故事编辑可为角色分配声音、逐行试听并生成整本音频。\n\n**技术亮点**  \n采用 React 桌面界面与 Python FastAPI 后端，提供可替换的 TTS/ASR 引擎及 GPU、CPU 资源管理；长篇音频可在客户端拼接，GPU 并发会依据可用显存控制。\n\n**适合谁用**  \n适合独立作者、播客与内容创作者、游戏及动画开发者，也适合需要制作多角色朗读、克隆声音、转录或视频配音的个人与团队。",
+      "degraded": false
+    },
+    {
+      "id": "RinDig/icm-architect",
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "stars": 6954,
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "one_liner": "icm-architect：将流程转化为可由 AI 执行、由人审阅的文件工作区。",
+      "detail_md": "**解决什么问题**  \n它针对依赖复杂编排代码、上下文混杂且状态不易追踪的重复知识工作，用文件夹层级和纯文本承载流程顺序、上下文范围与运行状态，让人能直接查看工作进展。\n\n**核心功能**  \n提供 Build 与 Restructure 两种模式：前者从流程描述提炼阶段、人为检查点及稳定配置，选择合适结构并生成工作区；后者盘点并分类既有文件，先提交迁移方案供批准，再迁移和验证。支持 Pipeline、Umbrella、Record library、Knowledge bundle、Context map 五种形式，并以 walk test 检查新工作区或重构结果能否仅凭文件完成定位、执行和汇报。\n\n**技术亮点**  \n它以文件系统代替专用编排框架：编号文件夹表达步骤顺序，`CONTEXT.md` 明确输入、处理、输出和人工检查，Markdown 与 YAML 承载可检查、可编辑的状态；分层加载只读取当前步骤所需内容，并区分跨运行复用的 Factory 与每次生成的 Product。\n\n**适合谁用**  \n适合希望把重复、顺序明确且需要人工审核的知识工作整理成 AI 可循序执行工作区的人，也适合需要整理现有文件夹、代码仓库或知识库的人；实时多智能体协作、高并发服务和自动中途分支并非其设计重点。",
+      "degraded": false
+    },
+    {
+      "id": "unslothai/unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars": 81543,
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "one_liner": "Unsloth Studio：本地运行与管理大语言模型的工作台",
+      "detail_md": "**解决什么问题**  \n帮助你在不同模型格式和硬件环境中运行、管理与交互，减少部署本地推理的配置负担，并通过统一接口提供聊天体验。\n\n**核心功能**  \n支持 Transformers、MLX 与 GGUF 模型推理；提供 OpenAI 兼容聊天接口及 Anthropic 消息接口，并支持工具调用、推理过程展示、长对话上下文压缩和多语言界面。\n\n**技术亮点**  \n按模型格式路由至对应推理后端：Transformers 使用 Unsloth 推理组件，Apple Silicon 使用 MLX，GGUF 通过 `llama-server` 服务；同时提供显存配置、上下文管理及简体中文等多语言本地化。\n\n**适合谁用**  \n适合希望在本机或 Apple Silicon 设备上运行开源模型、使用量化 GGUF 模型，或需要统一聊天界面管理模型与对话的开发者和模型使用者。",
+      "degraded": false
+    },
+    {
+      "id": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 18983,
+      "description": "The Open Standard for Generative UI",
+      "one_liner": "OpenUI：面向生成式界面的流式框架。",
+      "detail_md": "**解决什么问题**  \n让大模型生成的界面不必依赖冗长 JSON，也避免每次用户交互都重新请求模型；OpenUI 将界面生成与后续执行分开，应用可自行处理数据与操作。\n\n**核心功能**  \n提供 OpenUI Lang、组件库提示词生成、流式解析与渲染，以及聊天界面和多框架集成；支持查询、变更和交互式应用流程。\n\n**技术亮点**  \nOpenUI Lang 采用紧凑的逐行语法，输出到达时即可渐进渲染；组件由应用定义并可用 Zod 描述，解析器处理部分输出并验证组件用法。文档基准显示，该语言相较 JSON 最多可减少 67% token。\n\n**适合谁用**  \n适合希望构建 AI 助手、聊天应用、数据看板、表单或工具驱动界面的开发者；React 有官方支持，也可按需选择 Vue、Svelte 或框架无关的核心包。",
+      "degraded": false
+    },
+    {
+      "id": "ArnasDon/wacrm",
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "stars": 3490,
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "one_liner": "面向 WhatsApp 业务的可自托管 CRM 模板。",
+      "detail_md": "**解决什么问题**  \n帮助团队集中管理 WhatsApp 客户沟通、销售跟进与营销操作，同时避免依赖 SaaS 服务、席位定价及将数据托管在第三方平台。项目可自行部署和定制，代码、数据库与客户数据由部署者掌控。\n\n**核心功能**  \n提供多人共用的 WhatsApp 收件箱、联系人与标签、看板销售管道、模板群发、可视化自动化，以及 AI 回复助手和知识库；还包括实时仪表盘、团队角色权限、REST API 与供 AI 助手连接的 MCP Server。\n\n**技术亮点**  \n采用 Next.js 16、React 19、TypeScript、Tailwind v4 和 Supabase（Postgres、Auth、Storage、RLS），并接入 Meta WhatsApp Cloud API。提供 AES-256-GCM 凭证加密、数据库行级安全及经 HMAC 验证的 Webhook；AI 使用自带密钥，可选 OpenAI 或 Anthropic。\n\n**适合谁用**  \n适合希望自建 WhatsApp CRM 的开发者、代理机构及企业团队，尤其是重视数据自主权、需要按自身流程调整功能，或想从现成模板起步并部署到自有环境的使用者。",
+      "degraded": false
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 7602,
+      "description": "Autonomous Hacking Agent for Red Team",
+      "one_liner": "Decepticon：面向授权安全测试的自主红队代理。",
+      "detail_md": "**解决什么问题**  \n它将红队工作从单纯扫描和生成报告，扩展为围绕授权范围执行攻击链，并保留发现与攻击上下文，便于复核。\n\n**核心功能**  \n提供交互式 CLI、范围审阅与 RoE 记录、按领域分工的代理，以及可选的逆向分析工作负载；Blue Cell 可调查本地传感器事件，但不会自动阻断。\n\n**技术亮点**  \n基于 LangGraph 编排代理，通过隔离的 Kali 沙箱执行命令，并将管理网络与沙箱网络分开；可按需启动 BloodHound CE、Sliver C2 等专业工作负载。\n\n**适合谁用**  \n适合获得明确书面授权、需要开展红队演练并审阅攻击路径与发现结果的安全团队；项目明确禁止未经授权访问系统或网络。",
+      "degraded": false
+    }
+  ]
+}
