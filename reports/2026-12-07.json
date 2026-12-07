@@ -133,6 +133,17 @@
       "one_liner": "Decepticon：面向授权安全测试的自主红队代理。",
       "detail_md": "**解决什么问题**  \n它将红队工作从单纯扫描和生成报告，扩展为围绕授权范围执行攻击链，并保留发现与攻击上下文，便于复核。\n\n**核心功能**  \n提供交互式 CLI、范围审阅与 RoE 记录、按领域分工的代理，以及可选的逆向分析工作负载；Blue Cell 可调查本地传感器事件，但不会自动阻断。\n\n**技术亮点**  \n基于 LangGraph 编排代理，通过隔离的 Kali 沙箱执行命令，并将管理网络与沙箱网络分开；可按需启动 BloodHound CE、Sliver C2 等专业工作负载。\n\n**适合谁用**  \n适合获得明确书面授权、需要开展红队演练并审阅攻击路径与发现结果的安全团队；项目明确禁止未经授权访问系统或网络。",
       "degraded": false
+    },
+    {
+      "id": "jesdga95/basalt",
+      "owner": "jesdga95",
+      "name": "basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "stars": 3391,
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "one_liner": "Basalt 是面向 NVIDIA Blackwell 的本地大模型推理与服务框架。",
+      "detail_md": "**解决什么问题**  \n让大型语言模型在本地 GPU 上运行和提供服务；对于显存放不下的 MoE 专家，可利用系统内存及额外 GPU，减少对单卡显存容量的依赖。\n\n**核心功能**  \n支持多个模型，包括 Qwen、DeepSeek、Hy4-flash、Inkling 2 Mini、Gemma 4 和 GLM-5.3-Flash；提供 OpenAI 与 Anthropic 兼容接口，并支持并行请求、工具调用、图像输入及部分模型的视频输入。\n\n**技术亮点**  \n采用 C++/CUDA 推理引擎与 Python 服务端；针对 Blackwell GPU 优化，并可将专家分层放置于显存、系统内存或多张 GPU。模型权重、分词器及相关组件可打包为单一 `.basalt` 文件。\n\n**适合谁用**  \n拥有受支持的 NVIDIA Blackwell GPU、希望在本地运行并通过 API 接入大模型的开发者和研究者；构建需 CUDA 13，且 MoE 模型还需要足够的系统内存容纳未驻留显存的专家。",
+      "degraded": false
     }
   ]
 }
