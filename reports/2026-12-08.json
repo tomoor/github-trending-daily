@@ -177,6 +177,149 @@
       "one_liner": "面向授权安全评估的自主红队智能体平台。",
       "detail_md": "**解决什么问题**  \n它将自动化安全测试从单纯扫描与报告，扩展为可追踪目标、适应发现并串联行动的红队评估；使用前须获得系统所有者明确书面许可。\n\n**核心功能**  \n提供覆盖侦察、漏洞研究、利用、云与 Active Directory 等领域的专业智能体；支持 Blue Cell 观察本地传感器事件、知识图谱保存发现，并可按需启动逆向分析工作负载。\n\n**技术亮点**  \n通过 LangGraph 编排智能体，以隔离的 Kali 沙箱执行命令，并将管理网络与沙箱网络分离；交互式终端 CLI 支持实时查看活动。项目包含 Python 框架与 SDK、Go 启动器及 TypeScript CLI。\n\n**适合谁用**  \n适合在明确授权范围内开展渗透测试、红队演练与安全研究的团队，也适合希望通过 SDK 构建自定义智能体集成的开发者；运行智能体需要配套运行时服务。",
       "degraded": false
+    },
+    {
+      "id": "helm/helm",
+      "owner": "helm",
+      "name": "helm",
+      "url": "https://github.com/helm/helm",
+      "stars": 30641,
+      "description": "The Kubernetes Package Manager",
+      "one_liner": "Helm 是面向 Kubernetes 的应用包管理器。",
+      "detail_md": "**解决什么问题**  \nHelm 将 Kubernetes 应用的资源配置打包为 Chart，帮助你避免手工管理大量清单，并让应用部署和配置更易复用、维护。Chart 可通过仓库、文件路径、URL 或 OCI 注册表获取。\n\n**核心功能**  \n你可以安装、升级、回滚和卸载应用发布版本（release）；通过 values 文件或命令行参数定制配置，并查看渲染结果而不实际安装。Helm 也会跟踪发布历史，支持回滚到先前版本。\n\n**技术亮点**  \n项目以 Go 编写，提供 CLI 和 SDK；CLI 命令衔接 `pkg/action` 操作层，模板引擎生成 Kubernetes 清单，再由 Kubernetes 客户端与集群交互。发布状态可由 Secrets、ConfigMaps 或 SQL 后端存储；安装还支持 server-side apply、等待资源就绪及失败回滚等选项。\n\n**适合谁用**  \n适合需要部署和维护 Kubernetes 应用的开发者、运维人员及平台团队；也适合希望将应用配置制作为可复用 Chart、通过版本化发布管理应用，或以 Helm CLI 和 Go API 集成部署流程的团队。",
+      "degraded": false
+    },
+    {
+      "id": "ruvnet/ruflo",
+      "owner": "ruvnet",
+      "name": "ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "stars": 83166,
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "one_liner": "Ruflo：为 Claude Code 与 Codex 提供多智能体协作与记忆能力。",
+      "detail_md": "**解决什么问题**  \n单个 AI 助手处理复杂任务时，难以并行分工、跨会话保留上下文，也缺少对执行结果的协同检查。Ruflo 在模型之外提供编排、记忆与工作流，让任务可拆分、协作并持续改进。 \n\n**核心功能**  \n提供蜂群协调与专用智能体、MCP 工具和钩子、跨会话记忆及自学习路由；支持 Claude Code 与 Codex 双模式，也可通过插件扩展能力。 \n\n**技术亮点**  \n以 AgentDB 与 HNSW 支持向量记忆检索，结合 SONA 学习和 ReasoningBank 记录经验；通过多种蜂群拓扑与共识机制协调工作，并提供输入校验和安全防护。 \n\n**适合谁用**  \n适合希望将重复或可并行的软件开发、代码审查、测试、研究分析等工作流程化的开发者与团队。小型简单任务可由单个智能体完成；多智能体更适用于能够明确拆分并设定验收标准的工作。",
+      "degraded": false
+    },
+    {
+      "id": "prettier/prettier",
+      "owner": "prettier",
+      "name": "prettier",
+      "url": "https://github.com/prettier/prettier",
+      "stars": 52524,
+      "description": "Prettier is an opinionated code formatter.",
+      "one_liner": "Prettier：自动统一代码格式的工具",
+      "detail_md": "**解决什么问题**  \n不同开发者编写的代码风格各异，容易让团队在代码审查中耗费时间讨论格式。Prettier 重新打印代码，按一致规则整理格式，减少这类分歧；它不负责检查未使用变量等代码质量问题。\n\n**核心功能**  \n支持多种语言，可通过编辑器集成实现保存时格式化，也可用命令行处理文件。格式化时会依据语法结构组织输出，并根据行宽决定换行；Markdown 也包含针对中日韩文字换行与空格的处理。\n\n**技术亮点**  \n核心格式化流程使用中间表示 `Doc` 描述布局，再由打印器生成文本；`group` 尝试让内容保持单行，`fill` 则尽可能填满当前行，并在需要时换行。项目支持插件扩展语言，并在 3.0 中支持使用 ECMAScript Modules 编写的插件及异步解析器。\n\n**适合谁用**  \n适合希望自动统一代码风格、减少格式争论的个人开发者与团队，也适合需要在编辑器、命令行或构建流程中集成格式化的项目。若还需要发现潜在错误或执行代码质量规则，应将 Prettier 与 linter 等工具配合使用。",
+      "degraded": false
+    },
+    {
+      "id": "fluxcd/flux2",
+      "owner": "fluxcd",
+      "name": "flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "stars": 8594,
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "one_liner": "Flux：面向 Kubernetes 的 GitOps 持续交付工具。",
+      "detail_md": "**解决什么问题**  \n帮助 Kubernetes 集群持续与 Git、OCI 等配置源保持同步，并在有新代码可部署时自动更新配置，减少人工维护集群期望状态的负担。\n\n**核心功能**  \n提供 `flux` 命令行工具和一组控制器：管理 Git、OCI、Helm 等配置源，应用 Kustomize 清单、管理 Helm 发布、发送通知，并支持镜像扫描与自动更新。\n\n**技术亮点**  \n基于 Kubernetes 自定义资源与可组合的 GitOps Toolkit 构建；控制器分工协作，支持多租户和多个 Git 仓库同步，并可与 Prometheus 等 Kubernetes 生态组件集成。\n\n**适合谁用**  \n适合使用 Kubernetes、希望以 Git 声明和管理集群配置的团队；也适合需要集中管理多仓库部署、Helm 发布或镜像更新自动化的运维与平台工程人员。",
+      "degraded": false
+    },
+    {
+      "id": "rohitg00/ai-engineering-from-scratch",
+      "owner": "rohitg00",
+      "name": "ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "stars": 82121,
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "one_liner": "从数学基础到智能体工程的开源实战课程。",
+      "detail_md": "**解决什么问题**  \n零散的 AI 资料容易让人只会调用框架或 API，却不理解模型内部机制。项目按循序渐进的课程组织内容，先手写核心算法，再使用生产级库，帮助学习者理解算法与框架背后的原理。\n\n**核心功能**  \n课程覆盖 20 个阶段、503 节课，内容从数学、机器学习、深度学习延伸至 LLM、RAG、智能体和多智能体系统；课程配有可运行代码、讲解文档与进度目录。每节课按“理解问题、学习概念、动手实现、使用框架、产出成果”的路径展开，并可沉淀提示词、技能、智能体或 MCP 服务等可复用产物。\n\n**技术亮点**  \n强调从原始数学和代码实现算法，再对照 PyTorch、scikit-learn 等生产库；课程代码覆盖 Python、TypeScript、Rust、Julia，并提供项目式综合练习。标准化课程目录、质量检查脚本及网站目录构建机制，支持内容维护与浏览。\n\n**适合谁用**  \n适合具备基础编程能力、希望理解 AI 如何工作而不止于调用 API 的学习者，也适合想系统补齐从数学基础到 LLM 与智能体工程知识的开发者。课程免费、开源，可在线阅读或克隆代码在本机运行。",
+      "degraded": false
+    },
+    {
+      "id": "elastic/elasticsearch",
+      "owner": "elastic",
+      "name": "elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "stars": 78997,
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "one_liner": "Elasticsearch 是面向分布式搜索与数据分析的开源平台。",
+      "detail_md": "**解决什么问题**  \n帮助你在多节点集群中管理和检索数据，并通过节点间通信协调集群运行；项目也提供多语言文本分析扩展。\n\n**核心功能**  \n支持集群状态与配置管理、节点间传输，以及通过分析插件扩展分词、词元过滤和字符过滤能力；内置插件涵盖中文、日文、韩文等文本分析。\n\n**技术亮点**  \n采用基于 TCP 的节点间二进制协议；集群状态支持差异化传输以减少网络开销。分析插件可接入 Lucene，例如 Smart Chinese 插件注册分析器、分词器及词元过滤器。\n\n**适合谁用**  \n适合需要构建分布式搜索与分析系统的团队，以及需要按语言特性定制文本分析流程的开发者；项目提供多种发行包，并支持插件扩展。",
+      "degraded": false
+    },
+    {
+      "id": "nodejs/node",
+      "owner": "nodejs",
+      "name": "node",
+      "url": "https://github.com/nodejs/node",
+      "stars": 123670,
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "one_liner": "Node.js 是用于构建网络应用的跨平台 JavaScript 运行时项目。",
+      "detail_md": "**解决什么问题**  \nNode.js 为 JavaScript 提供运行环境，供开发者构建和运行网络应用；项目也维护相关代码、文档、依赖与工具。 \n\n**核心功能**  \n项目持续维护运行时及其配套代码与工具，并通过问题跟踪和拉取请求协作修复缺陷、审查和交付变更。 \n\n**技术亮点**  \n贡献流程要求变更配套测试，并提供完整测试套件命令；项目采用开放治理模式，由贡献者参与协作维护。 \n\n**适合谁用**  \n适合需要使用 JavaScript 构建网络应用的开发者，也欢迎参与代码、文档、用户答疑、基础设施维护等工作的贡献者。",
+      "degraded": false
+    },
+    {
+      "id": "rancher/rancher",
+      "owner": "rancher",
+      "name": "rancher",
+      "url": "https://github.com/rancher/rancher",
+      "stars": 26127,
+      "description": "Complete container management platform",
+      "one_liner": "开源 Kubernetes 容器管理平台，助力企业运行生产环境工作负载。",
+      "detail_md": "**解决什么问题**  \n帮助组织在生产环境中部署和管理容器，简化 Kubernetes 集群与应用的运维，并满足 IT 管理需求。\n\n**核心功能**  \n提供 Rancher Server 管理入口，可通过 Helm 部署到 Kubernetes；支持高可用部署，并管理集群、项目与命名空间权限。\n\n**技术亮点**  \n基于 Kubernetes，使用 Helm Chart 配置服务部署、网络暴露与 TLS；项目资源还可设置配额和默认资源限制，帮助集中管理资源。\n\n**适合谁用**  \n适合需要在本地、云端或边缘环境运行 Kubernetes，并希望统一管理集群和容器应用的组织及 DevOps 团队。",
+      "degraded": false
+    },
+    {
+      "id": "goharbor/harbor",
+      "owner": "goharbor",
+      "name": "harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "stars": 29881,
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "one_liner": "Harbor 是用于云原生环境的开源容器镜像仓库。",
+      "detail_md": "## **解决什么问题**\nHarbor 帮助团队集中存储、分发和管理容器镜像及其他制品，并通过漏洞扫描、签名和访问控制降低供应链风险；将仓库部署在靠近构建与运行环境的位置，也有助于提升镜像传输效率。\n\n## **核心功能**\n提供项目与仓库管理、用户和机器人账户、权限控制、镜像复制、代理缓存，以及制品扫描和 SBOM 查看与下载；同时支持按计划清理审计记录，并管理系统级 CVE 允许列表。\n\n## **技术亮点**\n项目包含 Go 后端服务与 Angular/Clarity Web 界面，提供 Swagger 2.0 API 定义；CI 自动运行后端、API 与界面测试，并构建离线和在线安装包，发布流程还支持制品签名与多架构镜像。\n\n## **适合谁用**\n适合需要管理私有容器镜像仓库、控制团队访问权限、扫描制品风险，或在多个注册表和环境之间复制镜像的开发与运维团队。",
+      "degraded": false
+    },
+    {
+      "id": "zeux/meshoptimizer",
+      "owner": "zeux",
+      "name": "meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "stars": 9217,
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "one_liner": "面向 GPU 渲染的高性能三维网格优化库。",
+      "detail_md": "**解决什么问题**  \n三角网格的数据组织会影响 GPU 顶点处理、内存访问与像素着色效率；本项目提供优化算法，帮助提升渲染效率，并降低网格复杂度和存储开销。\n\n**核心功能**  \n支持顶点索引与重排、顶点缓存和读取优化、过绘制优化、属性量化、网格简化、网格簇生成及顶点和索引压缩。配套命令行工具 `gltfpack` 可优化 glTF 文件，处理几何、动画和纹理。\n\n**技术亮点**  \n以 C/C++ 接口提供可组合算法，也有 JavaScript/WebAssembly 模块；支持生成用于 Mesh Shader 等流程的 meshlet，并提供针对网格数据的编解码器。可通过 CMake 集成，也能按需加入源文件。\n\n**适合谁用**  \n适合开发实时 3D 渲染器、游戏、模型处理工具及 glTF 加载流程的开发者；若要批量优化 glTF 资产，可使用 `gltfpack`，若需接入其他语言，也可使用 FFI 或 JavaScript 接口。",
+      "degraded": false
+    },
+    {
+      "id": "prometheus/prometheus",
+      "owner": "prometheus",
+      "name": "prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "stars": 68303,
+      "description": "The Prometheus monitoring system and time series database.",
+      "one_liner": "Prometheus 是一款开源的指标监控与告警系统。",
+      "detail_md": "**解决什么问题**  \n它帮助你持续采集系统和服务的指标，观察运行状态，并在指标满足设定条件时触发告警。\n\n**核心功能**  \n按配置定期抓取目标指标；通过 PromQL 查询和聚合时间序列；评估规则、展示结果并触发告警。目标既可静态配置，也可通过服务发现获取，并支持经中间网关推送批处理任务指标。\n\n**技术亮点**  \n以指标名称和键值标签构成多维数据模型，使用 PromQL 灵活分析；采用 HTTP 拉取采集，单机节点可自主运行而不依赖分布式存储，并支持联邦扩展。配置由命令行参数和 YAML 文件共同管理，且可在运行时重新加载。\n\n**适合谁用**  \n适合需要监控基础设施、应用或服务，按标签查询指标，并基于规则管理告警的开发与运维团队。其配置支持抓取作业、规则文件和运行时更新，便于按实际监控目标调整。",
+      "degraded": false
+    },
+    {
+      "id": "grafana/loki",
+      "owner": "grafana",
+      "name": "loki",
+      "url": "https://github.com/grafana/loki",
+      "stars": 29410,
+      "description": "Like Prometheus, but for logs.",
+      "one_liner": "Grafana Loki 是面向规模化日志收集、存储与查询的系统。",
+      "detail_md": "**解决什么问题**  \nLoki帮助你集中管理不同来源的日志，并通过标签快速定位相关日志流；它索引标签而非完整日志内容，降低高基数标签带来的流数量膨胀风险。\n\n**核心功能**  \n日志可通过 `POST /loki/api/v1/push` 或 OTLP 接入；查询时可用 LogQL 按标签选择日志流，再过滤、解析和改写日志内容。系统也支持多租户查询。\n\n**技术亮点**  \n标签用于组织日志流，结构化元数据则可附加高基数字段而不将其作为索引标签；LogQL 提供流选择、行过滤、解析及格式化等处理能力。\n\n**适合谁用**  \n适合需要汇集应用、容器或云原生日志，并希望按服务、环境等标签进行检索与分析的团队；使用者需配置日志采集端和标签，避免高基数字段成为索引标签。",
+      "degraded": false
+    },
+    {
+      "id": "andrewyng/openworker",
+      "owner": "andrewyng",
+      "name": "openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "stars": 21994,
+      "description": "",
+      "one_liner": "OpenWorker 是面向日常工作的 AI 协作代理平台。",
+      "detail_md": "**解决什么问题**  \n它帮助你在代码仓库和连接的工作服务中完成任务，并通过会话与团队协作流程减少重复操作。\n\n**核心功能**  \n提供代码阅读、搜索、Git、Shell 与待办工具；支持设计协作和凭据排查等团队角色，并可压缩长会话历史，保留摘要、近期内容及用户请求。\n\n**技术亮点**  \n能力由经过审查的工具目录组合；代码代理强调独立工作树、测试验证和最小改动。长会话摘要经质量检查，且压缩只影响发送给模型的内容，不改写持久化记录。\n\n**适合谁用**  \n适合希望借助 AI 处理仓库任务、组织团队分工，或在安全审查中追踪凭据风险的开发者与团队。",
+      "degraded": false
     }
   ]
 }
