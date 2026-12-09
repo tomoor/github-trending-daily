@@ -1,0 +1,138 @@
+{
+  "doc_token": "SjfvdcEdVoxP50x05jpcQ7orniJ",
+  "doc_url": "https://my.feishu.cn/docx/SjfvdcEdVoxP50x05jpcQ7orniJ",
+  "items": [
+    {
+      "id": "magnitudedev/magnitude",
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "stars": 14739,
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "one_liner": "Magnitude：让开源大模型在本地硬件上高效运行。",
+      "detail_md": "**解决什么问题**  \n大模型常受显存和内存限制，普通电脑难以运行；Magnitude 将模型分布到 GPU、内存与 SSD，让日常 Mac 和 PC 也能运行本地模型。\n\n**核心功能**  \n支持 Apple Silicon、NVIDIA、AMD、Intel GPU 及 CPU；提供模型目录与硬件适配推荐，可连接 Pi、OpenCode、Hermes、Codex 等编码代理，也支持通过兼容 OpenAI 的 API 接入其他工具。\n\n**技术亮点**  \n模型专家可按使用频率驻留于显存和内存，或从 SSD 流式读取；Magnitude 会针对实际芯片自动编译、调优内核，并预取即将用到的专家，减少等待。\n\n**适合谁用**  \n希望在自有设备上私密、低成本运行开源模型的开发者和本地 AI 用户，尤其是需要将本地模型用于编码代理，或希望在显存有限时尝试较大模型的人。",
+      "degraded": false
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 9907,
+      "description": "Autonomous Hacking Agent for Red Team",
+      "one_liner": "Decepticon：面向授权安全测试的自主红队智能体。",
+      "detail_md": "**解决什么问题**  \n它将单纯执行扫描并生成报告的工具，扩展为能够围绕目标追踪攻击路径的红队工作流，支持在明确授权范围内开展安全测试。\n\n**核心功能**  \n项目提供涵盖侦察、漏洞研究、利用、后渗透及领域专项任务的代理；可通过交互式 CLI 查看活动与发现，并保留可供审阅的计划、证据和结果。Blue Cell 可调查本地传感器事件，但不会自动阻断请求。\n\n**技术亮点**  \n代理按专业任务协作，并在隔离的 Kali 沙箱中执行命令；管理网络与沙箱网络相互隔离。项目还通过知识图谱保存发现与攻击上下文，并可按需启动 BloodHound CE、Sliver C2 等专业工作负载。\n\n**适合谁用**  \n适合获得系统所有者明确书面授权的渗透测试人员、安全研究人员及需要构建代理集成的开发者；可通过 Docker 与 CLI 使用，也可将 SDK 用于自定义产品或编排。",
+      "degraded": false
+    },
+    {
+      "id": "unslothai/unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars": 82849,
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "one_liner": "Unsloth Studio 为模型使用与管理提供多语言界面。",
+      "detail_md": "**解决什么问题**  \n面向使用本地或云端模型的用户，提供中文界面，降低理解聊天、设置及模型相关选项的语言障碍；界面文本覆盖聊天背景、生成过程和工具等场景。\n\n**核心功能**  \n支持调整聊天背景图片与显示效果，配置生成时滚动、回复通知、轮次导航、长聊天自动压缩及记忆；还提供 API 访问令牌、聊天导出和微调数据集相关设置。\n\n**技术亮点**  \n界面文案按功能分组，并使用带占位符的字符串表达动态内容；例如轮次编号、图片位置和工具输出默认值，可由界面填入具体数值。\n\n**适合谁用**  \n适合希望用中文操作 Unsloth Studio、管理聊天与模型设置，或通过 API 集成服务并整理聊天训练数据的个人及开发者。",
+      "degraded": false
+    },
+    {
+      "id": "hindsightai/hindsight",
+      "owner": "hindsightai",
+      "name": "hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars": 68328,
+      "description": "Hindsight: Agent Memory That Learns",
+      "one_liner": "面向 AI 智能体的长期记忆系统，让知识跨会话积累并持续更新。",
+      "detail_md": "**解决什么问题**  \n智能体往往无法保留会话间的上下文；单纯的向量检索也难以处理时间关系、事实关联和知识归纳。Hindsight 将信息转化为可关联、可检索并能不断修正的记忆。\n\n**核心功能**  \n通过 `retain` 提取事实，通过 `recall()` 结合语义、关键词、图关系和时间检索记忆，并以排序融合与重排筛选结果；后台整合可形成有证据支撑、持续更新的观察，也支持反思生成答案。\n\n**技术亮点**  \n记忆以世界事实、智能体经历和观察等类型组织，并通过实体关系连接；多路检索并行执行，结果按排名融合、交叉编码器重排，并按令牌预算返回。支持保留原文语言的多语言处理。\n\n**适合谁用**  \n适合希望智能体跨会话记住用户偏好、项目背景与历史事实的开发者，也适用于需要结合时间线索、实体关系或多语言内容进行检索和推理的应用。",
+      "degraded": false
+    },
+    {
+      "id": "ruvnet/ruflo",
+      "owner": "ruvnet",
+      "name": "ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "stars": 83788,
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "one_liner": "面向 Claude Code 与 Codex 的多智能体协作与记忆平台。",
+      "detail_md": "**解决什么问题**  \n复杂的软件开发与研究任务常需拆分、协作、测试和持续跟进；Ruflo 为 AI 助手提供协调、工具与记忆机制，减少手动编排及重复整理上下文的工作。\n\n**核心功能**  \n通过 CLI、MCP 服务器和钩子编排工作；多个专用智能体可分担研究、开发、测试与审查，并借助蜂群协调整合结果。AgentDB、HNSW 与 ReasoningBank 支持项目记忆和经验复用，插件则扩展安全、开发及其他集成能力。\n\n**技术亮点**  \n提供层级式蜂群协调、共识机制、向量检索及 SONA 自学习组件；支持 Claude、GPT、Gemini、Cohere、Ollama 等模型服务。学习机制侧重利用任务反馈复用有效模式，不代表底层模型会自动重新训练；具体能力取决于安装与配置。\n\n**适合谁用**  \n适合使用 Claude Code 或 Codex、希望将可拆分任务交由多个角色协作，并需要跨会话保留项目上下文的开发者与团队。简单任务可由单个智能体处理；建议从小范围工作流开始，再按需增加并行协作和插件。",
+      "degraded": false
+    },
+    {
+      "id": "mksglu/context-mode",
+      "owner": "mksglu",
+      "name": "context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars": 35371,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "one_liner": "开源 MCP 插件，帮助 AI 编程助手节省上下文并延续工作状态。",
+      "detail_md": "**解决什么问题**  \n工具调用常把大量原始输出塞进上下文，反复占用令牌；对话压缩还可能丢失任务状态。`context-mode` 将数据留在本地，按需检索，并追踪会话事件。\n\n**核心功能**  \n通过 MCP 工具在沙箱中处理数据，仅将必要结果交给模型；支持索引、搜索与批量执行，并将文件操作、错误和决策存入 SQLite，供会话恢复使用。\n\n**技术亮点**  \n采用本地 SQLite FTS5 知识库与 BM25 排序，按需查找已索引内容；多平台适配器集成 MCP 和会话钩子，插件在本机运行。\n\n**适合谁用**  \n适合使用 Claude Code、Cursor、Copilot、Codex、Gemini CLI 等 AI 编程工具，且常处理大量工具输出、希望减少上下文消耗或保留会话进度的开发者。",
+      "degraded": false
+    },
+    {
+      "id": "PurpleDoubleD/locally-uncensored",
+      "owner": "PurpleDoubleD",
+      "name": "locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "stars": 6289,
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "one_liner": "Locally Uncensored：集聊天、编程代理与图像视频生成于一体的本地 AI 工作室。",
+      "detail_md": "**解决什么问题**  \n它将原本需要分别安装和配置的聊天、图像与视频生成工具整合在一个应用中，并以图形界面降低本地运行 AI 的门槛；无需 Docker、命令行或配置文件即可开始使用。\n\n**核心功能**  \n提供本地模型聊天、文档问答、语音、编程代理与可调用工具的 Agent；Create 支持图像生成和编辑、视频、音乐及角色训练，并提供模型管理、作品图库和手机远程访问。可选 LU Cloud，但本地模式无需账户，数据留在设备上。\n\n**技术亮点**  \n采用 Tauri v2、Rust、React 19 与 TypeScript；通过 ComfyUI 支持图像和视频生成，并自动管理引擎、模型与工作流。支持多种本地后端，也可通过兼容 OpenAI 的本地 API 接入其他工具。\n\n**适合谁用**  \n适合想在个人电脑上体验本地 AI、重视隐私，或希望在一个桌面应用中完成聊天、编程辅助及多媒体创作的人；初学者可借助向导和一键下载上手，进阶用户也能连接已有后端与 ComfyUI 工作流。",
+      "degraded": false
+    },
+    {
+      "id": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "name": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars": 20581,
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "one_liner": "LangBot：开源的多平台 AI 即时通信机器人开发平台。",
+      "detail_md": "**解决什么问题**  \n将大语言模型及 AI 应用接入各类聊天平台，避免为不同平台和 AI 后端分别搭建机器人；让智能对话、任务执行与现有工作流程能够在熟悉的即时通信环境中使用。\n\n**核心功能**  \n支持多轮对话、工具调用、多模态与流式输出，并提供 RAG 知识库及 Dify、Coze、n8n、Langflow 等集成；覆盖微信、QQ、飞书、钉钉、Discord、Telegram、Slack 等平台，还可通过 Web 管理面板配置、管理和监控机器人。\n\n**技术亮点**  \n采用多流水线架构，可按场景配置不同机器人；通过插件生态和 MCP 扩展能力，并提供访问控制、限速、敏感词过滤、监控及异常处理等生产运行能力。\n\n**适合谁用**  \n适合希望搭建客服问答、内部流程自动化或社群互动机器人的团队，也适合需要一个机器人覆盖多个聊天平台、集中管理配置的开发者与运营者；可选择云端免部署，也可自行部署。",
+      "degraded": false
+    },
+    {
+      "id": "ethanplusai/sellbird",
+      "owner": "ethanplusai",
+      "name": "sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "stars": 9762,
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "one_liner": "Sellbird：在本机运行的开源 AI 外联平台。",
+      "detail_md": "**解决什么问题**  \n帮助你从寻找潜在客户到跟进回复，串起销售外联流程；也可只生成经过验证的潜客名单，不必自动发送邮件。\n\n**核心功能**  \n按理想客户画像发现企业，分析其网站信号、寻找决策者并验证邮箱；根据产品信息撰写个性化邮件，发送后读取和处理回复。邮件默认进入待审核队列，供你确认。\n\n**技术亮点**  \n数据与运行环境以本机为中心，使用 SQLite 保存业务状态；可通过 Claude 或 Codex 订阅运行模型，无需单独的模型 API 账单。销售知识以可编辑的 Markdown 技能文件注入代理提示词；发现、写作、发送和回复处理由不同子代理分工完成。\n\n**适合谁用**  \n适合希望自主运行销售外联、按自身产品和客户画像定制流程，并保留邮件审核权的个人或团队；也适合只需要导出潜客 CSV 的使用者。",
+      "degraded": false
+    },
+    {
+      "id": "rancher/rancher",
+      "owner": "rancher",
+      "name": "rancher",
+      "url": "https://github.com/rancher/rancher",
+      "stars": 26364,
+      "description": "Complete container management platform",
+      "one_liner": "Rancher 是面向生产环境的开源容器管理平台。",
+      "detail_md": "**解决什么问题**  \n帮助组织在本地、云端等环境运行和管理 Kubernetes，统一集群管理，并支持满足 IT 管理需求与 DevOps 团队协作。\n\n**核心功能**  \n提供集群与项目管理、角色权限控制及集群代理部署等能力；项目可将多个命名空间作为一组进行管理，代理则连接 Rancher 管理端与下游集群。\n\n**技术亮点**  \n以 Kubernetes 为核心，使用全局角色和项目／集群角色模板组织权限，并通过控制器与 Go 模板生成、维护集群代理所需的 Kubernetes 资源。该仓库是 Rancher 的打包元仓库，也包含其大部分代码。\n\n**适合谁用**  \n适合需要在生产环境部署容器、管理 Kubernetes 集群，并为团队提供统一运维与权限管理能力的组织。",
+      "degraded": false
+    },
+    {
+      "id": "XiaomingX/ai-money-maker-handbook",
+      "owner": "XiaomingX",
+      "name": "ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "stars": 9662,
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "one_liner": "面向 AI 副业实践者的赚钱思路、工具与平台指南。",
+      "detail_md": "**解决什么问题**  \n帮助希望利用 AI 获取额外收入的人了解可行方向，减少从零寻找项目、工具和平台的摸索；同时提供副业起步建议，如先做内容获取流量、聚焦细分需求，并逐步积累可持续收益的资产。\n\n**核心功能**  \n汇集 AI 技术变现思路，包括 AI 工具、API 聚合、模型训练等；也整理内容创作方向，涵盖视频、图片、文案、音频和直播，并举例说明头像、广告图、简历改写、声音克隆等应用。\n\n**技术亮点**  \n项目不是单一软件或自动赚钱工具，而是以清单和案例为主的实践指南；内容将 AI 能力与具体需求、流量获取及变现方式相联系，并倡导从小需求切入、通过试错验证方向。\n\n**适合谁用**  \n适合想尝试 AI 副业的个人、内容创作者和开发者，用来寻找选题、产品方向或变现思路；其中的方案是参考与启发，实际成效仍需结合用户需求、投入和维护成本评估。",
+      "degraded": false
+    },
+    {
+      "id": "elastic/elasticsearch",
+      "owner": "elastic",
+      "name": "elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "stars": 79210,
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "one_liner": "Elasticsearch：面向分布式搜索与数据分析的引擎",
+      "detail_md": "**解决什么问题**  \nElasticsearch 帮助你在分布式集群中组织和处理数据；节点间通过 TCP 传输通信，支持跨节点协作。\n\n**核心功能**  \n项目包含搜索与分析能力；ES|QL 可查询索引，也可通过数据联邦查询外部文件和对象存储，并以流式方式返回结果。\n\n**技术亮点**  \nES|QL 将执行任务分布到多个数据节点，并通过异步交换传递中间数据；分析插件还可扩展分析器、分词器及字符过滤器。\n\n**适合谁用**  \n适合需要构建搜索、日志与数据分析应用的团队，以及希望通过插件扩展文本分析能力的开发者；项目也提供独立插件和模块来承载不同功能。",
+      "degraded": false
+    }
+  ]
+}
