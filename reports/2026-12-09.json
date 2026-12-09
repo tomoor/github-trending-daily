@@ -232,6 +232,72 @@
       "one_liner": "OpenWorker 是一款可协助你完成编码与日常工作的 AI 同事。",
       "detail_md": "**解决什么问题**  \n它帮助你在代码仓库中理解、修改和验证代码，也可将重复任务交给自动化流程；同时通过审批、权限和沙箱降低操作风险。\n\n**核心功能**  \n编码代理可搜索和编辑文件、使用 Git 与持久化 Shell、制定待办并运行测试；连接器可接入外部服务，团队工作者则按分配任务协作并交付审查。\n\n**技术亮点**  \n项目提供自动上下文压缩，以结构化摘要保留关键历史；审批评估覆盖权限门控、单项操作和操作序列，并区分当前行为与建议的安全策略。\n\n**适合谁用**  \n适合希望借助 AI 编码代理处理仓库任务的开发者，也适合需要团队式分工、连接外部工具，或在审批与权限边界内自动化工作的个人和团队。",
       "degraded": false
+    },
+    {
+      "id": "hindsightai/hindsight",
+      "owner": "hindsightai",
+      "name": "hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars": 66933,
+      "description": "Hindsight: Agent Memory That Learns",
+      "one_liner": "面向智能体的长期记忆与检索系统",
+      "detail_md": "**解决什么问题**  \n帮助智能体保存并找回对话或文档中的重要信息，避免长期使用时只依赖当前上下文；不同记忆库彼此隔离，便于按用户或应用管理记忆。\n\n**核心功能**  \n通过 `retain` 提取并保存事实，可配置关注重点、提取模式和实体标签；通过 `recall` 综合检索记忆，也可用 `reflect` 基于记忆回答问题。\n\n**技术亮点**  \n检索结合语义相似度、BM25 关键词、知识图谱遍历与时间筛选，再融合候选结果并重排；支持多语言内容与原文记忆，效果取决于所用语言模型、向量模型及分词配置。\n\n**适合谁用**  \n适合构建需要跨会话记忆的智能体、个人助理和知识应用的开发者；尤其适用于需要管理多个独立记忆库、按时间或语义检索，或处理中文等多语言资料的场景。",
+      "degraded": false
+    },
+    {
+      "id": "mksglu/context-mode",
+      "owner": "mksglu",
+      "name": "context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars": 35211,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "one_liner": "面向 AI 编程助手的本地上下文管理 MCP 插件。",
+      "detail_md": "**解决什么问题**  \nAI 助手每次调用工具都会收到大量原始输出，反复占用上下文窗口；窗口压缩还可能丢失任务状态。Context Mode 将数据留在本地按需检索，并记录会话事件，缓解上下文膨胀与状态中断。\n\n**核心功能**  \n提供沙箱代码执行、文件处理、内容索引与搜索、网页抓取索引及上下文统计等 MCP 工具；通过会话事件存储与检索，帮助助手在压缩后继续工作。\n\n**技术亮点**  \n以 SQLite FTS5 建立本地全文索引，支持 BM25 排序；支持 17 种 AI 客户端适配器，并通过钩子处理工具路由与会话事件。项目介绍称工具输出上下文可减少最高 98%。\n\n**适合谁用**  \n适合频繁使用 Claude Code、Cursor、Copilot、Codex、Gemini CLI 等 AI 编程工具，且常处理大型命令输出、文件或外部 MCP 数据的开发者；团队也可选择其平台产品查看 AI 工程活动信号。",
+      "degraded": false
+    },
+    {
+      "id": "PurpleDoubleD/locally-uncensored",
+      "owner": "PurpleDoubleD",
+      "name": "locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "stars": 5737,
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "one_liner": "Locally Uncensored is a local desktop AI studio for chat, image and video generation, and a coding …",
+      "detail_md": "> 注: 未获得 DeepWiki 深度解读, 仅展示简介\n\nLocally Uncensored is a local desktop AI studio for chat, image and video generation, and a coding agent, running models on your own machine with a Tauri and React interface.",
+      "degraded": true
+    },
+    {
+      "id": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "name": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars": 20264,
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "one_liner": "LangBot：连接大语言模型与即时通信平台的开源机器人开发平台。",
+      "detail_md": "**解决什么问题**  \nLangBot 将大语言模型接入多种聊天平台，帮助你构建能够对话、执行任务并融入现有工作流的 AI 机器人，避免为不同平台和执行后端分别搭建集成。\n\n**核心功能**  \n支持多轮对话、工具调用、多模态和流式输出，内置 RAG，并可连接 Dify、Coze、n8n 等平台；覆盖微信、QQ、飞书、钉钉、Discord、Telegram、Slack 等渠道，也提供插件生态和 Web 管理面板。\n\n**技术亮点**  \n采用多流水线架构，可为不同场景配置机器人；提供访问控制、限速、敏感词过滤、监控与异常处理，并支持 MCP 协议及插件扩展。\n\n**适合谁用**  \n适合希望搭建客服问答、内部流程自动化、社群互动或多平台机器人服务的个人与团队；可选择 LangBot Cloud，或自行部署和管理。",
+      "degraded": false
+    },
+    {
+      "id": "ethanplusai/sellbird",
+      "owner": "ethanplusai",
+      "name": "sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "stars": 9346,
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "one_liner": "```text",
+      "detail_md": "Sellbird 是一个开源的 AI 销售外联平台，可自动找客户、写冷邮件、发送并处理回复。\n```\n\n## 解决什么问题\n\nSellbird 把潜在客户的发现、联系人查找、邮箱验证、个性化冷邮件撰写、发送和回复处理串成一条流水线，并在本机运行。它默认不会在未经批准时发出邮件。\n\n## 核心功能\n\n- **找公司与决策人**：通过 DISCOVER 等阶段查找匹配的企业，并读取公司官网找到负责人。\n- **信号确认**：Sellbird 先提出信号，由用户确认后才开始采集。\n- **撰写与发送**：Writer 生成 3 封邮件序列，经 Sender 放入 Outbox 等待审批后发送。\n- **回复处理**：Handler 轮询回复、分类意图，并通过同一审批流程排队回复。\n- **导出列表**：`sellbird export` 生成可供邮件工具使用的 CSV。\n\n## 技术亮点\n\n- **无需模型 API 费用**：通过 Claude Code CLI 或 Codex CLI 调用已有订阅，无需 API key。\n- **本地优先**：数据存放在本地 SQLite `data/sellbird.db`。\n- **Skills 驱动**：销售知识是可直接编辑的 Markdown 文件，注入到 agent 提示词中。\n- **安全设计**：Claude 调用以无工具模式运行，并对外部文本做隔离，防止提示注入。\n- **合规与发送控制**：支持 Precleared 合规检查、勿联系名单和发送前门禁。\n\n## 适合谁用\n\n适合希望自建、可控地进行 B2B 冷邮件外联的销售或增长人员，以及有 Claude Pro/Max 或 ChatGPT 订阅的个人与小团队。仅需要名单的用户也可以只运行到验证步骤后导出。",
+      "degraded": false
+    },
+    {
+      "id": "XiaomingX/ai-money-maker-handbook",
+      "owner": "XiaomingX",
+      "name": "ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "stars": 9306,
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "one_liner": "AI副业赚钱方法、工具与资源的实践指南。",
+      "detail_md": "**解决什么问题**  \n帮助希望利用人工智能开展副业的人了解可尝试的变现方向，解决从哪里入手、如何获取受众以及如何把内容或技术转化为收入的问题。项目强调通过内容吸引流量、聚焦具体需求，并逐步积累可持续收益的资产。\n\n**核心功能**  \n这是一个持续收集与分享案例的指南，涵盖AI技术变现思路和自媒体内容创作。内容包括AI工具与API服务、模型训练，以及视频、图片、文案、音频和直播等创作方向，并提供头像、广告图、照片修复、简历改写等具体示例。\n\n**技术亮点**  \n项目不是一个独立的软件产品，而是以资料汇编和思路分享为主；其亮点是将AI能力与内容生产、垂直需求、API聚合等变现路径联系起来，并提出自动化和AI协作可以提升工作效率。\n\n**适合谁用**  \n适合想探索AI副业的创作者、开发者和独立创业者，尤其是希望通过自媒体获取流量、围绕细分需求制作工具，或尝试将AI用于内容与服务的人。项目也欢迎贡献相关案例、文章、网站、博客和推文。",
+      "degraded": false
     }
   ]
 }
