@@ -133,6 +133,83 @@
       "one_liner": "Locally Uncensored：集聊天、创作与编程代理于一体的本地 AI 工作室。",
       "detail_md": "**解决什么问题**  \n它将本地 AI 的模型配置、聊天和图像、视频生成整合到一个桌面应用中，降低使用门槛；无需 Docker、终端或配置文件，安装后即可选择模型开始使用。\n\n**核心功能**  \n提供本地聊天、文档问答、语音、图像与视频创作、编程代理和工具型 Agent；支持模型管理、代码差异预览、运行测试，以及通过手机远程访问电脑上的应用。\n\n**技术亮点**  \n桌面端采用 Tauri v2 与 Rust，界面使用 React 19、TypeScript；图像和视频创作可通过应用管理的 ComfyUI 在本机运行，并提供一键安装、模型适配提示和统一作品库。\n\n**适合谁用**  \n适合希望在自己的电脑上使用 AI、重视本地运行与数据留存，又不想手动配置引擎的个人用户；也适合需要在同一工作流中完成对话、编程辅助和多媒体创作的人。",
       "degraded": false
+    },
+    {
+      "id": "cloudflare/security-audit-skill",
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "stars": 84666,
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "one_liner": "面向代码智能体的结构化安全审计技能。",
+      "detail_md": "**解决什么问题**  \n帮助你系统梳理代码库的信任边界与输入路径，减少安全审计遗漏，并避免把未经验证的猜测当成漏洞。审计结论以源代码证据和有界验证为依据。\n\n**核心功能**  \n按六阶段完成架构侦察、覆盖率驱动的漏洞排查、独立候选验证、结构化结果写入与校验、独立记录复核，以及报告生成；结果区分已确认、待验证和已排除。\n\n**技术亮点**  \n通过 `coverage-ledger.json` 规划并追踪审计覆盖，使用独立智能体交叉验证发现，并由 `validate-findings.cjs` 和 `validate-coverage-ledger.cjs` 校验结果。执行目标代码要求受操作系统强制的沙箱限制；无法安全验证时保留明确阻塞项。\n\n**适合谁用**  \n适合希望借助支持工具调用和并行子智能体的编程智能体，对单个代码库开展安全审计的开发者与安全团队；可按需求进行完整审计，也可用于聚焦式安全问题调查。",
+      "degraded": false
+    },
+    {
+      "id": "KKKKhazix/khazix-skills",
+      "owner": "KKKKhazix",
+      "name": "khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "stars": 23368,
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "one_liner": "面向 AI Agent 的实用技能与提示词开源集合。",
+      "detail_md": "**解决什么问题**  \n帮助你处理项目文档与记忆过期、产品研究缺少系统方法、长文写作风格难以复现，以及 AI 资讯获取不便等问题。\n\n**核心功能**  \n包含四项 Skill：`neat-freak` 对齐代码、文档与 Agent 记忆；`hv-analysis` 以纵向发展和横向竞品比较生成 PDF 研究报告；`khazix-writer` 按指定个人风格撰写公众号长文；`aihot` 查询日报、精选资讯及分类动态。另提供可直接粘贴使用的横纵分析 Prompt。\n\n**技术亮点**  \nSkill 遵循开放的 Agent Skills 标准，可用于 Claude Code、Codex、OpenCode、OpenClaw 等平台；资讯查询无需 API Key 或 MCP 配置，研究报告可由内置脚本转换为 PDF。\n\n**适合谁用**  \n适合希望让 AI 协助维护项目知识、开展产品或公司调研、创作中文长文，或及时跟进 AI 行业动态的人；未使用 Skill 的人也可通过 Prompt 版体验研究方法。",
+      "degraded": false
+    },
+    {
+      "id": "MervinPraison/PraisonAI",
+      "owner": "MervinPraison",
+      "name": "PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "stars": 9971,
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "one_liner": "PraisonAI 是用于构建与运行多智能体系统的框架。",
+      "detail_md": "**解决什么问题**  \n帮助你减少编排多个 AI 智能体的重复工作，让它们能够研究、规划并执行任务；适用于代码生成、内容创作、数据处理、客户支持和工作流自动化等场景。\n\n**核心功能**  \n支持从单个智能体扩展到多智能体协作，并提供提示词、记忆与知识上下文、工具调用、MCP、护栏与人工审批、反思执行，以及通过 `AgentFlow`、`route()`、`parallel()` 等方式编排任务。\n\n**技术亮点**  \n以五层智能体结构组织提示、上下文、工具与安全控制、执行循环和协作图；可用 Python SDK 快速启动，也支持 CLI、YAML 等低代码入口，并强调可扩展性与轻量使用。\n\n**适合谁用**  \n适合希望用 AI 自动化研究分析、软件开发、内容生产、数据管道或业务流程的开发者与团队；初学者可从单个 `Agent` 开始，需要更复杂任务时再组合多个智能体。",
+      "degraded": false
+    },
+    {
+      "id": "DietrichGebert/ponytail",
+      "owner": "DietrichGebert",
+      "name": "ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "stars": 209004,
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "one_liner": "Ponytail：让 AI 编程智能体像资深开发者一样，用最少代码解决问题。",
+      "detail_md": "**解决什么问题**  \nAI 智能体容易过度设计、重复造轮子，或为小需求引入不必要的依赖。Ponytail 用精简规则引导智能体先理解代码与需求，再选择足够且完整的方案，同时不牺牲安全、校验、错误处理和可访问性。\n\n**核心功能**  \n提供 `ponytail` 核心 skill，以及 `/ponytail-review` 代码审查和 `/ponytail-audit` 仓库审计；后两者检查问题并按优先级呈现。支持 lite、full、ultra 等强度级别，并为 Claude Code 提供显示成本、令牌、耗时、代码复用和测试状态的信息栏及本地看板。\n\n**技术亮点**  \n核心是一段可移植的提示词：优先复用仓库代码、标准库、平台能力和已安装依赖，最后才编写最少的新代码；非平凡逻辑应配小型测试。可通过插件、skill 或 `AGENTS.md` 接入多种智能体。\n\n**适合谁用**  \n使用 AI 智能体编写、修复或重构代码，想减少不必要代码与依赖，同时重视可维护性、测试和安全的开发者与团队。",
+      "degraded": false
+    },
+    {
+      "id": "weave-os/router",
+      "owner": "weave-os",
+      "name": "router",
+      "url": "https://github.com/weave-os/router",
+      "stars": 5897,
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "one_liner": "面向多模型的智能路由与代理服务。",
+      "detail_md": "**解决什么问题**  \n统一接入不同大模型服务，处理客户端与上游之间的格式差异，并根据路由策略选择模型，减少应用对单一厂商接口的绑定。\n\n**核心功能**  \n支持 Anthropic、OpenAI、Gemini 等格式的请求与响应转换，以及流式传输；提供模型目录、定价信息和多种路由策略，并由代理服务负责调度上游请求。\n\n**技术亮点**  \n转换层采用纯函数设计，不直接访问网络或数据库；流式转换避免缓存完整响应。项目按分层架构组织，由 `cmd/router/main.go` 组装具体适配器，并通过接口隔离路由核心与外部实现。\n\n**适合谁用**  \n适合需要统一调用多家模型、按策略路由请求，或自托管并集成不同模型供应商的团队与开发者。",
+      "degraded": false
+    },
+    {
+      "id": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "owner": "PathOfBuildingCommunity",
+      "name": "PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "stars": 2051,
+      "description": "",
+      "one_liner": "Path of Building 2 是《流亡黯道2》的离线角色构筑规划工具。",
+      "detail_md": "**解决什么问题**  \n帮助你在游戏外规划角色构筑，并估算技能伤害、生存属性及装备或天赋调整带来的影响，减少依赖游戏内逐项尝试的成本。\n\n**核心功能**  \n提供被动天赋树、技能与辅助宝石、装备配置和物品制作规划；支持查看计算明细、比较装备收益、生成分享码，并可从现有角色导入配置。\n\n**技术亮点**  \n计算会综合技能、增益、光环、诅咒及敌人抗性等因素；天赋树与攻防计算相互联动，支持召唤物、灵体保留和多套配置，并可展示属性计算过程。\n\n**适合谁用**  \n适合《流亡黯道2》玩家规划技能、天赋和装备，比较攻防表现并分享构筑；也适合希望参与功能开发、测试或数据维护的贡献者。",
+      "degraded": false
+    },
+    {
+      "id": "xtool-org/xtool",
+      "owner": "xtool-org",
+      "name": "xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "stars": 17260,
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "one_liner": "xtool：跨平台 SwiftPM iOS 应用构建与部署工具。",
+      "detail_md": "**解决什么问题**  \n降低 iOS 开发对 macOS 与 Xcode 的依赖，让开发者能在 Linux、Windows（通过 WSL）及 macOS 上构建和部署 iOS 应用。\n\n**核心功能**  \n将 SwiftPM 项目构建为 iOS 应用，可进行签名、生成 `.ipa` 并安装到设备；提供 `setup`、`auth`、`sdk`、`new`、`dev`、`devices`、`install` 等命令，也能程序化访问 Apple Developer Services。\n\n**技术亮点**  \n以 SwiftPM 和开放标准为基础，提供可复用的 `XKit` SwiftPM 库；Linux 上可从 Xcode XIP 提取并安装 Darwin Swift SDK，并借助 `usbmuxd` 与 iOS 设备通信。项目还支持通过 `xtool.yml` 配置资源、应用图标、`Info.plist` 和权限声明。\n\n**适合谁用**  \n希望在 Linux、WSL 或 macOS 上开发 SwiftPM iOS 应用、管理设备部署或集成 Apple Developer Services 的 Swift 开发者；也适合需要将 `XKit` 用作自有应用依赖的工具开发者。",
+      "degraded": false
     }
   ]
 }
