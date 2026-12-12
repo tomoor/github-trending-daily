@@ -166,6 +166,50 @@
       "one_liner": "xtool：跨平台构建和部署 iOS 应用的 Xcode 替代工具。",
       "detail_md": "**解决什么问题**  \n传统 iOS 开发通常依赖 macOS 和 Xcode；xtool 让你也能在 Linux、Windows（通过 WSL）上构建、签名并部署 iOS 应用。\n\n**核心功能**  \n可将 SwiftPM 项目构建为 iOS 应用，签名并安装到设备；提供设备查看、安装、卸载和启动命令，也能以编程方式访问 Apple Developer Services。\n\n**技术亮点**  \n以 Swift Package Manager 项目为基础，通过 Darwin Swift SDK 支持跨平台构建；可生成 `.app` 或 `.ipa`，并支持应用配置、资源、图标、权限及扩展。\n\n**适合谁用**  \n希望在 Linux、WSL 或 macOS 上开发、构建和真机测试 iOS 应用的 Swift 开发者；需要将 Apple 服务或 iOS 设备交互能力集成到自有 Swift 应用的开发者也可使用 `XKit`。",
       "degraded": false
+    },
+    {
+      "id": "BaaRai/ARTEX",
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "stars": 38673,
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "one_liner": "ARTEX 是面向授权安全测试的自主渗透测试平台。",
+      "detail_md": "**解决什么问题**  \n帮助安全人员在明确授权的范围内开展测试，并将任务执行、资产范围和测试结果集中管理；资产写入会经过规则校验，任务可设置允许范围与阻止规则。\n\n**核心功能**  \n提供 Web 控制台与 REST API，支持自主测试任务、LLM 配置、代理流量记录和任务归档；可通过 Docker Compose 部署，并使用 PostgreSQL 保存应用数据。\n\n**技术亮点**  \nGo 后端与 Next.js 静态前端可构建为多平台程序或容器镜像；代理部署支持 SSE 长连接。服务器与执行器采用不同权限，执行环境限制可写目录并隔离代理、工具及 MCP 子进程。\n\n**适合谁用**  \n适合在自建实验环境、测试自有系统，或持有书面授权的渗透测试与漏洞赏金范围内工作的安全研究人员和团队；未经明确授权，不应用于测试第三方系统。",
+      "degraded": false
+    },
+    {
+      "id": "CopilotKit/OpenBot",
+      "owner": "CopilotKit",
+      "name": "OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "stars": 15362,
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "one_liner": "OpenBot 是一个可部署的 AI 助手与智能体协作平台。",
+      "detail_md": "**解决什么问题**  \n它让个人或团队能通过对话把工作交给 Bot，并在需要时介入、审批或接管；Bot 的工具操作经服务端治理后才会触达计算机。\n\n**核心功能**  \n支持多个 Bot 协作、任务线程与持续指示；Bot 可操作受治理的浏览器计算机，并生成可持久保存的文档等产物。也提供例程、移动端聊天与通知，以及桌面端本机安装、连接云端或连接企业自托管实例。\n\n**技术亮点**  \n采用 AG-UI 连接不同框架的智能体，通过服务端处理工具调用与策略审计；应用由 React 前端、Hono API、PostgreSQL 和 CopilotKit Intelligence 等组成，并支持聊天内原生生成式界面。\n\n**适合谁用**  \n适合希望将重复或多步骤工作交由 AI 助手处理的个人、开发者和团队；可选择本机个人版、OpenBot Cloud，或企业云端与本地部署。自托管部署还可配置身份提供方、角色和审计导出。",
+      "degraded": false
+    },
+    {
+      "id": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 270904,
+      "description": "The agent that grows with you",
+      "one_liner": "Hermes Agent：可委派任务并持续工作的智能体助手。",
+      "detail_md": "**解决什么问题**  \n它面向不止于问答的工作场景：你可以交办调研、应用协作等任务，也可设置持续检查的例行任务；智能体能够了解工作方式，并在你离开时继续推进。\n\n**核心功能**  \n支持会话、智能体、例行任务和应用连接；技能可按需加载，跨会话文件、图片和链接可集中查看。桌面端还提供命令面板、工作侧栏等界面功能。\n\n**技术亮点**  \n项目包含桌面端与 CLI/TUI 等不同界面的本地化资源：桌面端使用 TypeScript 翻译字典，CLI 等目录则提供 YAML 文案；桌面端还支持中、英、日、法等多种语言。\n\n**适合谁用**  \n适合希望把多步骤工作交给智能体、需要连接常用应用，或想用技能扩展工作流程的个人与团队；也适合希望通过例行任务自动跟进特定事项的人。",
+      "degraded": false
+    },
+    {
+      "id": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars": 9273,
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "one_liner": "HentaiPark 是面向成年人的跨站内容浏览与管理客户端。",
+      "detail_md": "**解决什么问题**  \n分散在不同网站的作品难以统一发现、阅读和追踪；项目将跨站检索、内容消费与收藏管理整合到一个客户端，内容由第三方站点提供，应用不托管原站内容。\n\n**核心功能**  \n支持按分类跨站搜索，也可通过链接或番号直达作品；提供漫画、视频、小说等阅读与播放体验，以及收藏追更、订阅、离线下载、榜单和图片反搜。另有在线游戏、翻译与标签过滤、隐私控制及备份功能。\n\n**技术亮点**  \n站点能力采用插件契约扩展，覆盖搜索、作品详情、漫画章节、视频、小说和游戏等接口；支持 Android，也提供自托管 Web Beta。备份可保存收藏、进度、订阅与设置，但未加密，需妥善保管。\n\n**适合谁用**  \n适合已达到当地法定成年年龄、希望在一个应用中浏览多个第三方站点并管理阅读进度与收藏的人；各站点的功能和内容权限仍由原站决定。",
+      "degraded": false
     }
   ]
 }
