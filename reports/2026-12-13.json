@@ -133,6 +133,72 @@
       "one_liner": "HentaiPark：聚合多站成人内容的跨平台客户端",
       "detail_md": "**解决什么问题**  \n分散在不同网站的漫画、视频、小说等内容难以统一发现和管理；项目提供跨站检索入口，并集中整理收藏、进度与更新。\n\n**核心功能**  \n支持按分类与媒体类型搜索，也可通过链接或番号直达作品；提供漫画阅读、视频播放、小说阅读、在线游戏、收藏追更、离线下载、榜单、图片反搜、翻译过滤及备份。\n\n**技术亮点**  \n通过站点插件扩展内容来源，各插件运行于独立 JavaScript 环境并隔离 Cookie；安装前可审阅插件信息与风险。支持多语言界面及自托管 Web（Beta），但 Web 与 Android 数据独立。\n\n**适合谁用**  \n适合希望在一个客户端中跨站查找、阅读或观看成人内容，并管理收藏、阅读进度和离线资源的成年人；使用须符合当地法律，内容由第三方站点提供。",
       "degraded": false
+    },
+    {
+      "id": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "stars": 53137,
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "one_liner": "Shannon：面向 Web 应用与 API 的自主 AI 渗透测试工具。",
+      "detail_md": "**解决什么问题**  \n软件持续迭代，而人工渗透测试难以覆盖每次构建与发布；Shannon 支持按需测试，帮助缩小安全验证的时间间隔。\n\n**核心功能**  \n分析应用源代码以发现攻击路径，并对运行中的应用和 API 执行真实攻击；仅将有可行验证概念的漏洞纳入报告，覆盖注入、跨站脚本、SSRF、身份验证与授权问题。\n\n**技术亮点**  \n采用“无成功利用，不报告”的验证方式，结合浏览器自动化与命令行工具；可在本地或 CI 中运行，输出 PDF、Markdown、JSON 和 SARIF 2.1.0 报告，并通过 Docker 隔离执行。\n\n**适合谁用**  \n适合希望在开发、发布或 CI 流程中，为自有或获授权的 Web 应用和 API 做代码知情型安全测试的开发者与团队；需要自行提供模型凭据，并应使用本地、沙箱或预发布环境，测试结果仍需人工复核。",
+      "degraded": false
+    },
+    {
+      "id": "AlexsJones/llmfit",
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "stars": 40006,
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "one_liner": "llmfit：为本地硬件匹配合适的大语言模型。",
+      "detail_md": "**解决什么问题**  \n面对大量模型与不同硬件配置，难以判断哪些模型能运行、运行效果如何；llmfit 根据 CPU、RAM、GPU 和显存评估模型适配情况。\n\n**核心功能**  \n提供交互式终端界面与 CLI，可筛选、排序、比较和下载模型；支持硬件模拟、硬件需求规划、模型推荐及本地推理基准测试，也可查看社区实测性能。\n\n**技术亮点**  \n自动检测多种 CPU、GPU 与加速后端；按可用内存动态选择量化等级，并结合质量、速度、适配度和上下文计算综合评分。还识别 MoE 模型，支持 GPU、CPU 与混合卸载等运行模式。\n\n**适合谁用**  \n适合想在个人电脑或工作站上运行本地大模型、需要比较模型与硬件匹配度，或计划升级硬件的用户；也适合通过 CLI、JSON 输出或 OpenClaw 集成进行自动化推荐的人。",
+      "degraded": false
+    },
+    {
+      "id": "shiyu-coder/Kronos",
+      "owner": "shiyu-coder",
+      "name": "Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "stars": 48907,
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "one_liner": "Kronos：面向金融市场 K 线序列的开源基础模型。",
+      "detail_md": "**解决什么问题**  \n金融市场 K 线数据噪声高、具有独特时序特征，通用时间序列模型未必适配；Kronos 专为 OHLCV 等多维 K 线序列预训练，支持金融预测与量化任务。\n\n**核心功能**  \n提供不同规模的预训练模型；`KronosPredictor` 可从历史数据生成指定未来时段的价格、成交量等预测，也支持批量预测。项目还提供基于自定义 CSV 数据的微调流程，可训练 tokenizer 和 predictor，并用示例回测评估。\n\n**技术亮点**  \n采用两阶段架构：先将连续多维 K 线数据量化为分层离散 token，再由自回归 Transformer 学习 token 序列；预测支持温度、`top_p` 和多条采样路径，且会对输入归一化并在输出时还原。微调流程支持分布式训练。\n\n**适合谁用**  \n适合研究金融时间序列、需要预测多资产 K 线，或希望以自有 CSV 数据微调模型的开发者与研究人员。项目文档说明，示例回测仅用于演示，并非可直接用于生产的量化交易系统。",
+      "degraded": false
+    },
+    {
+      "id": "MervinPraison/PraisonAI",
+      "owner": "MervinPraison",
+      "name": "PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "stars": 10168,
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "one_liner": "PraisonAI：构建与运行多智能体工作流的 AI 框架。",
+      "detail_md": "**解决什么问题**  \n帮助开发者将 AI 模型、工具与多个智能体组织成可配置、可执行的任务流程，减少从单次模型调用到实际应用的集成工作。\n\n**核心功能**  \n支持单个或多个智能体、工作流、并行处理、交接与自主执行；可通过 YAML 配置，接入多种模型和自定义工具，并提供会话管理、调度、命令行交互及评估能力。\n\n**技术亮点**  \n提供 Python、TypeScript/JavaScript 与 Rust SDK；支持结构化输出、记忆与持久化，并具备权限控制、人类审批、护栏、遥测和追踪等机制，便于按需构建与监控应用。\n\n**适合谁用**  \n适合希望用代码或命令行构建 AI 助手、自动化流程与多智能体应用的开发者和团队，也适合需要配置工具、控制执行过程并跟踪运行情况的项目。",
+      "degraded": false
+    },
+    {
+      "id": "antoniaci/blackbird",
+      "owner": "antoniaci",
+      "name": "blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "stars": 10590,
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "one_liner": "Blackbird：跨平台用户名与邮箱 OSINT 搜索工具。",
+      "detail_md": "**解决什么问题**  \n帮助你反向查找用户名或邮箱在多个网络平台上的关联账户，减少逐站手动搜索的工作，并借助 WhatsMyName 数据提升用户名搜索的准确性。\n\n**核心功能**  \n支持单个、多个或文件批量输入用户名和邮箱；可筛选搜索站点、生成用户名变体，并提取公开资料元数据。结果可导出为 PDF、CSV、JSON，也可保存已发现账户的 HTTP 响应内容。\n\n**技术亮点**  \n以命令行脚本 `blackbird.py` 为入口，利用 WhatsMyName 站点数据执行搜索，并提供并发请求限制、超时和代理配置。可选 AI 根据已发现站点生成行为与技术分析；文档说明仅发送站点名称，且服务有每日额度限制。\n\n**适合谁用**  \n适合经授权开展数字调查、社交媒体研究、账户核验或数据收集的人员；搜索结果可能有误，使用时应核实信息并遵守授权与隐私要求。",
+      "degraded": false
+    },
+    {
+      "id": "abhinavxd/libredesk",
+      "owner": "abhinavxd",
+      "name": "libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "stars": 3857,
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "one_liner": "开源、自托管的客户支持平台，提供统一的工单与对话管理。",
+      "detail_md": "**解决什么问题**  \n帮助团队集中处理来自多个收件箱的客户对话，减少重复工作，并通过状态、标签、搜索和分配机制提升跟进效率。\n\n**核心功能**  \n支持多收件箱、精细权限、自动化规则、满意度调查、快捷回复模板、自动分配、SLA 管理、BI 数据分析及 AI 辅助改写；还可设置对话状态、标签并暂缓处理。\n\n**技术亮点**  \n后端采用 Go，前端使用 Vue 3；应用以单一二进制提供服务，包含前端资源。支持 Docker 部署，并使用 PostgreSQL 与 Redis；对话管理还集成自动化、SLA 和实时 WebSocket 更新。\n\n**适合谁用**  \n适合希望自主管理客户支持系统、需要协作处理多渠道对话并配置自动化流程的支持团队；项目目前处于 alpha 阶段，功能与 API 可能变化且尚未充分测试。",
+      "degraded": false
     }
   ]
 }
