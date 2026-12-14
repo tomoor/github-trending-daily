@@ -1,0 +1,138 @@
+{
+  "doc_token": "EotsdcvmuoaNmFx0UCTcOt3LnTc",
+  "doc_url": "https://my.feishu.cn/docx/EotsdcvmuoaNmFx0UCTcOt3LnTc",
+  "items": [
+    {
+      "id": "mksglu/context-mode",
+      "owner": "mksglu",
+      "name": "context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars": 39017,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "one_liner": "Context Mode：为 AI 编程代理减少上下文占用并保留可检索记录的本地工具。",
+      "detail_md": "**解决什么问题**  \n运行测试、读取日志或处理大文件时，工具输出可能大量占用对话上下文；Context Mode 将较大的输出存入本地索引，以精简内容和搜索入口替代整段输出。\n\n**核心功能**  \n提供 `ctx_execute` 沙箱执行、`ctx_index` 内容索引、`ctx_search` 搜索，以及 `ctx_resume` 会话恢复和 `ctx_stats` 用量统计；大输出可分块保存，之后按关键词查找。会话压缩后，它还能从日志构建状态摘要，并用指针保留较长记录的读取入口。\n\n**技术亮点**  \n使用 SQLite FTS5 建立词语与三元组索引，并以 BM25 排序；项目范围搜索还可融合时间新近度。数据保存在本机每项目数据库中，摘要按预算选择完整记录，不会截断记录正文。\n\n**适合谁用**  \n适合经常使用 AI 编程代理运行测试、分析日志或处理大量文件，并希望减少重复输出、在长任务或上下文压缩后找回历史信息的开发者。",
+      "degraded": false
+    },
+    {
+      "id": "DietrichGebert/ponytail",
+      "owner": "DietrichGebert",
+      "name": "ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "stars": 211905,
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "one_liner": "Ponytail：让 AI 编码智能体以最少代码交付可靠方案。",
+      "detail_md": "**解决什么问题**  \nAI 智能体容易过度设计，重复造轮子，写出冗长实现。Ponytail 引导智能体先理解代码和需求，再优先复用现有组件、标准库、平台能力或已安装依赖，减少不必要的代码、成本与耗时。\n\n**核心功能**  \n提供 `ponytail` 技能及 `lite`、`full`、`ultra` 模式；`/ponytail-review` 检查改动中的错误、安全、测试与性能问题，`/ponytail-audit` 按优先级审查整个仓库。Claude Code 还可显示任务成本、token、复用情况和测试状态。\n\n**技术亮点**  \n采用逐级决策规则，先检查需求是否必要，再考虑仓库已有实现、标准库、平台功能和依赖；不以压缩代码为目标，不删输入校验、错误处理、安全或无障碍保障。分支、循环、解析器及涉及金钱或安全的逻辑需配小型测试。\n\n**适合谁用**  \n使用 Claude Code、Codex 或其他支持技能与规则文件的 AI 编码智能体的开发者；尤其适合希望减少过度工程、复用现有代码，并重视安全、测试和可维护性的个人与团队。可通过插件或 `AGENTS.md` 接入不同智能体。",
+      "degraded": false
+    },
+    {
+      "id": "cloudflare/security-audit-skill",
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "stars": 87007,
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "one_liner": "面向代码智能体的安全审计技能，按流程发现并验证漏洞。",
+      "detail_md": "**解决什么问题**  \n帮助审计者避免只靠清单或单轮检查，系统梳理代码中的信任边界与输入路径，并区分已证实问题、待验证线索和已排除候选。\n\n**核心功能**  \n六阶段流程涵盖架构侦察、覆盖驱动的漏洞搜寻、独立候选验证、结构化 findings 输出、独立记录复核及报告生成；覆盖类型按目标选择，可涉及访问控制、注入、身份认证等。\n\n**技术亮点**  \n以 `coverage-ledger.json` 跟踪审计覆盖与状态，用 `report-schema.json` 和 Node.js 验证器检查结果；发现者与验证者相互独立，并要求在受限沙箱中执行目标代码，不满足安全条件时保留待验证状态。\n\n**适合谁用**  \n适合使用支持工具调用及并行子代理的编程智能体、希望开展单仓库安全审计的开发与安全团队；可通过 Skills CLI 安装，并由用户指定代码库与审计请求启动。",
+      "degraded": false
+    },
+    {
+      "id": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars": 11573,
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "one_liner": "成人内容聚合客户端，整合跨站发现、阅读、观看与管理。",
+      "detail_md": "**解决什么问题**  \n成人内容分散在不同第三方站点，查找、阅读观看与收藏管理不便；HentaiPark 将这些入口集中起来，并支持跨站搜索与内容整理。\n\n**核心功能**  \n支持漫画、视频、小说等内容的阅读或播放，收藏追更、订阅、离线下载与导出；还提供榜单、图片反搜、在线游戏、翻译过滤、隐私控制及备份。\n\n**技术亮点**  \n站点插件通过 `Park.register` 接入，按统一方法提供搜索、详情、章节、视频等能力；请求受站点域名、TLS 与重定向规则约束。界面支持多语言，诊断日志会过滤账号、Cookie、Token 等敏感信息。\n\n**适合谁用**  \n适合希望从一个客户端探索多个第三方内容站点、集中阅读观看并管理收藏与进度的成年人；项目要求使用者遵守所在地法律，内容由第三方站点提供，应用本身不托管原站内容。",
+      "degraded": false
+    },
+    {
+      "id": "koala73/worldmonitor",
+      "owner": "koala73",
+      "name": "worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "stars": 94135,
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "one_liner": "World Monitor：开源实时全球情报仪表盘。",
+      "detail_md": "**解决什么问题**  \n把分散在新闻、市场、冲突与基础设施等领域的信息整合到一个实时态势感知界面，帮助你更快理解事件关联，而不只浏览零散头条。\n\n**核心功能**  \n提供 3D 地球仪与平面地图图层、新闻和 AI 简报、国家风险评估、金融信号分析，以及用于运输路线分析和中断情景推演的工具；也支持 MCP 智能体接入。\n\n**技术亮点**  \n采用 TypeScript、Vite、deck.gl、MapLibre GL 与 Tauri 构建；支持浏览器端 ONNX AI、Ollama 本地模型，并提供 REST API、MCP Server 和多语言界面。\n\n**适合谁用**  \n适合记者、安全分析师、研究人员、运营与安全团队，以及关注投资、能源或全球局势、需要快速整合多源信息的人；项目提供六种面向不同领域的产品变体。",
+      "degraded": false
+    },
+    {
+      "id": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "stars": 53376,
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "one_liner": "面向 Web 应用与 API 的自主 AI 渗透测试工具。",
+      "detail_md": "**解决什么问题**  \n软件频繁发布，而人工渗透测试难以覆盖每次构建与版本更新，Shannon 旨在帮助团队持续发现运行中应用的安全风险，将测试前移至开发和交付流程。\n\n**核心功能**  \n分析目标源代码以梳理架构、数据流与潜在攻击路径，再对运行中的应用和 API 执行验证；覆盖注入、跨站脚本、SSRF、认证及授权问题，并生成 PDF、Markdown、JSON 和 SARIF 报告。只有具备可复现概念验证的漏洞才会列入报告。\n\n**技术亮点**  \n采用“无利用，不报告”原则，将代码分析、候选项归并、真实利用和结果验证串联；扫描运行在隔离的临时 Docker 容器中，可在本机或 CI 中执行，并支持 BYOK，即使用者提供模型凭据。\n\n**适合谁用**  \n适合希望在发布节奏中自动测试自有 Web 应用或 API 的开发者与安全团队，可用于本地、暂存环境及 CI；测试会实际执行攻击操作，应仅针对拥有或获明确授权的非生产环境，并由人员复核结果。",
+      "degraded": false
+    },
+    {
+      "id": "AlexsJones/llmfit",
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "stars": 40172,
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "one_liner": "llmfit：为本机硬件匹配合适的本地大语言模型。",
+      "detail_md": "**解决什么问题**  \n本地运行大语言模型前，往往难以判断模型是否能在自己的内存、CPU 和 GPU 上运行。llmfit 自动检测硬件并评估模型适配情况，减少手动估算和反复试跑。\n\n**核心功能**  \n提供交互式终端界面和命令行模式，按质量、速度、适配度和上下文等维度为模型评分；支持筛选、比较和下载模型，也可模拟不同硬件并规划运行模型所需的硬件。\n\n**技术亮点**  \n支持多 GPU、MoE 模型和动态量化选择，会从较高质量量化方案开始，逐级尝试适配内存的方案；速度既可估算，也可查看社区实测数据，并支持 Ollama、llama.cpp、MLX 等本地运行时。\n\n**适合谁用**  \n适合希望在个人电脑或工作站本地运行 LLM、需要按现有硬件挑选模型的人；也适合计划升级硬件、比较不同配置下模型表现，或管理本地模型与运行时的用户。",
+      "degraded": false
+    },
+    {
+      "id": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 271645,
+      "description": "The agent that grows with you",
+      "one_liner": "Hermes Agent：可扩展的多平台 AI 智能体。",
+      "detail_md": "**解决什么问题**  \n帮助你在不同工作场景中使用 AI 助手，并跨会话保留记忆、查找历史对话；也支持通过消息平台与智能体交互。\n\n**核心功能**  \n提供终端、浏览器、记忆、技能、计划任务及委派等能力；支持 MCP 服务器接入、会话搜索与恢复，并可连接 Telegram、Discord、Slack 等平台。\n\n**技术亮点**  \n会话与消息使用 SQLite 持久化，并以 FTS5 支持全文检索；提供中日韩文本搜索支持、崩溃恢复及跨会话记忆。标题可先快速生成，再由低成本模型优化，且不会覆盖用户手动命名。\n\n**适合谁用**  \n适合希望通过 CLI、桌面端或消息平台使用 AI，自动处理重复任务、扩展工具能力，并需要保存会话和个人记忆的开发者与日常用户。",
+      "degraded": false
+    },
+    {
+      "id": "shiyu-coder/Kronos",
+      "owner": "shiyu-coder",
+      "name": "Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "stars": 49053,
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "one_liner": "面向金融市场K线预测的开源基础模型。",
+      "detail_md": "**解决什么问题**  \n金融K线数据噪声高、形态复杂，通用时间序列模型未必适配其特性。Kronos针对OHLCV等多维市场数据进行预训练，提供面向金融序列的预测基础能力。\n\n**核心功能**  \n可根据历史K线和时间戳生成未来价格、成交量及成交额预测；支持控制预测长度与采样参数，也能批量预测多条序列。项目提供预训练模型，并支持使用自有CSV数据微调分词器和预测模型。\n\n**技术亮点**  \n采用两阶段架构：先将连续K线量化为层级离散token，再由自回归Transformer学习并预测token序列。`KronosPredictor`负责数据预处理、归一化、推理及反归一化；模型提供不同参数规模和上下文长度供选择。\n\n**适合谁用**  \n适合研究金融时间序列预测、希望以预训练模型开展实验，或需在自有行情数据上微调的开发者与量化研究人员。项目还提供基于Qlib的微调与回测示例，但文档明确说明示例策略并非可直接用于生产的交易系统。",
+      "degraded": false
+    },
+    {
+      "id": "MervinPraison/PraisonAI",
+      "owner": "MervinPraison",
+      "name": "PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "stars": 10276,
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "one_liner": "PraisonAI 是用于构建和运行 AI 智能体的多语言框架。",
+      "detail_md": "**解决什么问题**  \n帮助开发者把大语言模型、工具和任务流程组合成可执行的智能体应用，并支持从简单助手扩展到多智能体协作。\n\n**核心功能**  \n提供智能体与工作流、工具调用、结构化输出、异步和并行处理；还包含会话管理、评估、遥测，以及命令行等使用方式。\n\n**技术亮点**  \n支持 Python、TypeScript/JavaScript 和 Rust SDK；架构强调轻量、协议驱动与按需加载，并以功能追踪器记录不同 SDK 的实现进度。\n\n**适合谁用**  \n适合希望用代码或 YAML 配置智能体的开发者与团队，也适用于需要接入多种工具、构建自动化流程或评估智能体表现的项目。",
+      "degraded": false
+    },
+    {
+      "id": "antoniaci/blackbird",
+      "owner": "antoniaci",
+      "name": "blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "stars": 10836,
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "one_liner": "Blackbird：跨平台用户名与邮箱 OSINT 搜索工具。",
+      "detail_md": "**解决什么问题**  \n当你需要核查某个用户名或邮箱在不同网络平台上是否存在关联账号时，Blackbird 可集中执行反向搜索，减少逐个平台手动查找的工作；项目说明其搜索覆盖 600 多个平台。\n\n**核心功能**  \n支持单个或多个用户名、邮箱搜索，也可从文件批量读取目标；找到账号后，可提取公开资料中的部分元数据，并将结果导出为 PDF、CSV 或 JSON。还可启用 AI，根据发现的平台名称生成行为与技术概述，AI 功能受每日额度限制。\n\n**技术亮点**  \n项目以 Python 命令行脚本 `blackbird.py` 为入口，结合 WhatsMyName 数据进行账号核验；用户名搜索采用异步请求，并以并发限制控制同时进行的站点检查。搜索还支持站点筛选、用户名变体生成及多种结果导出；AI 分析仅发送发现的站点名称。\n\n**适合谁用**  \n适合在获准范围内开展数字调查、公开社交账号研究、信息核验或数据收集分析的人员；使用时应遵守授权与适用规则，并注意搜索结果可能有误，需自行核实。",
+      "degraded": false
+    },
+    {
+      "id": "abhinavxd/libredesk",
+      "owner": "abhinavxd",
+      "name": "libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "stars": 4169,
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "one_liner": "开源自托管的客户支持平台，提供一体化工单与对话管理。",
+      "detail_md": "**解决什么问题**  \n帮助团队集中管理来自多个收件箱的客户对话，减少重复处理，并掌握响应时效与客户满意度。\n\n**核心功能**  \n支持多收件箱、细粒度权限、自动化规则、宏模板、标签与自定义状态、会话自动分配、SLA 管理和 CSAT 调查；还提供 AI 辅助回复改写、搜索及快捷命令栏。\n\n**技术亮点**  \n后端以 Go 实现，前端采用 Vue 3；应用可构建为包含前端静态资源的单一二进制。会话管理配合后台队列处理消息，系统还运行自动化、分配和 SLA 等后台任务。\n\n**适合谁用**  \n适合希望自托管客户支持系统、需要团队协作处理客户会话，并希望按自身流程配置权限、自动化和响应目标的组织。项目目前处于 alpha 阶段，功能和 API 可能变化，尚未完全测试。",
+      "degraded": false
+    }
+  ]
+}
