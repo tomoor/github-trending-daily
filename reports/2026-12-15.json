@@ -1,0 +1,149 @@
+{
+  "doc_token": "Q1Xpdn2qPoSMe6xqIAIccU41nDh",
+  "doc_url": "https://my.feishu.cn/docx/Q1Xpdn2qPoSMe6xqIAIccU41nDh",
+  "items": [
+    {
+      "id": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars": 104099,
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "one_liner": "将 HTML 创作为可预览、可复现渲染的视频。",
+      "detail_md": "**解决什么问题**  \nHyperFrames 让你用网页技术制作视频，避免依赖专有时间轴格式或必须使用 React 的创作方式；同一输入可稳定生成相同画面，适用于本地制作与自动化渲染。\n\n**核心功能**  \n项目提供命令行工具，用于搭建、预览、检查和渲染视频项目；可通过 HTML 数据属性定义画面、时间与轨道，并用可按时间定位的动画制作效果。还包含可复用素材目录、浏览器编辑器、嵌入式播放器及 AWS Lambda 分布式渲染支持。\n\n**技术亮点**  \n以 HTML、CSS 和媒体文件描述视频，不要求构建步骤；渲染器在无头 Chrome 中逐帧定位，再通过 FFmpeg 编码并混合音频。动画可接入 GSAP、CSS、Lottie、Three.js、Anime.js、WAAPI 或自定义适配器，便于在浏览器预览并用于 CI 和回归测试。\n\n**适合谁用**  \n适合熟悉 HTML/CSS 的视频创作者与开发者，也适合使用 Claude Code、Codex、Cursor 等支持技能的 AI 编程代理，以及需要本地批量制作、自动化检查或分布式渲染的团队。",
+      "degraded": false
+    },
+    {
+      "id": "mksglu/context-mode",
+      "owner": "mksglu",
+      "name": "context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars": 40298,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "one_liner": "面向编程智能体的本地上下文管理插件。",
+      "detail_md": "**解决什么问题**  \n智能体读取文件、运行命令或获取网页时，大量原始输出会占用上下文窗口；Context Mode 将完整输出保存在本机索引中，只把精简结果交给智能体，减少上下文负担。\n\n**核心功能**  \n`ctx_execute` 在沙箱中运行代码并仅返回打印内容；`ctx_index` 保存文件、文本或网页，`ctx_search` 检索索引；`ctx_resume` 帮助压缩后的会话恢复状态，另有批量处理、统计、诊断和数据清理工具。\n\n**技术亮点**  \n通过钩子检查工具调用，并以本机 SQLite FTS5 建立可搜索索引；搜索结合 BM25 与 Reciprocal Rank Fusion，压缩恢复状态限制在 2,048 字节。插件支持 11 种编程智能体，索引和使用数据保存在本机。\n\n**适合谁用**  \n适合使用 Claude Code、Codex、Gemini CLI 等编程智能体，且经常处理长日志、大型文件、测试或构建输出，或需要跨上下文压缩继续工作的开发者；项目强调本地运行和离线使用。",
+      "degraded": false
+    },
+    {
+      "id": "abhinavxd/libredesk",
+      "owner": "abhinavxd",
+      "name": "libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "stars": 4945,
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "one_liner": "LibreDesk 是一款可自托管的开源客户支持平台。",
+      "detail_md": "**解决什么问题**  \n帮助团队集中管理不同渠道的客户对话，减少重复处理，并便于跟进服务进度与客户满意度。\n\n**核心功能**  \n支持多收件箱、团队与坐席权限、自动分配和规则自动化；可用标签、状态、暂缓和搜索整理对话，并提供宏模板、CSAT 调查、SLA 提醒、BI 数据分析及 AI 辅助润色回复。\n\n**技术亮点**  \n后端采用 Go，前端使用 Vue 3；以单一二进制应用交付，支持 Docker 或二进制部署。模块覆盖对话、用户、自动化及 SLA 等管理能力，并支持多语言界面。\n\n**适合谁用**  \n适合希望自行部署客户支持系统、需要协作处理多团队对话，并重视权限配置、工作流自动化和服务时限管理的组织。",
+      "degraded": false
+    },
+    {
+      "id": "horizon-rust/horizon",
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "stars": 12862,
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "one_liner": "Horizon：用 Rust 重建 Minecraft Java 版的原生游戏项目。",
+      "detail_md": "**解决什么问题**  \n希望在不依赖 Java 的原生程序中游玩 Minecraft Java Edition，同时保留原版规则、地形和既有世界存档。\n\n**核心功能**  \n提供游戏客户端与启动器，支持生存、创造、极限模式、多人联机、原版世界生成、生物与红石；也支持模组、资源包及服务器相关功能。\n\n**技术亮点**  \n项目以 Rust 原生实现 Minecraft Java Edition 26.3，并以对照原版的测试验证行为一致性；支持 Windows、macOS、Linux。README 报告，在指定硬件与对比配置下，启动约 3 秒，并有 31%–38% 的帧率提升。\n\n**适合谁用**  \n适合想原生运行 Minecraft Java 版、继续使用现有世界或体验多人游戏的玩家，也适合 Rust 开发者与贡献者参与开发和验证。",
+      "degraded": false
+    },
+    {
+      "id": "openai/skills",
+      "owner": "openai",
+      "name": "skills",
+      "url": "https://github.com/openai/skills",
+      "stars": 29845,
+      "description": "Skills Catalog for Codex",
+      "one_liner": "面向 Codex 的技能集合，提供可复用的任务指引与工具能力。",
+      "detail_md": "**解决什么问题**  \n将特定任务的操作经验整理为可触发、可复用的技能，帮助 Codex 按明确指引完成工作；技能说明何时适用，正文提供执行步骤。\n\n**核心功能**  \n涵盖创建可跨目录使用的命令行工具、编写技能与资源、查阅 OpenAI 文档，以及目标定义等工作流；CLI Creator 强调稳定命令、JSON 输出和配套技能。\n\n**技术亮点**  \n技能采用带 YAML 元数据的 `SKILL.md`，可选附带脚本、参考资料和资源；`agents/openai.yaml` 可配置面向界面的名称、简介与提示。CLI 指引根据场景选择 Rust、TypeScript 或 Python，并倡导可组合的命令设计。\n\n**适合谁用**  \n适合希望为 Codex 增加专门工作指引的开发者，以及需要构建 API 命令行工具、整理可复用流程或定义可验证目标的团队。",
+      "degraded": false
+    },
+    {
+      "id": "Alishahryar1/free-claude-code",
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "stars": 79997,
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "one_liner": "Free Claude Code：连接多种编程助手与 AI 模型的本地代理。",
+      "detail_md": "**解决什么问题**  \n不同编程助手、模型服务商和 API 协议彼此分散，切换模型或遇到服务限流、故障时也可能影响开发流程。Free Claude Code（FCC）提供本地代理，让多种客户端能够使用不同提供商的模型，并通过重试和回退提升请求连续性。\n\n**核心功能**  \n支持 Claude Code、Codex、VS Code Chat 等编程助手，提供 Anthropic Messages、OpenAI Chat Completions、Responses 和 Gemini 接口；可配置多家云端或本地模型服务商，并支持模型路由、备用模型及多 API 密钥回退。\n\n**技术亮点**  \n保留原生流式输出、工具调用与交错思考；具备自动重试、限流、并发控制和模型／提供商回退。面向 OpenAI 兼容服务，还可从超出输出 token 上限的错误中学习模型限制，并在后续请求中提前调整。\n\n**适合谁用**  \n希望在终端、桌面应用、IDE、浏览器或 Discord、Telegram 中使用不同 AI 模型的开发者；也适合需要接入本地模型、统一 API 调用，或在服务商限流及故障时保持工作流的团队与个人。",
+      "degraded": false
+    },
+    {
+      "id": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars": 14898,
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "one_liner": "成人内容聚合客户端，支持跨站发现、阅读与管理。",
+      "detail_md": "**解决什么问题**  \n成人内容分散在不同站点，查找、阅读观看和追踪更新不便；HentaiPark 将多类内容与跨站检索、收藏管理整合到一个客户端。内容来自第三方站点，应用不托管原站内容。\n\n**核心功能**  \n支持漫画、视频、小说、游戏等内容的跨站搜索与浏览，并提供阅读播放、收藏追更、离线下载、榜单和图片反搜；还包括翻译与标签过滤、隐私设置及数据备份。各站点具体能力可能不同，以应用内显示为准。\n\n**技术亮点**  \n通过站点插件适配不同来源，插件可提供搜索、详情、章节、视频和游戏资源等能力；应用支持多语言界面。支持 Android 7.0 及以上，也提供 iOS 与自托管 Web（Beta）使用方式。\n\n**适合谁用**  \n适合希望在一个客户端中发现、阅读或观看成人内容，并整理收藏、进度与离线资源的成年人；使用须符合当地法律，且部分站点功能依赖原站支持。",
+      "degraded": false
+    },
+    {
+      "id": "AlexsJones/llmfit",
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "stars": 40736,
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "one_liner": "根据本机硬件评估本地大语言模型适配度的终端工具。",
+      "detail_md": "**解决什么问题**  \n模型众多、硬件资源有限，难以判断哪些模型能运行、运行效果如何；llmfit 检测 CPU、RAM、GPU 与显存，评估模型适配情况。\n\n**核心功能**  \n提供交互式 TUI 和 CLI，按质量、速度、适配度和上下文为模型评分；支持模型搜索、筛选、比较、下载管理，以及硬件模拟和 Plan 模式，估算目标模型所需硬件。\n\n**技术亮点**  \n支持多 GPU 显存汇总、MoE（混合专家）模型及动态量化选择；根据硬件和模型参数估算速度，也可查看社区实测 tok/s、TTFT 与 VRAM 数据。\n\n**适合谁用**  \n想在本机运行 LLM、需要按现有或计划中的硬件挑选模型的用户；也适合希望比较本地运行时、估算性能或查看不同硬件实测表现的人。",
+      "degraded": false
+    },
+    {
+      "id": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "stars": 54048,
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "one_liner": "Shannon 是一款结合源码分析与实战验证的 AI 渗透测试工具。",
+      "detail_md": "**解决什么问题**  \n软件快速迭代，但人工渗透测试难以频繁覆盖每次构建与发布；Shannon 支持按需测试 Web 应用及 API，帮助及早发现可利用的安全问题。\n\n**核心功能**  \n分析源代码以定位攻击路径，并对运行中的目标执行真实攻击；仅将有可行概念验证的漏洞纳入报告。支持认证测试，可输出 PDF、Markdown、JSON 和 SARIF 2.1.0，并可在本地或 CI 中运行。\n\n**技术亮点**  \n采用“无利用，不报告”的验证原则；通过 Docker 临时工作容器执行扫描，目标仓库以只读方式挂载，结果写入本地工作区。可自带模型密钥，连接支持的模型服务或本地模型。\n\n**适合谁用**  \n适合希望在开发与 CI/CD 流程中测试自有 Web 应用或 API 的开发者和团队；测试仅限自有或获书面授权的环境，不应针对生产系统运行。Shannon 是开源工具，采用 AGPL-3.0 许可。",
+      "degraded": false
+    },
+    {
+      "id": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 272280,
+      "description": "The agent that grows with you",
+      "one_liner": "Hermes Agent 是集成对话、工具与管理面板的智能代理项目。",
+      "detail_md": "**解决什么问题**  \n为需要使用智能代理、执行任务并管理运行配置的人，提供统一的交互与管理入口；浏览器管理面板覆盖配置、会话、定时任务、技能、分析、密钥和消息集成。\n\n**核心功能**  \n支持代理对话与工具活动查看，并可通过 Web UI 管理会话、配置、插件和技能；项目还提供 CLI/TUI 消息本地化，以及桌面端和浏览器面板的中文界面。\n\n**技术亮点**  \n采用 FastAPI 服务端与 React 管理界面；管理 API 支持多配置文件隔离，客户端会为相关请求附加配置文件参数，并携带会话令牌。文件浏览等功能设有敏感路径保护。\n\n**适合谁用**  \n适合希望在终端或浏览器中使用代理、管理技能与插件、查看会话并配置自动化任务的个人和团队；多语言目录也便于不同语言的用户操作相关界面。",
+      "degraded": false
+    },
+    {
+      "id": "qbittorrent/qBittorrent",
+      "owner": "qbittorrent",
+      "name": "qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "stars": 42594,
+      "description": "qBittorrent BitTorrent client",
+      "one_liner": "qBittorrent：跨平台的开源 BitTorrent 下载客户端。",
+      "detail_md": "**解决什么问题**  \n帮助你通过 BitTorrent 网络获取和分享文件，并提供管理下载任务的工具。项目介绍将其描述为基于 Qt 与 libtorrent-rasterbar 的高级客户端。\n\n**核心功能**  \n支持 torrent 下载管理、WebUI 操作，并提供 RSS 订阅与剧集筛选、搜索功能；历史更新还记录了并行搜索和 WebUI 改进。\n\n**技术亮点**  \n以 C++ 开发，使用 Qt 工具包和 libtorrent-rasterbar；桌面端还展示 Qt、libtorrent、Boost、OpenSSL 与 zlib 等构建所用库的版本。\n\n**适合谁用**  \n适合需要图形界面或浏览器界面管理 torrent 任务、使用 RSS 追踪内容，或希望通过搜索功能查找资源的人。",
+      "degraded": false
+    },
+    {
+      "id": "openai/openai-cookbook",
+      "owner": "openai",
+      "name": "openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "stars": 78109,
+      "description": "Examples and guides for using the OpenAI API",
+      "one_liner": "OpenAI Cookbook：面向开发者的 API 实践指南。",
+      "detail_md": "**解决什么问题**  \n帮助开发者理解如何使用 OpenAI 技术构建应用，并通过实用模式、可运行示例和指南减少摸索成本。\n\n**核心功能**  \n收录 Jupyter 笔记本、Python 脚本与专题文章，涵盖 API 用法和常见工作流；内容按主题组织，新内容可登记到 `registry.yaml` 并发布至 Cookbook 网站。\n\n**技术亮点**  \n示例强调可复现：说明依赖与前置条件、运行笔记本并验证结构；代码示例应保护密钥、注明外部服务要求，并在适用时使用模拟响应或明确的选择加入步骤。\n\n**适合谁用**  \n适合希望学习 OpenAI API、搭建或改进应用的开发者，也欢迎贡献修正和实用工作流的社区成员；阅读时应结合各示例自身的依赖、权限和服务成本说明。",
+      "degraded": false
+    },
+    {
+      "id": "Genymobile/scrcpy",
+      "owner": "Genymobile",
+      "name": "scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "stars": 157773,
+      "description": "Display and control your Android device",
+      "one_liner": "scrcpy：跨平台的安卓设备投屏与控制工具。",
+      "detail_md": "**解决什么问题**  \n让你通过电脑查看和操作安卓设备，免去直接在设备上处理内容的麻烦；支持 USB 或 TCP/IP 连接，无需 root，也无需在设备上安装应用。\n\n**核心功能**  \n镜像设备画面并用电脑键盘、鼠标控制；支持音频转发、录制、双向复制粘贴、虚拟显示、摄像头镜像、游戏手柄，以及 Linux 上的 V4L2 摄像头输出。\n\n**技术亮点**  \n采用电脑端客户端与设备端服务端协作，通过 ADB 启动服务端，并以独立 socket 传输视频、音频和控制消息；客户端解码并尽快显示画面，以降低延迟。项目强调轻量与性能，画面帧率可达 30～120 fps，且不会在设备上留下永久安装。\n\n**适合谁用**  \n适合需要在电脑上演示、查看或操作安卓设备的开发者、测试人员及日常用户；可运行于 Linux、Windows 和 macOS，设备至少需要 Android 5.0，音频转发需要 Android 11 或更新版本。",
+      "degraded": false
+    }
+  ]
+}
