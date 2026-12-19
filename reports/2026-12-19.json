@@ -1,0 +1,149 @@
+{
+  "doc_token": "PKbEdbZMpoeWxlxt0YTcYOpqnKg",
+  "doc_url": "https://my.feishu.cn/docx/PKbEdbZMpoeWxlxt0YTcYOpqnKg",
+  "items": [
+    {
+      "id": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars": 352022,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "one_liner": "面向 AI 编程代理的工程技能集，帮助团队以可控流程构建软件。",
+      "detail_md": "**解决什么问题**  \nAI 代理可能误解需求、调试缺乏反馈，或让代码库变得难以维护。本项目提供可组合的工程实践，帮助减少沟通偏差、改善反馈循环，并保持开发者对流程的掌控。\n\n**核心功能**  \n涵盖需求澄清与领域建模、规格和任务拆分、TDD 实现、疑难问题诊断、代码审查、架构改进及研究；也提供交接、教学和写作等效率工具。技能既可由用户显式调用，也可由代理按任务自动调用。\n\n**技术亮点**  \n技能以独立、可组合的形式组织，支持多种 AI 编程代理，并提供插件或技能文件安装方式。工作流连接讨论、规格、阻塞关系明确的任务与实现；部分流程还支持后台代理并行研究或执行任务。\n\n**适合谁用**  \n适合使用 Claude Code、Codex、GitHub Copilot 等 AI 编程工具的开发者和团队，尤其是希望明确需求、分步交付、规范测试与审查，并持续维护代码库架构的人。",
+      "degraded": false
+    },
+    {
+      "id": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars": 3991,
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "one_liner": "cinetic：让编程智能体用代码创作产品短片的技能。",
+      "detail_md": "**解决什么问题**  \n帮助产品团队把产品发布、版本更新和功能演示的创意，转化为清晰、有节奏且可交付的短片；通过先写并检查文案、再制作画面，减少信息含糊、画面呆板和音画不同步等问题。\n\n**核心功能**  \n从简报生成创作方向、脚本、分镜和时间线，提供更新视频、界面演示、社交广告等模板；支持品牌素材、字体、音乐和产品界面制作，并生成横屏、竖屏等成片及海报、循环动画等交付物。\n\n**技术亮点**  \n以统一节拍网格衔接画面、声音与质量检查；默认使用 Remotion（React），也支持 HyperFrames（HTML、GSAP）。项目包含文字动画、渲染与音画同步审计、画面检测和交付检查，帮助把创作流程落实为可复核的工程步骤。\n\n**适合谁用**  \n适合希望制作产品发布短片、版本更新视频、功能演示、社交媒体广告或品牌动画的产品团队与创作者；尤其适合已使用编程智能体，并能准备产品资料、品牌素材及授权音乐的用户。",
+      "degraded": false
+    },
+    {
+      "id": "openai/plugins",
+      "owner": "openai",
+      "name": "plugins",
+      "url": "https://github.com/openai/plugins",
+      "stars": 11991,
+      "description": "OpenAI Plugins",
+      "one_liner": "Codex 插件示例集合，展示技能与外部服务集成方式。",
+      "detail_md": "**解决什么问题**  \n帮助开发者和团队将 Codex 扩展到具体工作流中，减少在设计、开发、项目协作及外部服务操作上的重复劳动。\n\n**核心功能**  \n仓库收录多种插件示例，涵盖 Figma 设计转代码、Notion 知识管理、iOS 与 Web 开发，以及其他领域工作流。插件可包含技能、应用或 MCP 配置、代理、命令、钩子和资源文件，并通过清单描述插件信息。默认市场清单指向标准插件目录，另提供 API Key 登录用户使用的市场清单。\n\n**技术亮点**  \n采用按插件目录组织的结构；每个插件以 `.codex-plugin/plugin.json` 为必需清单，可按需组合技能与服务配置，适合参考和扩展。\n\n**适合谁用**  \n希望了解 Codex 插件结构、构建自定义工作流，或寻找设计、开发与协作场景集成示例的开发者和团队。",
+      "degraded": false
+    },
+    {
+      "id": "php/php-src",
+      "owner": "php",
+      "name": "php-src",
+      "url": "https://github.com/php/php-src",
+      "stars": 41979,
+      "description": "The PHP Interpreter",
+      "one_liner": "PHP 源码仓库，提供 PHP 解释器及其核心扩展。",
+      "detail_md": "**解决什么问题**  \n为 PHP 语言提供官方解释器实现及常用扩展，使 PHP 程序能够运行，并支持 Web 开发等通用编程场景。\n\n**核心功能**  \n包含 PHP 解释器、核心扩展、SAPI 模块和连接引擎与扩展的主程序组件；仓库还提供构建、安装及测试支持。\n\n**技术亮点**  \n解释器及大多数内置扩展以 C 编写；项目包含大量扩展，并提供测试套件，可运行全部测试或指定目录测试。\n\n**适合谁用**  \n适合 PHP 开发者了解、构建或测试语言运行时，也适合希望参与解释器、内置扩展、测试和文档维护的贡献者；深入开发建议具备一定 C 语言知识。",
+      "degraded": false
+    },
+    {
+      "id": "google-gemini/gemini-skills",
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "stars": 6566,
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "one_liner": "为 Gemini API 开发提供可安装的技能指南与实践参考。",
+      "detail_md": "**解决什么问题**  \n开发者接入 Gemini API 时，常需查找 SDK 用法、模型能力与接口规范。本项目将这些开发参考整理为技能，帮助构建 Gemini 应用时快速查阅，并提醒使用当前 SDK 和 API 规范。\n\n**核心功能**  \n仓库目前提供 `gemini-api-dev` 技能，涵盖文本生成、多模态理解、函数调用、结构化输出、代码执行、上下文缓存和嵌入；还包含 Python、JavaScript/TypeScript、Go、Java 的 SDK 示例，以及模型和迁移相关指引。\n\n**技术亮点**  \n内容覆盖多种语言 SDK，并强调以最新 REST API Discovery 规范作为接口定义依据；技能可通过 `npx skills` 或 Context7 CLI 浏览、安装，适合融入现有开发流程。\n\n**适合谁用**  \n适合正在开发 Gemini 驱动应用的工程师，以及需要了解 Gemini API、SDK、模型交互和多模态能力的开发者；它提供的是开发参考技能，而非独立运行的应用。",
+      "degraded": false
+    },
+    {
+      "id": "commaai/openpilot",
+      "owner": "commaai",
+      "name": "openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "stars": 65831,
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "one_liner": "开源驾驶辅助系统，为兼容车辆提供巡航与车道居中能力。",
+      "detail_md": "**解决什么问题**  \nopenpilot 为已有驾驶辅助功能的车辆增强自适应巡航和车道居中体验，利用车辆现有的转向、油门和制动接口辅助驾驶；它不是自动驾驶系统，驾驶员必须始终保持注意并准备接管。\n\n**核心功能**  \n提供自适应巡航、自动车道居中、前方碰撞预警和车道偏离预警；行驶中还可通过面向驾驶员的摄像头监测注意力并发出提醒。支持车型需具备相应的原车驾驶辅助接口。\n\n**技术亮点**  \n通过摄像头感知道路并规划行驶路径，结合车辆接口输出转向、加速和制动控制；项目覆盖多种车型，并采用软件在环、硬件在环及实车测试，安全相关部分遵循相应规范。\n\n**适合谁用**  \n适合使用兼容车型及 comma 设备、希望体验开源驾驶辅助的驾驶者，也适合研究或参与驾驶辅助软件开发的工程师。使用者须核对车型与设备支持情况，遵守当地法规，并始终负责驾驶和安全。",
+      "degraded": false
+    },
+    {
+      "id": "shanraisshan/claude-code-best-practice",
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "stars": 73550,
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "one_liner": "Claude Code 最佳实践与智能体工程参考手册",
+      "detail_md": "**解决什么问题**  \n帮助开发者理解并有效运用 Claude Code，避免只把它当作聊天工具；梳理代理式开发中命令、智能体、技能和上下文管理等概念，降低搭建工作流的门槛。\n\n**核心功能**  \n提供 Claude Code 的最佳实践、配置与实现示例，覆盖子代理、命令、技能、钩子、MCP、记忆和设置；汇集开发工作流、技巧、专题报告，并以天气示例演示命令→代理→技能的协作流程。\n\n**技术亮点**  \n强调将 Claude Code 原生组件组合成可复用的工程流程，而非单一提示词技巧；示例展示命令负责交互与编排、代理调用预加载技能处理任务、独立技能生成输出，并介绍研究、规划、执行、审查到交付的工作流。\n\n**适合谁用**  \n适合正在使用或准备采用 Claude Code 的开发者、团队技术负责人及 AI 工程实践者，尤其适合希望系统学习其扩展机制、改进日常编码流程，并参考现成模式构建团队工作流的人。",
+      "degraded": false
+    },
+    {
+      "id": "obra/superpowers",
+      "owner": "obra",
+      "name": "superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 340426,
+      "description": "An agentic skills framework & software development methodology that works.",
+      "one_liner": "为编程智能体提供可组合技能与软件开发工作流的框架。",
+      "detail_md": "**解决什么问题**  \nSuperpowers 让编程智能体在动手写代码前先理解需求、梳理设计并制定计划，减少跳过测试、盲目实现和偏离目标等问题。它通过明确的开发流程，让智能体的工作更有章法。\n\n**核心功能**  \n提供需求梳理、实现规划、测试驱动开发、系统化调试、代码审查、并行子智能体协作和分支收尾等技能；可按任务触发相应流程，支持逐项执行与检查。\n\n**技术亮点**  \n技能内容与具体编程智能体平台解耦，核心技能可跨平台复用，再通过各平台的工具映射和启动注入接入；工作流强调 RED-GREEN-REFACTOR、简化复杂度及验证证据。\n\n**适合谁用**  \n适合使用 Claude Code、Codex、Cursor、Gemini CLI 等编程智能体的开发者与团队，尤其适用于希望规范需求分析、测试、调试、审查和协作流程的项目。",
+      "degraded": false
+    },
+    {
+      "id": "unitycatalog/unitycatalog",
+      "owner": "unitycatalog",
+      "name": "unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "stars": 4005,
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "one_liner": "Unity Catalog 是面向数据与 AI 的开源统一治理平台。",
+      "detail_md": "**解决什么问题**  \n它统一管理分散在不同格式、引擎和系统中的数据及 AI 资产，减少资产发现、跨引擎访问与权限治理各自为政的问题。\n\n**核心功能**  \n以 metastore、catalog、schema 等层级组织表、文件卷、函数和模型；提供资产管理、用户权限控制及 REST API，并可通过 CLI 和 Web UI 操作。\n\n**技术亮点**  \n采用开放的 OpenAPI 规范与 Apache 2.0 开源实现，兼容 Hive metastore API 和 Iceberg REST Catalog API；支持 Delta Lake、Iceberg、Parquet 等格式，并面向多种计算引擎。\n\n**适合谁用**  \n适合需要集中管理数据与 AI 资产、细化访问权限，或希望让不同计算引擎通过开放接口访问共享目录的团队，包括数据平台、分析与机器学习团队。",
+      "degraded": false
+    },
+    {
+      "id": "fastrepl/anarlog",
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "stars": 10550,
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "one_liner": "Anarlog 是一款开源、注重隐私的 AI 会议记录桌面应用。",
+      "detail_md": "**解决什么问题**  \n它帮助用户摆脱会议机器人加入通话、会议资料被锁定在云端等困扰。应用直接采集电脑音频，不以机器人身份进入会议；会议记录默认保存在本地，用户可自行选择 AI 服务，掌控数据处理方式。\n\n**核心功能**  \n会议中可边听写转录边记录要点；会后将笔记与转录整理为可编辑摘要。支持跨会议搜索、对话式提问、自定义模板和 Markdown 导出，也可导入录音或转录文件。\n\n**技术亮点**  \n会议记录默认存于本地 SQLite，录音作为本地文件保存；可使用设备端模型、自己的 API 密钥或托管 AI。项目以 MIT 许可开源，支持 macOS、Windows 和 Linux，并提供 CLI、MCP 服务端及 Webhook 接入。\n\n**适合谁用**  \n适合重视隐私、数据自主权和 AI 选择权的个人与团队，包括工程师、技术创业者、律师、医疗及金融从业者，以及希望将会议内容保存在本地、避免依赖第三方会议机器人的用户。",
+      "degraded": false
+    },
+    {
+      "id": "aquasecurity/trivy",
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "stars": 41092,
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "one_liner": "Trivy：覆盖多类目标的开源安全扫描工具",
+      "detail_md": "**解决什么问题**  \n帮助团队在容器镜像、代码、云原生环境等资产中发现安全隐患，减少易受攻击依赖、配置错误及凭据泄露带来的风险。\n\n**核心功能**  \n扫描容器镜像、文件系统、Git 仓库、虚拟机镜像和 Kubernetes；检测软件包及依赖漏洞、基础设施即代码配置问题、秘密信息和软件许可证，并可生成 SBOM。结果支持多种格式，便于查看与集成。\n\n**技术亮点**  \n采用“扫描目标 + 检测器”的设计，可按需组合扫描能力；以静态分析为主，无需启动容器或虚拟机。项目强调单一二进制、减少外部依赖和开箱即用，并支持常见语言、操作系统与平台。\n\n**适合谁用**  \n适合开发者、安全与运维团队，以及需要在本地开发、CI/CD 流程或 Kubernetes 环境中持续检查软件供应链与配置风险的组织。",
+      "degraded": false
+    },
+    {
+      "id": "vllm-project/vllm-ascend",
+      "owner": "vllm-project",
+      "name": "vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "stars": 3506,
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "one_liner": "vLLM 昇腾插件让 vLLM 在华为昇腾 NPU 上运行。",
+      "detail_md": "**解决什么问题**  \n为 vLLM 提供昇腾硬件后端，降低推理框架接入昇腾 NPU 的耦合，使 vLLM 能在昇腾设备上部署运行。\n\n**核心功能**  \n支持在昇腾 NPU 上运行类 Transformer、混合专家（MoE）、嵌入及多模态大模型；具体模型与功能支持范围可查项目支持矩阵。\n\n**技术亮点**  \n采用硬件可插拔设计，将昇腾后端集成与 vLLM 解耦；项目提供模型、硬件和功能指南，并覆盖推理部署、配置与性能调优等场景。\n\n**适合谁用**  \n使用华为昇腾设备部署开源大模型的推理服务开发者与运维团队，以及希望开展性能调优、模型适配或插件二次开发的工程师。项目面向 Linux 和配备昇腾 NPU 的环境。",
+      "degraded": false
+    },
+    {
+      "id": "NVIDIA/physicsnemo",
+      "owner": "NVIDIA",
+      "name": "physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "stars": 3810,
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "one_liner": "面向科学与工程的物理 AI 建模、训练与扩展框架",
+      "detail_md": "**解决什么问题**  \nPhysicsNeMo 面向物理机器学习与科学机器学习，帮助研究者和工程师用 AI 建立物理系统模型，处理传统数值模拟成本高、复杂科学数据难以高效训练等问题。\n\n**核心功能**  \n提供可复用的模型、神经网络组件、数据管道、指标与训练示例，覆盖流体、天气、结构力学、地球物理及医疗等领域；支持物理信息训练、扩散模型、主动学习和模型部署。\n\n**技术亮点**  \n基于 PyTorch，支持规则网格、非结构网格、点云和图等科学数据表示；提供 GPU 加速的数据处理与计算组件，并可通过领域并行和分布式训练扩展到高分辨率任务。\n\n**适合谁用**  \n适合从事科学机器学习、物理仿真、工程设计和 AI for Science 的研究人员与开发者，也适合希望基于现有模型或示例构建、训练科学预测模型的团队。",
+      "degraded": false
+    }
+  ]
+}
