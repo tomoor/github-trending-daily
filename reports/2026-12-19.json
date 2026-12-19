@@ -144,6 +144,94 @@
       "one_liner": "面向科学与工程的物理 AI 建模、训练与扩展框架",
       "detail_md": "**解决什么问题**  \nPhysicsNeMo 面向物理机器学习与科学机器学习，帮助研究者和工程师用 AI 建立物理系统模型，处理传统数值模拟成本高、复杂科学数据难以高效训练等问题。\n\n**核心功能**  \n提供可复用的模型、神经网络组件、数据管道、指标与训练示例，覆盖流体、天气、结构力学、地球物理及医疗等领域；支持物理信息训练、扩散模型、主动学习和模型部署。\n\n**技术亮点**  \n基于 PyTorch，支持规则网格、非结构网格、点云和图等科学数据表示；提供 GPU 加速的数据处理与计算组件，并可通过领域并行和分布式训练扩展到高分辨率任务。\n\n**适合谁用**  \n适合从事科学机器学习、物理仿真、工程设计和 AI for Science 的研究人员与开发者，也适合希望基于现有模型或示例构建、训练科学预测模型的团队。",
       "degraded": false
+    },
+    {
+      "id": "google/GNM",
+      "owner": "google",
+      "name": "GNM",
+      "url": "https://github.com/google/GNM",
+      "stars": 2455,
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "one_liner": "GNM：面向高保真三维人头建模的参数化模型。",
+      "detail_md": "**解决什么问题**  \n为计算机视觉、计算机图形学及生成式 AI 提供可控的人头三维几何表示，便于生成和处理不同身份、表情与姿态的头部模型。\n\n**核心功能**  \n生成包含皮肤、眼球、牙齿和舌头的稠密网格；身份、表情、关节旋转和位置可分别控制，并提供基于语义标签的身份与表情参数采样。\n\n**技术亮点**  \n模型基于大量三维扫描数据学习，支持 NumPy、JAX、PyTorch 和 TensorFlow 后端；同时提供网格拓扑、UV 坐标、骨骼与蒙皮等数据，方便接入下游流程。\n\n**适合谁用**  \n适合研究或开发三维人脸建模、面部动画、数字人及生成式应用的人员。需注意，模型目前开源重点是 GNM Head，且训练数据中的性别与人口群体类别有限，使用时应考虑其代表性限制。",
+      "degraded": false
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills",
+      "owner": "sickn33",
+      "name": "agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars": 51878,
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "one_liner": "面向编码智能体的技能库与本地编排工具",
+      "detail_md": "**解决什么问题**  \n编码智能体缺少可复用、易查找且适配不同工具的工作指南；直接安装大量技能也不利于审查和复现。项目以本地目录和可审阅计划，让用户在变更前确认智能体选定的技能组合。\n\n**核心功能**  \n提供涵盖开发、测试、安全、基础设施、产品等领域的技能剧本，并支持插件、捆绑包、工作流及直接安装。AAS Core 可搜索、读取技能，记录选定组合至 `aas-stack.json`，再通过 CLI 校验并生成逐目标的不可变计划；Workbench 可供人工查看计划。\n\n**技术亮点**  \n采用本地只读 MCP 与 CLI 协作：由 Claude 或 Codex 自行检查项目并选择技能，AAS 不替智能体排序或推荐；清单固定技能 ID，计划可供审阅且不直接应用变更。另提供多种主流编码助手的兼容安装方式。\n\n**适合谁用**  \n适合使用 Claude Code、Codex、Cursor、Gemini CLI 等工具的开发者，以及希望为特定领域挑选技能、构建团队工作流或在安装前审查配置的人。可按需使用完整技能库，也可选择专用插件或较小的技能组合。",
+      "degraded": false
+    },
+    {
+      "id": "HiveForensics-AI/knolo-core",
+      "owner": "HiveForensics-AI",
+      "name": "knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "stars": 317,
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "one_liner": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portabl…",
+      "detail_md": "> 注: 未获得 DeepWiki 深度解读, 仅展示简介\n\nThe open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "degraded": true
+    },
+    {
+      "id": "antirez/ds4",
+      "owner": "antirez",
+      "name": "ds4",
+      "url": "https://github.com/antirez/ds4",
+      "stars": 24774,
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "one_liner": "面向消费级硬件的专用大模型本地推理引擎。",
+      "detail_md": "**解决什么问题**  \n让参数规模较大的开源模型能在个人设备或工作站上本地运行，减少对云端推理服务的依赖；内存不足时也可通过 SSD 流式读取支持运行。\n\n**核心功能**  \n支持 DeepSeek、GLM、Qwen 等指定模型，可通过交互式 CLI 对话、运行终端编程代理，或启动 HTTP 服务供客户端调用；还提供图像输入、工具调用和多轮会话能力。\n\n**技术亮点**  \n采用针对特定模型优化的原生推理引擎，并非通用 GGUF 加载器，需使用项目提供的模型文件。支持 Apple Metal、NVIDIA CUDA 和 AMD ROCm，也提供 SSD 流式加载、多 GPU 推理及跨机器并行能力。\n\n**适合谁用**  \n适合拥有大内存 Mac、NVIDIA GPU 或 Strix Halo 等设备，并希望本地运行大模型、搭建推理服务或使用本地编程代理的开发者与技术用户。模型支持范围较窄，且项目目前处于快速迭代的 beta 阶段，使用前应确认硬件、内存和模型文件要求。",
+      "degraded": false
+    },
+    {
+      "id": "0x4m4/hexstrike-ai",
+      "owner": "0x4m4",
+      "name": "hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "stars": 15476,
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "one_liner": "HexStrike AI：面向授权安全测试的多智能体自动化平台。",
+      "detail_md": "**解决什么问题**  \n安全评估涉及多类工具与重复流程，人工筛选工具、配置参数并串联测试步骤较繁琐。项目通过 MCP 将安全工具接入 AI 助手，辅助开展测试与结果分析。\n\n**核心功能**  \n集成网络侦察、Web 应用、云与容器、二进制分析、CTF、取证和 OSINT 等安全工具；提供漏洞情报、浏览器自动化、进程管理、实时仪表盘及 Bug Bounty、CTF 等工作流支持。\n\n**技术亮点**  \n采用 MCP 协议连接 Claude、GPT 等兼容客户端，并以多智能体架构实现工具选择、参数优化和攻击链发现；还包含智能缓存、错误恢复及实时进程监控能力。\n\n**适合谁用**  \n适合在获得授权的前提下开展安全评估的研究人员、渗透测试人员、漏洞赏金猎人、CTF 参与者及安全团队；也适合希望通过 MCP 客户端编排安全工具的开发者。",
+      "degraded": false
+    },
+    {
+      "id": "seemoo-lab/openhaystack",
+      "owner": "seemoo-lab",
+      "name": "openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "stars": 14778,
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "one_liner": "OpenHaystack：借助苹果“查找”网络定位自制蓝牙设备",
+      "detail_md": "**解决什么问题**  \n普通蓝牙设备离开手机连接范围后，通常难以远程定位。OpenHaystack利用苹果“查找”网络，让自制蓝牙配件也能通过附近的苹果设备上报位置，无需配件具备蜂窝网络连接。\n\n**核心功能**  \n项目提供 macOS 应用，用于创建配件密钥、获取并解密位置报告、在地图上查看最新位置；也提供固件，让 micro:bit、ESP32 等设备广播蓝牙信标。另有 Flutter 移动端应用，但获取位置报告需要连接代理服务器。\n\n**技术亮点**  \n通过 BLE 广播公钥，附近 iPhone 可加密位置并上传；用户端凭私钥解密报告。项目结合椭圆曲线密钥、加密位置报告与众包定位机制，并基于对苹果“查找”网络的逆向分析实现。\n\n**适合谁用**  \n适合希望研究众包蓝牙定位、制作个人追踪配件或将定位能力集成进蓝牙设备的开发者与研究者。项目明确标注为实验性软件；部分固件广播固定公钥，因此可能被附近设备持续追踪，使用前应了解其隐私与安全限制。",
+      "degraded": false
+    },
+    {
+      "id": "immich-app/immich",
+      "owner": "immich-app",
+      "name": "immich",
+      "url": "https://github.com/immich-app/immich",
+      "stars": 122020,
+      "description": "High performance self-hosted photo and video management solution.",
+      "one_liner": "Immich：可自托管的高性能照片与视频管理平台。",
+      "detail_md": "**解决什么问题**  \n帮助用户将照片和视频集中存储、备份与整理，减少依赖第三方云相册的需要，并便于跨设备浏览和分享。\n\n**核心功能**  \n提供 Android、iOS 和网页端，可自动备份、上传和下载媒体，管理个人及共享相册；支持 EXIF 元数据、地图浏览、RAW 与实况照片，并可按对象、人脸及内容进行搜索。还包含人脸识别与分组、多用户管理、公共分享和回忆功能。\n\n**技术亮点**  \n采用客户端—服务器架构，通过 REST API 通信；服务端使用 TypeScript、Node.js 与 NestJS，数据存储采用 PostgreSQL，Redis 管理后台任务队列。机器学习服务独立运行，支持智能搜索与人脸识别。\n\n**适合谁用**  \n适合希望自行托管照片库、重视数据掌控与隐私的个人、家庭及小型团队；部署和维护服务需要具备相应的服务器管理能力。",
+      "degraded": false
+    },
+    {
+      "id": "HKUDS/Vibe-Trading",
+      "owner": "HKUDS",
+      "name": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "stars": 40397,
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "one_liner": "Vibe-Trading：面向金融研究与量化交易的开源智能体",
+      "detail_md": "**解决什么问题**  \n金融研究往往要在行情获取、策略编写、回测验证和结果整理等工具间切换。Vibe-Trading 将这些环节整合起来，用户可用自然语言提出问题，并追溯分析所依据的数据与运行结果。\n\n**核心功能**  \n支持市场与公司研究、因子分析、跨市场策略回测、期权与组合风险分析，也可进行模拟交易、交易记录复盘和多智能体协作研究。提供终端、Web 界面、API 与 MCP 等入口；券商连接默认只读，实盘交易须由用户主动授权并设定限制。\n\n**技术亮点**  \n基于 Python、FastAPI 和 React 构建，整合多市场数据源及回退机制；研究运行可保存代码、成交、指标和报告，便于检查与复用。支持滚动验证、样本外测试及结果追溯，并可通过 MCP 将金融工具提供给其他智能体调用。\n\n**适合谁用**  \n适合量化研究者、开发者、交易者及金融分析团队，用于探索市场、验证策略、模拟交易和复盘；不应将回测结果视为未来收益保证或投资建议。",
+      "degraded": false
     }
   ]
 }
