@@ -155,6 +155,83 @@
       "one_liner": "Vibe-Trading 是面向金融研究与交易的个人智能代理。",
       "detail_md": "**解决什么问题**  \n它将分散的行情获取、策略编写、回测和结果复核整合起来，让用户能用自然语言提出金融问题，并获得可追溯数据的分析结果。\n\n**核心功能**  \n支持市场与公司研究、因子分析、跨市场策略回测、期权和组合风险分析，也可进行模拟交易、交易复盘及研究记录管理；经用户授权后，还可通过支持的券商执行受限实盘交易。\n\n**技术亮点**  \n以 Agent 调用金融工具为核心，支持多种市场数据源及自动回退，并提供 CLI、网页界面和 MCP 接入；Python 3.11+、FastAPI 与 React 19 构成其主要技术栈。\n\n**适合谁用**  \n适合量化研究者、个人交易者及金融开发者，用于探索市场、验证策略、模拟组合和复盘交易；它是研究与交易工具，不托管资金，也不构成投资建议。",
       "degraded": false
+    },
+    {
+      "id": "ag-ui-protocol/ag-ui",
+      "owner": "ag-ui-protocol",
+      "name": "ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "stars": 23183,
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "one_liner": "AG-UI：连接 AI 智能体与用户应用的开放交互协议",
+      "detail_md": "**解决什么问题**  \n智能体常需持续运行、流式输出并更新应用状态，传统请求—响应模式难以承载这些交互。AG-UI 以统一协议连接智能体后端与面向用户的应用，减少定制对接。\n\n**核心功能**  \n支持实时流式对话、双向状态同步、结构化消息与生成式 UI、上下文补充、前端工具调用及人在回路协作。\n\n**技术亮点**  \n采用轻量、开放、事件驱动设计，通过有序类型化事件传递交互；可适配 SSE、WebSocket 等传输方式，并借助中间件兼容不同事件格式与框架。\n\n**适合谁用**  \n适合构建 AI 聊天、协作式智能体和动态界面的应用开发者，也适合希望接入多种智能体框架、打造协议兼容客户端或集成现有前端的团队。",
+      "degraded": false
+    },
+    {
+      "id": "1jehuang/jcode",
+      "owner": "1jehuang",
+      "name": "jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "stars": 22896,
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "one_liner": "高性能终端编码智能体，支持多会话并行协作",
+      "detail_md": "**解决什么问题**  \n运行多个编码智能体时，常见工具会占用较多内存、响应迟缓，且并行修改代码容易产生冲突。jcode 致力于降低多会话运行的资源开销，并通过服务端协调智能体协作与文件变更通知，帮助开发者更顺畅地并行处理编程任务。\n\n**核心功能**  \n提供终端编码智能体、多会话管理和 Swarm 协作；智能体可相互发送消息、并行分工，也可自主组建协作团队。项目支持多种模型服务商及 OAuth 登录，并提供自我开发模式，让智能体修改、构建、测试自身代码。\n\n**技术亮点**  \n采用单服务端、多客户端的运行模式，由服务端统一管理会话、智能体状态和共享服务；项目以 Rust 构建，并通过工作区拆分稳定类型、运行时及可选集成等模块。README 展示了较低的额外会话内存占用与较快的终端输入响应数据。\n\n**适合谁用**  \n适合希望在终端中借助 AI 编写代码、同时运行多个智能体或并行处理任务的开发者；也适合需要把编码智能体接入编辑器、仪表盘等应用的开发团队。",
+      "degraded": false
+    },
+    {
+      "id": "google-research/harness2",
+      "owner": "google-research",
+      "name": "harness2",
+      "url": "https://github.com/google-research/harness2",
+      "stars": 30626,
+      "description": "",
+      "one_liner": "面向开放任务的递归式智能体框架",
+      "detail_md": "**解决什么问题**  \n智能体表现不仅取决于模型，也受提示词、工具、记忆和编排等运行环境影响。Harness² 针对设计阶段未见过的任务，提供持续优化这些组件的框架，同时保持模型权重不变。\n\n**核心功能**  \n针对当前任务，框架通过“提出—探测—组合”流程生成候选环境、运行探测并比较行为差异，无需真实答案反馈即可组合改进版本；任务结束后，还会将采用的环境和有证据支持的经验写入持久改进环境，供后续任务使用。\n\n**技术亮点**  \n支持并行与顺序两种递归模式，以及 OpenCode、Codex 执行器；可编辑组件涵盖系统提示、约束、记忆、工具指导、子智能体、技能、脚本和插件。项目提供 JobBench、LAB、WorkBuddy-Bench 三类基准的运行、评估与报告流程。\n\n**适合谁用**  \n适合研究智能体系统、提示与工具编排优化的开发者和研究人员，也适合希望在专业工作、法律工作或办公、网页、代码任务基准上比较智能体表现的团队。项目可从无需模型凭据的本地演示入手；运行真实基准则需配置模型及相应依赖。",
+      "degraded": false
+    },
+    {
+      "id": "SnailSploit/Claude-Red",
+      "owner": "SnailSploit",
+      "name": "Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "stars": 12776,
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "one_liner": "面向 Claude 的模块化安全测试技能库",
+      "detail_md": "**解决什么问题**  \n通用对话模型缺少针对特定攻击面的结构化方法与工具背景；claude-red 通过可按需加载的技能，为 Claude 提供红队测试和安全研究的领域指引。\n\n**核心功能**  \n项目提供覆盖 Web、身份认证、无线、云、移动端、物联网、基础设施、漏洞研究、侦察及 AI 安全等领域的技能，内容包括测试方法、工具和常见问题类别。\n\n**技术亮点**  \n技能以结构化 `SKILL.md` 文件组织，可安装到 Claude Skills 环境中，并根据对话内容按需加载；也支持通过 Claude Code、手动粘贴或安装脚本使用。\n\n**适合谁用**  \n适合在授权范围内开展工作的红队人员、漏洞赏金研究者、安全研究人员，以及用于 CTF 练习、操作培训和系统化梳理攻击面的用户。",
+      "degraded": false
+    },
+    {
+      "id": "openhackai/OpenHack",
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "stars": 2483,
+      "description": "The #1 Open Source Pentest Harness",
+      "one_liner": "本地运行的 AI 代码安全扫描与授权 Web 渗透测试工具。",
+      "detail_md": "**解决什么问题**  \n帮助开发者和安全团队发现代码中的潜在安全问题，并测试运行中的 Web 应用。它把扫描结果、渗透测试发现和项目记录集中在本地仪表盘中，便于查看与跟进。\n\n**核心功能**  \n支持 AI 辅助源码审查、扫描进度与历史管理、发现项分级和状态跟踪；也可在 Docker 沙箱中对经授权的 Web 应用进行测试，并对发现进行独立验证、生成概念验证和报告。源码扫描只读取代码，不会执行生成的验证脚本。\n\n**技术亮点**  \n采用 Bun/TypeScript CLI 与 React/Vite 仪表盘，渗透测试引擎使用 Python 并在 Docker 容器中运行。应用默认监听本机回环地址，扫描数据保存在本地工作区；测试流量由受范围限制的代理控制，结果还会经过独立复核与重放验证。\n\n**适合谁用**  \n适合希望借助 AI 检查代码安全性的开发者，以及需要对自有或已获书面授权的 Web 应用开展黑盒测试的安全人员。使用者需连接受支持的 AI 服务；运行渗透测试还需要 Docker，并应确认测试目标和范围已获授权。",
+      "degraded": false
+    },
+    {
+      "id": "ZigZagBoi1/V14.00-v14.23-Research",
+      "owner": "ZigZagBoi1",
+      "name": "V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "stars": 861,
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "one_liner": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it …",
+      "detail_md": "> 注: 未获得 DeepWiki 深度解读, 仅展示简介\n\nOpen-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "degraded": true
+    },
+    {
+      "id": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "stars": 130892,
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "one_liner": "开源本地 AI 语音创作桌面工具，覆盖 646 种语言。",
+      "detail_md": "**解决什么问题**  \nVoiceStudio 将声音克隆、语音合成、视频配音、转录和听写整合到一个工作流中，减少在多个工具间切换的麻烦；本地工作流可在用户设备运行，无需依赖云端服务。\n\n**核心功能**  \n用户可用参考音频克隆声音，也可通过描述设计音色；项目还支持视频翻译与配音、语音转文字、悬浮听写、多角色故事和有声书制作，并提供本地模型管理及可选远程 worker。\n\n**技术亮点**  \n采用 Electron 桌面界面与 FastAPI 本地后端，语音能力由可选择的多种引擎提供；支持按设备硬件运行本地工作流，远程服务为可选项。\n\n**适合谁用**  \n适合需要制作多语言配音、克隆或设计音色、创作故事与有声书的创作者，也适合希望把语音转录、听写纳入日常流程，或倾向本地处理音频的用户。",
+      "degraded": false
     }
   ]
 }
