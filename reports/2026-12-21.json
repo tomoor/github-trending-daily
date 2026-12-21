@@ -1,0 +1,160 @@
+{
+  "doc_token": "JnY1dOCJoobo7OxFkwxc2rKqnkf",
+  "doc_url": "https://my.feishu.cn/docx/JnY1dOCJoobo7OxFkwxc2rKqnkf",
+  "items": [
+    {
+      "id": "google/GNM",
+      "owner": "google",
+      "name": "GNM",
+      "url": "https://github.com/google/GNM",
+      "stars": 4173,
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "one_liner": "GNM：用于生成与编辑高保真人头三维模型的参数化生态",
+      "detail_md": "**解决什么问题**  \nGNM 面向计算机视觉、计算机图形学及生成式 AI 中的人体三维表示需求，提供可调控的人头几何模型，帮助研究与应用生成不同身份、表情和姿态的头部网格。\n\n**核心功能**  \n当前开放的核心组件是 GNM Head，可生成包含皮肤、眼球、牙齿和舌头的细致网格；身份、表情、头部姿态与整体位移分别控制，并提供按语义标签采样身份和表情的工具。\n\n**技术亮点**  \n模型基于大量三维扫描数据学习，提供 NumPy、JAX、PyTorch 和 TensorFlow 实现；同时包含网格拓扑、蒙皮权重、UV 等数据，以及可视化和参数采样工具，方便接入不同计算框架与工作流。\n\n**适合谁用**  \n适合需要人头三维建模、面部形变或参数化角色资产的计算机视觉与图形学研究者、生成式 AI 开发者及相关创作者。使用时也应考虑模型训练数据在性别类别和人群覆盖上的局限。",
+      "degraded": false
+    },
+    {
+      "id": "HiveForensics-AI/knolo-core",
+      "owner": "HiveForensics-AI",
+      "name": "knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "stars": 790,
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "one_liner": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portabl…",
+      "detail_md": "> 注: 未获得 DeepWiki 深度解读, 仅展示简介\n\nThe open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "degraded": true
+    },
+    {
+      "id": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars": 6816,
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "one_liner": "面向编程代理的代码驱动短片制作技能",
+      "detail_md": "**解决什么问题**  \n制作产品发布片、功能更新视频和动效，通常要反复处理创意、文案、画面、音乐、剪辑与质量检查。cinetic 将这些环节组织成可执行的工作流，让编程代理从简短需求出发，生成可修改、可复现的影片项目，降低从构想到交付的协作成本。\n\n**核心功能**  \n支持发布片、更新视频、UI 演示、社交广告、循环动画与 Logo 短片等形式；可使用现有品牌素材，或依据品牌特征构建设计。项目提供影片模板、镜头与文字动效库、音乐和音效处理、视频渲染及多比例版本交付，并生成海报、字幕或品牌素材等产物。\n\n**技术亮点**  \n以统一的节拍时间网格协调画面、音乐和音效，减少同步偏差；默认采用 Remotion（React），也支持 HyperFrames（HTML、GSAP）。工作流设有文案、布局、运动、音画同步及成片审查等检查关卡，并支持运动模糊渲染与画面取证分析，让影片质量通过测量和审阅把关。\n\n**适合谁用**  \n适合需要持续制作产品宣传内容的产品团队、设计师和开发者，尤其是希望通过编程代理从文字简报生成影片，并保留源码以便修改和重渲染的团队。使用者需准备 Node、Python、ffmpeg、无头 Chromium 等环境；每部影片还需使用已授权的音乐。",
+      "degraded": false
+    },
+    {
+      "id": "ag-ui-protocol/ag-ui",
+      "owner": "ag-ui-protocol",
+      "name": "ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "stars": 23329,
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "one_liner": "AG-UI 是连接 AI 智能体与用户应用的开放式交互协议。",
+      "detail_md": "**解决什么问题**  \n智能体会持续运行、流式输出，并同时产生文本、工具调用和状态变化；传统请求—响应接口难以统一呈现这些交互。AG-UI 以标准协议连接前端与不同智能体后端，减少定制适配。\n\n**核心功能**  \n支持实时流式对话、双向状态同步、结构化消息与生成式界面、上下文补充、前端工具集成及人在环路协作。\n\n**技术亮点**  \n采用有序、类型化事件流传递交互信息，传输层可适配不同协议；通过客户端处理管线与框架桥接层衔接应用和智能体框架。\n\n**适合谁用**  \n适合开发智能体产品的前后端团队，以及希望将不同智能体框架接入网页、移动端、终端或聊天平台的开发者；项目提供多种框架集成与 SDK。",
+      "degraded": false
+    },
+    {
+      "id": "1jehuang/jcode",
+      "owner": "1jehuang",
+      "name": "jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "stars": 23044,
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "one_liner": "面向多模型协作的高性能终端编程智能体。",
+      "detail_md": "**解决什么问题**  \n传统编程智能体在并行处理任务时容易占用大量内存、响应迟缓，且多个智能体协作可能造成代码冲突；jcode 致力于降低资源开销，并提供原生协作能力。\n\n**核心功能**  \n提供终端交互式编程智能体，支持多种模型与身份认证方式；可在同一代码库中运行多个智能体，通过消息沟通、编辑通知和任务分工协同工作，也支持智能体自主组队并行执行任务。\n\n**技术亮点**  \n项目以 Rust 2024 构建，采用 Cargo workspace 拆分多个功能 crate，并提供终端界面；设计关注多会话运行的内存与交互性能，还支持自我开发流程，让智能体修改、构建、测试并重新加载自身程序。\n\n**适合谁用**  \n适合希望在终端中借助 AI 编写代码的开发者，尤其适用于需要同时运行多个编程智能体、并行处理任务，或使用不同模型与服务提供方的个人及团队。",
+      "degraded": false
+    },
+    {
+      "id": "antirez/ds4",
+      "owner": "antirez",
+      "name": "ds4",
+      "url": "https://github.com/antirez/ds4",
+      "stars": 25042,
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "one_liner": "DwarfStar：面向消费级硬件运行先进开源大模型的原生推理引擎",
+      "detail_md": "**解决什么问题**  \n大型语言模型通常需要大量内存和计算资源，难以在个人设备上运行。DwarfStar 针对少数模型进行专门优化，让用户能在高内存 Mac、NVIDIA GPU 和部分 AMD ROCm 设备上本地推理；内存不足时，也可通过 SSD 流式读取运行模型。\n\n**核心功能**  \n支持 DeepSeek、GLM 和 Qwen 等指定模型，提供交互式命令行、原生编码智能体和 HTTP 服务；涵盖多轮对话、工具调用、会话保存与恢复，以及图像输入等能力。还支持多 GPU、张量并行或流水线并行，以组合多台设备的算力和内存。\n\n**技术亮点**  \n项目采用小型原生推理引擎，刻意聚焦支持模型，而非通用 GGUF 运行器；模型文件需使用项目提供或构建的格式。它围绕 GGUF、量化和 KV 状态进行集成测试，并针对 Metal、CUDA、ROCm 等后端适配，同时提供 SSD 流式加载及分布式推理路径。\n\n**适合谁用**  \n适合拥有高内存 Mac、DGX Spark、CUDA 多卡或 Strix Halo 设备，希望本地运行开放权重模型、搭建推理服务或使用编码智能体的开发者与研究者。也适合愿意按指定模型与硬件配置部署，并接受项目仍处于 Beta 阶段、支持范围有意收窄的用户。</final",
+      "degraded": false
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills",
+      "owner": "sickn33",
+      "name": "agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars": 52745,
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "one_liner": "为主流 AI 编程代理提供可搜索、可审查、可复用的技能库。",
+      "detail_md": "**解决什么问题**  \nAI 编程代理需要专业指引，却常面临技能分散、选择过程不透明以及安装变更难以审查的问题。本项目提供完整的本地技能目录和可复现的管理流程；代理在本地查看项目并自行选择技能，无需将项目源码上传给 AAS。cite repo=\"sickn33/agentic-awesome-skills\" path=\"README.md\" start=\"59\" end=\"61\" />\n\n**核心功能**  \n收录 1,968+ 个覆盖开发、测试、安全、基础设施、产品等领域的 `SKILL.md`；支持通过 MCP 搜索和读取技能、组合并检查技能栈，使用 `aas-stack.json` 固定选择，再由 CLI 验证并生成逐目标计划。也提供插件、技能包、工作流、直接安装器及 Workbench 审阅界面。cite repo=\"sickn33/agentic-awesome-skills\" path=\"README.md\" start=\"49\" end=\"53\" />\n\n**技术亮点**  \n采用本地优先的代理自主选择模式：AAS 不排名或推荐技能；MCP 为本地只读接口，CLI 生成不可变计划，供人工审核后再决定是否应用。Workbench 在浏览器内存中审阅数据，不访问本地文件或执行安装；应用和恢复功能仍属实验性。cite repo=\"sickn33/agentic-awesome-skills\" path=\"README.md\" start=\"6\" end=\"8\" />\n\n**适合谁用**  \n使用 Codex、Claude Code、Cursor、Gemini CLI、Copilot 等工具的开发者与团队；尤其适合希望扩展代理能力、按需组合技能，并在实施前检查和确认变更的人。cite repo=\"sickn33/agentic-awesome-skills\" path=\"README.md\" start=\"63\" end=\"67\"",
+      "degraded": false
+    },
+    {
+      "id": "google-research/harness2",
+      "owner": "google-research",
+      "name": "harness2",
+      "url": "https://github.com/google-research/harness2",
+      "stars": 30876,
+      "description": "",
+      "one_liner": "面向开放任务的递归式智能体框架优化工具。",
+      "detail_md": "**解决什么问题**  \n智能体的表现不仅取决于模型，也受提示词、工具、记忆与编排方式影响。Harness²针对任务设计阶段未见过的新任务，提供无需修改模型权重、且不依赖标准答案反馈的框架优化机制。\n\n**核心功能**  \n针对单个任务，系统提出候选框架修改、运行探测并比较执行结果，再组合出改进版本；任务完成后，还会保留采用的框架和有证据支持的经验，用于指导后续任务。支持并行与顺序递归，并可运行 JobBench、LAB 和 WorkBuddy-Bench。\n\n**技术亮点**  \n提供八类可编辑组件：系统提示、护栏、记忆、工具指导、子智能体、技能、脚本和插件。并行模式探索多个候选框架，顺序模式则逐步累积改进与执行证据；支持 OpenCode 和 Codex 执行器。\n\n**适合谁用**  \n适合研究智能体系统、希望改进智能体任务表现的开发者与研究人员，尤其适用于需要在专业工作、法律工作或办公、网页及代码任务上评测和迭代智能体框架的团队。",
+      "degraded": false
+    },
+    {
+      "id": "SnailSploit/Claude-Red",
+      "owner": "SnailSploit",
+      "name": "Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "stars": 12940,
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "one_liner": "面向 Claude 的结构化攻防安全技能库",
+      "detail_md": "**解决什么问题**  \n通用对话模型缺少针对特定攻击面的系统化安全方法，claude-red 以可按需加载的技能文档补充专业知识，帮助用户更有条理地开展授权测试与安全研究。\n\n**核心功能**  \n项目提供覆盖 Web、身份认证、云、无线、移动端、物联网、漏洞利用开发、模糊测试、侦察和 AI 安全等领域的 `SKILL.md` 技能；支持按类别安装，也可由 Claude 根据对话触发加载。\n\n**技术亮点**  \n技能以独立、结构化的 Markdown 文件组织，便于选择性引入；仓库提供安装脚本、机器可读技能清单和分类导航，技能按需加载可避免未使用内容占用上下文。\n\n**适合谁用**  \n适合在明确授权与测试范围内工作的渗透测试人员、红队成员和安全研究者，也适用于漏洞赏金、安全培训及 CTF 场景；项目明确不面向未经许可的系统访问。",
+      "degraded": false
+    },
+    {
+      "id": "fastrepl/anarlog",
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "stars": 11744,
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "one_liner": "Anarlog 是一款注重隐私、开源且本地优先的 AI 会议笔记工具。",
+      "detail_md": "**解决什么问题**  \n会议记录容易分散注意力，依赖云端或会议机器人也可能带来隐私顾虑。Anarlog 从设备采集音频，无需机器人加入通话，并将笔记和转录保存在本地 SQLite 数据库。\n\n**核心功能**  \n支持录制会议、转录音频、边听边记、生成摘要与标题，并可对会议内容进行 AI 对话；也能搜索会议、导入录音，并将笔记导出为 Markdown。语音转录和摘要聊天可分别选择本地模型、自有 API 或可选云服务。\n\n**技术亮点**  \n社区应用采用 MIT 许可，桌面端以 Rust 和 GPUI 构建；会议数据存于本地 SQLite，录音为本地文件。可按需求选择设备端转录、本地模型或兼容服务，并通过 CLI 与 MCP 让智能体读取本地会议数据。\n\n**适合谁用**  \n适合经常参加会议、希望主动记录并借助 AI 整理内容的人，也适合重视数据掌控、偏好本地优先或希望自选 AI 服务的个人与团队；创始人、顾问、产品经理、研究人员及面向客户的团队都可考虑使用。",
+      "degraded": false
+    },
+    {
+      "id": "immich-app/immich",
+      "owner": "immich-app",
+      "name": "immich",
+      "url": "https://github.com/immich-app/immich",
+      "stars": 122941,
+      "description": "High performance self-hosted photo and video management solution.",
+      "one_liner": "自托管的照片与视频备份管理平台",
+      "detail_md": "**解决什么问题**  \n帮助用户将照片和视频备份到自有服务器，并集中整理、浏览与分享，减少依赖第三方云相册的需求。\n\n**核心功能**  \n支持手机自动及后台备份、网页和移动端浏览、多用户与共享相册；可按元数据、物体、人脸和 CLIP 搜索，并提供地图、收藏、回忆及 RAW 格式支持。\n\n**技术亮点**  \n采用客户端—服务器架构，通过 REST API 通信；服务端使用 TypeScript、Node.js 与 Nest.js，配合 PostgreSQL、Redis 和机器学习服务，并以后台任务处理缩略图、元数据、人脸识别等工作。\n\n**适合谁用**  \n适合希望自行管理照片库、重视数据自主性，或需要家庭多人共享相册的用户；自托管不等于备份万无一失，项目建议仍遵循 3-2-1 备份原则。",
+      "degraded": false
+    },
+    {
+      "id": "openhackai/OpenHack",
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "stars": 2909,
+      "description": "The #1 Open Source Pentest Harness",
+      "one_liner": "OpenHack：本地运行的 AI 代码安全扫描与 Web 渗透测试工具。",
+      "detail_md": "**解决什么问题**  \n帮助开发者发现源代码中的潜在安全问题，并评估运行中 Web 应用的安全性；将扫描结果、历史记录和配置保存在本地，便于集中查看与跟进。扫描会把必要的代码片段发送给所选 AI 服务商，因此并非离线分析。 \n\n**核心功能**  \n支持 AI 辅助源码审查、授权范围内的 Web 应用渗透测试，以及统一管理发现项、证据、修复建议和状态；可通过浏览器仪表盘或终端操作，查看进度、停止或恢复扫描。 \n\n**技术亮点**  \n采用 Bun 与 TypeScript 构建本地 CLI 和 React/Vite 仪表盘；源码扫描只读取代码，不执行代码。渗透测试引擎运行在 Docker 隔离环境中，通过代理限制目标范围，并对发现项进行独立复核与验证。 \n\n**适合谁用**  \n适合希望在本地工作流中开展 AI 辅助安全审查的开发者、安全工程师及测试人员。渗透测试仅适用于拥有或获准测试的目标；使用者需配置兼容的 AI 服务，运行渗透测试还需 Docker。",
+      "degraded": false
+    },
+    {
+      "id": "ZigZagBoi1/V14.00-v14.23-Research",
+      "owner": "ZigZagBoi1",
+      "name": "V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "stars": 926,
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "one_liner": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it …",
+      "detail_md": "> 注: 未获得 DeepWiki 深度解读, 仅展示简介\n\nOpen-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "degraded": true
+    },
+    {
+      "id": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "stars": 131442,
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "one_liner": "开源的本地 AI 语音创作工具，支持克隆、设计与多语言音频制作。",
+      "detail_md": "**解决什么问题**  \nVoiceStudio 将语音生成、转录和视频配音整合到同一工作流，减少在不同工具间切换的需要；本地工作流可在自己的硬件上运行，远程服务为可选项。\n\n**核心功能**  \n支持声音克隆与设计、视频配音、语音听写、转录、有声书和故事制作，并提供本地模型管理，以及面向智能体的 API 与 MCP 集成。\n\n**技术亮点**  \n默认引擎基于 k2-fsa/OmniVoice，也可选择其他引擎；支持 646 种语言。应用可利用 NVIDIA CUDA、Apple Silicon Metal 加速，也能在 CPU 上运行；远程 worker 可作为可选能力。\n\n**适合谁用**  \n适合需要制作多语言配音、克隆或设计声音、生成有声书的创作者，也适合想在本地处理语音、管理模型或将语音能力接入智能体的开发者。克隆他人声音前应取得许可。",
+      "degraded": false
+    }
+  ]
+}
