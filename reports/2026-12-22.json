@@ -1,0 +1,171 @@
+{
+  "doc_token": "BqDQdZgChoou2wxTf6PcfQHVnRg",
+  "doc_url": "https://my.feishu.cn/docx/BqDQdZgChoou2wxTf6PcfQHVnRg",
+  "items": [
+    {
+      "id": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars": 8440,
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "one_liner": "面向编程代理的代码驱动短片制作技能",
+      "detail_md": "**解决什么问题**  \n将产品发布、版本更新和功能演示视频的创作流程标准化，解决脚本、画面、音乐与质量检查各自为政、成片难以稳定交付的问题。\n\n**核心功能**  \n从简报生成创意方向、脚本、品牌视觉和分镜节拍；提供发布片、更新视频、UI 演示等模板，构建产品界面动画，并支持配乐、音效、渲染、审核及多平台版本交付。\n\n**技术亮点**  \n以 Remotion（React）为默认引擎，也支持 HyperFrames（HTML、GSAP）；统一时间网格驱动画面、声音与检查，配有文本动画、运动模糊、音画同步审计和成片质量门禁。\n\n**适合谁用**  \n适合需要持续制作产品发布片、功能介绍、版本更新、社交媒体短视频或界面演示的产品团队与创作者；尤其适合使用 Claude Code、Codex、Cursor 等编程代理，并愿意以代码和品牌素材定制成片的人。",
+      "degraded": false
+    },
+    {
+      "id": "google/GNM",
+      "owner": "google",
+      "name": "GNM",
+      "url": "https://github.com/google/GNM",
+      "stars": 6215,
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "one_liner": "GNM 是一套用于生成和操控高保真人头三维模型的参数化工具。",
+      "detail_md": "**解决什么问题**  \n为计算机视觉、图形学及生成式 AI 提供可控的人头三维表示，支持从统计模型生成面部几何，并分别调整身份、表情与头部姿态。\n\n**核心功能**  \n生成包含皮肤、眼睛、牙齿和舌头的稠密面部网格；提供身份、表情、关节旋转和位置参数，以及按语义标签采样身份或表情的工具。\n\n**技术亮点**  \n模型基于大量三维扫描数据学习，身份与表情参数分离，并支持 NumPy、JAX、PyTorch、TensorFlow 后端；网格还提供骨架、蒙皮权重和 UV 信息。\n\n**适合谁用**  \n适合研究或开发三维人脸建模、面部动画、数字人及相关视觉应用的人员；也可用于需要可编程生成和调整头部网格的图形学与生成式 AI 项目。",
+      "degraded": false
+    },
+    {
+      "id": "openhackai/OpenHack",
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "stars": 3817,
+      "description": "The #1 Open Source Pentest Harness",
+      "one_liner": "面向本地使用的 AI 安全工具，可扫描代码并测试获授权的 Web 应用。",
+      "detail_md": "**解决什么问题**  \n帮助开发者和安全人员发现代码中的潜在安全问题，并验证运行中 Web 应用的安全风险；扫描结果可在本地仪表盘或终端查看。\n\n**核心功能**  \n提供 AI 代码扫描、扫描进度与历史管理、漏洞发现和分级、备注及状态跟踪；也可对已获授权的运行中 Web 应用开展渗透测试，并复核发现、生成概念验证。\n\n**技术亮点**  \n采用本地 CLI 与浏览器仪表盘，数据保存在本机工作区；代码扫描读取源码但不执行，所需代码片段会发送给用户选择的 AI 服务。渗透测试在 Docker 沙箱中运行，并通过代理限制目标范围；测试前要求确认授权。\n\n**适合谁用**  \n适合希望借助 AI 进行代码安全审查的开发者、安全团队，以及需要测试自有或明确获准测试的 Web 应用的人员。使用者需配置支持的 AI 服务；开展渗透测试还需 Docker。",
+      "degraded": false
+    },
+    {
+      "id": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "stars": 132806,
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "one_liner": "开源的本地语音创作工作站，支持克隆、设计、配音与听写。",
+      "detail_md": "**解决什么问题**  \nVoiceStudio 将语音生成、视频配音和转录等任务整合在桌面应用中，减少依赖云端服务、API 密钥或账户的需求。主要工作流可在本机运行，用户也可按需配置远程服务。\n\n**核心功能**  \n支持声音克隆与设计、视频配音、实时听写、语音转录、有声书和批量任务；提供本地模型管理、多种语音引擎，以及面向程序和智能体的本地 API 与 MCP。项目介绍称其功能覆盖 646 种语言。\n\n**技术亮点**  \n桌面端采用 Electron 与 React，配套 Python FastAPI 后端；语音引擎可扩展，并能根据硬件使用 CUDA、MPS、ROCm 或 CPU。支持 macOS、Windows、Linux，也提供 Docker 部署方式。\n\n**适合谁用**  \n适合创作者、配音与视频制作人员、播客或有声书制作者，以及需要语音合成、听写或转录工作流的开发者；尤其适合重视本地处理、希望自行管理模型与硬件资源的用户。",
+      "degraded": false
+    },
+    {
+      "id": "fastrepl/anarlog",
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "stars": 12354,
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "one_liner": "Anarlog 是一款开源、无会议机器人、注重本地数据管理的 AI 会议记录工具。",
+      "detail_md": "**解决什么问题**  \n许多会议记录工具依赖云端处理或机器人加入会议，可能带来隐私顾虑、平台限制和数据迁移困难。Anarlog 让用户在记录会议时保留对数据与 AI 服务选择的控制。\n\n**核心功能**  \n可直接采集电脑系统音频和麦克风声音，支持会议实时转录，并将个人笔记与转录内容整理成可编辑摘要。会议记录默认保存在本地 SQLite 数据库，录音作为本地文件保存；支持搜索历史会议、向转录内容提问，以及导出 Markdown 等格式。\n\n**技术亮点**  \n桌面应用开源，采用本地优先的数据存储方式；转录与摘要可选择本地模型、托管 AI 或自带 API 密钥，配置本地模型后可离线使用。无需会议机器人或日历权限，也不绑定单一 AI 服务。\n\n**适合谁用**  \n适合重视会议隐私与数据自主权的个人和团队，包括开发者、技术创始人、顾问，以及医疗、法律、金融等对会议数据处理较敏感的从业者；也适合希望审查或定制代码、并将会议笔记作为可携带文件管理的用户。",
+      "degraded": false
+    },
+    {
+      "id": "HKUDS/Vibe-Trading",
+      "owner": "HKUDS",
+      "name": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "stars": 41511,
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "one_liner": "Vibe-Trading 是面向金融研究与量化交易的开源智能体工作台。",
+      "detail_md": "**解决什么问题**  \n它将分散的行情获取、策略研究、回测和结果复核整合到一套流程中，让用户能用自然语言提出金融问题，并获得可追溯数据的分析结果；它不托管资金，也不构成投资建议。\n\n**核心功能**  \n支持市场与文件研究、策略回测、因子评测、模拟交易、期权与组合风险分析，以及研究记录和运行结果复查。用户可通过终端、Web 界面、MCP 服务或即时通信渠道使用，并可组织多智能体研究。\n\n**技术亮点**  \n提供多市场行情数据源及自动回退、多个市场专用回测引擎和 Alpha 因子库；运行记录保存策略、成交与指标，便于复核。券商连接默认只读，实盘交易需用户主动授权并设置限额。\n\n**适合谁用**  \n适合量化研究者、开发者、金融分析人员，以及希望学习回测、验证交易想法或复盘交易记录的个人用户。",
+      "degraded": false
+    },
+    {
+      "id": "NVIDIA/garak",
+      "owner": "NVIDIA",
+      "name": "garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "stars": 11612,
+      "description": "the LLM vulnerability scanner",
+      "one_liner": "garak：面向大语言模型的安全弱点评估工具",
+      "detail_md": "**解决什么问题**  \n帮助发现大语言模型或对话系统在推理过程中可能出现的安全弱点，例如提示注入、越狱、数据泄露、幻觉及错误信息生成。它关注模型是否会被诱导而违反预期行为，不等同于通用偏见或有害内容评估。\n\n**核心功能**  \n通过探针向模型发送测试输入，收集多次生成结果，再由检测器识别特定失败行为，并生成评估报告。支持多种本地及托管模型接口，也可通过 REST 接入服务；测试结果包含提示、响应与评分记录，便于追踪分析。\n\n**技术亮点**  \n采用插件化架构，探针、检测器、模型生成器、测试流程和评估器可分别扩展；结合静态、动态及自适应探测，覆盖多类失效模式。支持 JSONL 记录，提升测试过程的可审计性。\n\n**适合谁用**  \n适合大语言模型开发者、安全研究人员及部署团队，用于模型红队测试、上线前安全检查和持续评估；测试结果适合定位问题，不应直接作为不同模型或探针之间的标准化排名。",
+      "degraded": false
+    },
+    {
+      "id": "scenario-labs/skills",
+      "owner": "scenario-labs",
+      "name": "skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "stars": 5527,
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "one_liner": "Skills is a CLI tool for managing and installing reusable instruction sets that extend coding agent…",
+      "detail_md": "> 注: 未获得 DeepWiki 深度解读, 仅展示简介\n\nSkills is a CLI tool for managing and installing reusable instruction sets that extend coding agent capabilities across 40+ supported agents.",
+      "degraded": true
+    },
+    {
+      "id": "affaan-m/ECC",
+      "owner": "affaan-m",
+      "name": "ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "stars": 326158,
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "one_liner": "ECC 为 AI 编程代理提供可复用的工程流程与工具集。",
+      "detail_md": "**解决什么问题**  \nAI 代理虽能生成代码，但计划、测试、审查和记忆往往依赖临时提示，流程难以持续、质量也不易验证。ECC 将这些环节组织成可重复的工作方式，减少每次任务都从头配置和提醒的负担。\n\n**核心功能**  \n提供专门负责规划、代码审查、安全、架构等工作的代理，以及涵盖 TDD、研究、文档和运维等领域的技能；配有命令、规则与钩子，支持自动化检查、会话记忆和持续学习。AgentShield 可扫描提示词、钩子、MCP 配置、权限、密钥及代理文件。\n\n**技术亮点**  \n采用按需加载技能、独立上下文的专用代理、选择性启用规则及事件触发钩子的组合，避免把所有配置塞进每次会话。支持 Claude Code、Codex 等环境，并通过适配器覆盖更多代理平台；各平台功能并非完全一致。项目采用 MIT 许可证，主要使用 Shell、TypeScript、Python、Go、Java、Perl 和 Markdown。\n\n**适合谁用**  \n适合使用 AI 编程代理的个人开发者与团队，尤其是希望规范开发流程、引入测试与独立审查、跨工具共享记忆，或加强代理配置安全检查的用户。",
+      "degraded": false
+    },
+    {
+      "id": "1jehuang/jcode",
+      "owner": "1jehuang",
+      "name": "jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "stars": 23362,
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "one_liner": "jcode：面向高并发协作的高性能编程智能体",
+      "detail_md": "**解决什么问题**  \n运行多个编程智能体常会带来较高的内存占用和启动延迟，也不便于它们在同一代码库中协作。jcode 着重降低并行会话的资源开销，并提供多智能体协作机制。\n\n**核心功能**  \n支持在终端中使用编程智能体、连接多种模型与服务提供商，并通过共享服务器管理多个会话。多个智能体可在同一仓库中交流、协调任务；会话也可在连接中断后重新连接并恢复。\n\n**技术亮点**  \n项目以 Rust 构建，采用单服务器、多客户端架构，服务器集中管理会话与共享状态，终端客户端可自动重连。项目强调并行运行时的轻量性；README 展示的基准数据中，每增加一个无界面会话约占用 3.3 MB 内存。\n\n**适合谁用**  \n适合希望在终端中借助 AI 编写和维护代码的开发者，也适合需要同时推进多项任务、让多个智能体协同处理同一仓库，或希望以较低资源开销管理多个智能体会话的团队与自动化工作流。",
+      "degraded": false
+    },
+    {
+      "id": "HuskerMinion/techo5",
+      "owner": "HuskerMinion",
+      "name": "techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "stars": 1626,
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "one_liner": "把可解锁的 Echo 设备改造成运行 Linux 的 Home Assistant 智能语音终端。",
+      "detail_md": "**解决什么问题**  \n让 Echo Show 5、Echo Show 8 等设备摆脱 Fire OS、Alexa 和亚马逊云服务，继续利用其麦克风、扬声器、触屏与摄像头，同时把语音和智能家居控制交由 Home Assistant 管理。\n\n**核心功能**  \n支持本地唤醒词、语音助手、闹钟与提醒、音乐播放、摄像头画面，以及在屏幕上显示时钟、天气、照片和 Home Assistant 仪表盘；设备还能作为 Home Assistant 的语音卫星、媒体播放器和摄像头接入。\n\n**技术亮点**  \n以 Alpine Linux 替换原系统，由单个 Go 守护进程 `echod` 直接驱动设备硬件，并通过原生 ESPHome API 对接 Home Assistant；唤醒词在设备本地运行，更新采用 A/B 分区与自动回退机制。\n\n**适合谁用**  \n适合拥有受支持且已解锁的 Echo 设备、正在使用 Home Assistant，并希望加强本地控制与隐私、愿意自行安装和维护社区固件的智能家居爱好者；项目定位为业余项目，并非商业产品。",
+      "degraded": false
+    },
+    {
+      "id": "HiveForensics-AI/knolo-core",
+      "owner": "HiveForensics-AI",
+      "name": "knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "stars": 1118,
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "one_liner": "Knolo：面向 AI 智能体的可验证知识基础设施",
+      "detail_md": "**解决什么问题**  \nAI 应用的知识常被封装在特定产品中，难以迁移、复现和审计；检索结果也可能缺少稳定的来源与证据。Knolo 将知识整理为可携带、可检查的知识镜像，让不同智能体和应用能共享同一知识资产，并核验所使用的镜像及查询记录。\n\n**核心功能**  \n支持构建、挂载、验证和迁移知识镜像；提供确定性检索、证据图评估、查询回执及来源追溯，也包含策略、运行状态和诊断等基础能力。它不负责调用模型或运行智能体，模型推理与网络等由宿主应用管理。\n\n**技术亮点**  \n采用内容寻址、确定性编码与摘要根，结合有界校验和失败关闭机制；支持跨运行时一致性验证，并保留 V4 兼容与迁移路径。证据评估可按声明计划重放，但完整性验证不等于证明结论为真。\n\n**适合谁用**  \n适合构建企业知识系统、离线或本地 AI、智能体运行时及受监管工作流的团队，尤其适用于重视知识可迁移、结果可复现、来源可追溯和审计能力的场景。",
+      "degraded": false
+    },
+    {
+      "id": "deepseek-ai/3FS",
+      "owner": "deepseek-ai",
+      "name": "3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "stars": 11483,
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "one_liner": "面向 AI 训练与推理的高性能分布式文件系统",
+      "detail_md": "**解决什么问题**  \n3FS 为大规模 AI 工作负载提供共享存储，解决多节点并行读取训练数据、集中保存检查点，以及推理阶段 KV Cache 容量与吞吐需求高等问题。它利用分离式架构汇集多节点 SSD 与网络带宽，减少应用对数据位置的依赖。\n\n**核心功能**  \n提供文件系统接口及 FUSE、USRBIO、原生文件和 Blob 客户端，支持数据准备、随机读取训练样本、并行检查点存储与 KV Cache；具备强一致性，并支持纠删码。\n\n**技术亮点**  \n采用 RDMA 网络和现代 SSD 构建高吞吐存储层；使用 CRAQ 实现强一致性，元数据服务可由 FoundationDB 等事务型键值存储支撑。项目使用 C++20 协程，并包含基于 Rust 的 Chunk Engine。\n\n**适合谁用**  \n适合建设大规模 AI 训练或推理平台、管理海量数据与缓存的基础设施团队，以及需要跨节点共享存储和高并发 I/O 的应用开发者。",
+      "degraded": false
+    },
+    {
+      "id": "ZhuLinsen/daily_stock_analysis",
+      "owner": "ZhuLinsen",
+      "name": "daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "stars": 78023,
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "one_liner": "AI 驱动的多市场股票分析、策略问答与自动推送系统",
+      "detail_md": "**解决什么问题**  \n面对多市场行情、技术指标、新闻和基本面信息分散，手动整理与持续跟踪成本较高的问题，项目聚合多类数据并自动生成分析报告，帮助用户集中查看自选股与市场动态。\n\n**核心功能**  \n覆盖 A 股、港股、美股、日股、韩股、台股、澳股及 ETF；生成包含趋势、评分、买卖点、风险提示和催化因素的决策报告；提供大盘复盘、20 种策略的多轮 Agent 问答、回测与持仓管理，并可通过 Web 工作台查看，或定时推送至企业微信、飞书、Telegram、Discord、Slack 和邮件。\n\n**技术亮点**  \n支持 Gemini、OpenAI 兼容模型、DeepSeek、通义千问、Claude、Ollama 等模型，以及 AkShare、Tushare、YFinance 等行情数据源；可通过 GitHub Actions、Docker、本地定时任务或 FastAPI 部署，兼顾自动化与多渠道接入。\n\n**适合谁用**  \n适合需要跟踪多市场自选股、希望自动汇总信息并获得结构化分析的个人投资者，也适合想部署股票研究工作台、配置模型与数据源的开发者。",
+      "degraded": false
+    },
+    {
+      "id": "MengTo/Skills",
+      "owner": "MengTo",
+      "name": "Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "stars": 12133,
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "one_liner": "面向 AI 编程代理的可复用技能与工作流库",
+      "detail_md": "**解决什么问题**  \n帮助设计师与开发者减少重复提示、流程不统一及实现细节遗漏，让代理能按明确步骤完成界面、游戏与自动化任务。\n\n**核心功能**  \n提供覆盖网页设计、游戏开发、UI、媒体和 Codex 工作流的技能，包含设计参考转提示词、页面捕获、交互实现、游戏系统构建、性能优化与测试等内容。\n\n**技术亮点**  \n技能采用便于移植的 Markdown 文件夹结构，以 `SKILL.md` 编写触发条件和操作流程，可附参考资料、脚本、素材及独立演示；默认适配不同仓库和工作区，并支持 Codex、Claude、Cursor 等代理。\n\n**适合谁用**  \n适合使用 AI 编程代理的设计师、前端开发者、游戏开发者及希望沉淀团队规范的人；尤其适用于需要稳定复用设计方向、实现步骤、代码片段和质量检查流程的项目。",
+      "degraded": false
+    }
+  ]
+}
