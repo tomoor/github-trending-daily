@@ -1,0 +1,259 @@
+{
+  "doc_token": "L0m7dQQ8moaroixjmfMcsbTqnvc",
+  "doc_url": "https://my.feishu.cn/docx/L0m7dQQ8moaroixjmfMcsbTqnvc",
+  "items": [
+    {
+      "id": "mlflow/mlflow",
+      "owner": "mlflow",
+      "name": "mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "stars": 29408,
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "one_liner": "MLflow 为机器学习与生成式 AI 应用提供端到端开发管理平台。",
+      "detail_md": "**解决什么问题**  \n帮助团队管理模型实验与应用生命周期，解决实验结果难追踪、模型难比较和版本难管理的问题；也让 LLM 与智能体的运行过程、质量和成本更易观测与评估。\n\n**核心功能**  \n支持实验参数、指标和产物追踪，模型评估、注册与部署；面向 LLM 应用提供调用链追踪、质量评估、提示词管理与优化，以及统一管理模型访问的 AI Gateway。\n\n**技术亮点**  \n开源且可自行部署；追踪兼容 OpenTelemetry，并支持多种语言、LLM 提供商和智能体框架，便于融入既有技术栈。\n\n**适合谁用**  \n适合开发和维护机器学习模型、LLM 应用及智能体的个人与团队，尤其适用于需要协作追踪实验、持续评估模型效果，并将 AI 应用投入生产的场景。",
+      "degraded": false
+    },
+    {
+      "id": "pydantic/pydantic",
+      "owner": "pydantic",
+      "name": "pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "stars": 30109,
+      "description": "Data validation using Python type hints",
+      "one_liner": "Pydantic：基于 Python 类型注解的数据校验与序列化库。",
+      "detail_md": "**解决什么问题**  \n处理来自 API、配置文件等来源的数据时，输入格式可能不符合程序预期；Pydantic 根据声明的类型和约束解析、转换数据，并确保生成的模型实例符合要求。\n\n**核心功能**  \n可用 `BaseModel` 定义字段和约束，支持严格校验或类型转换、自定义验证器与序列化器，并将模型导出为 Python 字典、JSON 或 JSON Schema；`TypeAdapter` 也能校验非模型类型。\n\n**技术亮点**  \n以 Python 类型注解作为模式定义，便于 IDE 和静态类型工具协作；核心校验逻辑由 Rust 实现的 `pydantic-core` 承担，兼顾性能与可扩展的定制能力。\n\n**适合谁用**  \n适合使用 Python 开发 Web/API 服务、处理外部输入或构建数据管道的开发者，尤其是希望用类型声明统一数据结构、校验规则及序列化行为的团队；若只是程序内部简单对象，普通类或标准库数据类可能更合适。",
+      "degraded": false
+    },
+    {
+      "id": "apache/kafka",
+      "owner": "apache",
+      "name": "kafka",
+      "url": "https://github.com/apache/kafka",
+      "stars": 34433,
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "one_liner": "Apache Kafka：高吞吐、可扩展的分布式事件流平台。",
+      "detail_md": "**解决什么问题**  \n帮助不同系统可靠地传递、存储和处理持续产生的数据，缓解数据源与下游应用的耦合，并支持实时数据管道、流式分析和关键业务应用。\n\n**核心功能**  \n通过生产者写入事件、消费者订阅读取；主题与分区组织数据并支持并行处理。Kafka Connect 用于连接外部系统，Kafka Streams 用于转换和处理数据流；事件可持久保存、重复读取，并按配置进行副本复制。\n\n**技术亮点**  \n以分区日志为基础，兼顾顺序读写与并行扩展；消费者通过 offset 管理读取位置，可回放数据。批量传输提升吞吐，副本机制支持故障恢复；事务与幂等生产能力可用于构建更强的数据处理语义。\n\n**适合谁用**  \n适合需要建设实时数据管道或流处理应用的团队，以及需要集中处理应用活动、指标、日志、数据库变更和事件数据的组织；从多个系统采集数据并分发给多个下游的场景也适用。",
+      "degraded": false
+    },
+    {
+      "id": "solidjs/solid",
+      "owner": "solidjs",
+      "name": "solid",
+      "url": "https://github.com/solidjs/solid",
+      "stars": 37174,
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "one_liner": "Solid：以细粒度响应式更新构建高性能用户界面的 JavaScript 库",
+      "detail_md": "**解决什么问题**  \nSolid 用于构建交互式网页界面，避免虚拟 DOM 带来的整棵组件树重复比对；状态变化时，只更新依赖该状态的界面部分。\n\n**核心功能**  \n提供 JSX、响应式状态原语、自动依赖追踪，以及 Context、Portals、Suspense、错误边界等界面开发能力；支持客户端和服务端渲染，也可进行流式 SSR 与渐进式水合。\n\n**技术亮点**  \n组件是普通 JavaScript 函数，通常执行一次以建立视图；JSX 模板会编译为真实 DOM 节点，运行时依据依赖进行细粒度更新。真实 DOM 也便于使用浏览器开发者工具检查。\n\n**适合谁用**  \n适合希望用 JavaScript、JSX 或 TypeScript 开发网页应用，并重视响应式状态管理、局部更新效率，或需要客户端与服务端渲染能力的开发者。",
+      "degraded": false
+    },
+    {
+      "id": "sveltejs/svelte",
+      "owner": "sveltejs",
+      "name": "svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "stars": 90218,
+      "description": "web development for the rest of us",
+      "one_liner": "Svelte 是将声明式组件编译为高效 JavaScript 的 Web 框架。",
+      "detail_md": "**解决什么问题**  \n简化交互式 Web 应用的构建，让开发者以组件描述界面，由编译器生成更新 DOM 的代码。\n\n**核心功能**  \n提供组件编写、响应式状态与派生值、事件处理和样式作用域等能力；Svelte 5 以 `$state`、`$derived`、`$effect` 等 runes 管理响应式行为。\n\n**技术亮点**  \n它采用编译器而非仅依赖运行时框架的方式，将组件转为 JavaScript，并针对 DOM 更新生成代码；Svelte 5 的 runes 让响应式声明更明确，依赖在运行时追踪。\n\n**适合谁用**  \n适合希望用组件化方式开发网站或 Web 应用的前端开发者；可单独搭配 Vite 使用，也可使用官方应用框架 SvelteKit 构建完整项目。",
+      "degraded": false
+    },
+    {
+      "id": "golang/go",
+      "owner": "golang",
+      "name": "go",
+      "url": "https://github.com/golang/go",
+      "stars": 138384,
+      "description": "The Go programming language",
+      "one_liner": "Go 是面向通用与系统开发、强调简洁高效的开源编程语言。",
+      "detail_md": "**解决什么问题**  \nGo 旨在帮助开发者构建简单、可靠且高效的软件，适用于需要管理依赖、处理并发和面向系统编程的场景。\n\n**核心功能**  \n项目提供 Go 语言实现及配套工具链，可编译、运行和测试程序，也能管理模块与工作区、格式化代码并检查常见错误。\n\n**技术亮点**  \n语言采用强类型与垃圾回收，并显式支持并发；语法紧凑，便于解析和工具分析。编译器包含解析、类型检查及优化等处理阶段。\n\n**适合谁用**  \n适合构建后端服务、系统软件及并发程序的开发者，也适合希望借助统一工具链完成构建、测试、格式化和依赖管理的团队。",
+      "degraded": false
+    },
+    {
+      "id": "dmlc/xgboost",
+      "owner": "dmlc",
+      "name": "xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "stars": 29150,
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "one_liner": "高效、灵活且可扩展的梯度提升机器学习库。",
+      "detail_md": "**解决什么问题**  \nXGBoost 用于构建预测模型，帮助处理回归、分类、排序等机器学习任务；通过并行树提升与分布式训练，支持从单机数据到大规模数据的建模。\n\n**核心功能**  \n提供树模型与线性模型，支持多种目标函数、内置评估指标、自定义目标与指标；也提供特征重要性、预测解释、模型保存及 Python、R、Java、Scala、C 等接口。\n\n**技术亮点**  \n以梯度提升为基础，支持 CPU/GPU 训练、外存训练及 Dask、Spark、PySpark 等分布式框架；还支持单调约束、特征交互约束和类别特征处理。\n\n**适合谁用**  \n适合需要对结构化数据进行预测的开发者、数据科学家与机器学习团队；从本地实验到多机训练均可使用，也适合希望自定义训练目标或分析模型特征贡献的用户。",
+      "degraded": false
+    },
+    {
+      "id": "vllm-project/vllm",
+      "owner": "vllm-project",
+      "name": "vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "stars": 99410,
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "one_liner": "vLLM 是面向大语言模型的高吞吐推理与服务引擎。",
+      "detail_md": "**解决什么问题**  \n大模型推理会受到显存占用、请求排队和吞吐效率的限制。vLLM 聚焦于提升推理服务性能，并降低部署与使用门槛。\n\n**核心功能**  \n支持离线批量推理和在线模型服务，提供流式输出、结构化生成、工具调用及兼容 OpenAI 的 API。可运行文本、多模态、嵌入、奖励与分类等模型。\n\n**技术亮点**  \n通过 PagedAttention 高效管理注意力键值缓存，并结合连续批处理、分块预填充和前缀缓存提升资源利用率；支持量化、推测解码及张量、流水线等并行推理。\n\n**适合谁用**  \n适合需要部署开源大模型推理服务的团队，也适合进行离线批量生成、模型应用开发或分布式推理的研究者与工程师。项目支持 Hugging Face 模型及多类计算硬件。",
+      "degraded": false
+    },
+    {
+      "id": "n8n-io/n8n",
+      "owner": "n8n-io",
+      "name": "n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "stars": 215110,
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "one_liner": "n8n 是可自托管的 AI 与工作流自动化平台。",
+      "detail_md": "**解决什么问题**  \n帮助团队连接分散的应用与服务，将重复的业务流程自动化，减少手动操作；也支持把 AI 能力融入多步骤流程。\n\n**核心功能**  \n通过可视化画布编排工作流，使用触发器和节点连接 1500 多种集成；可加入 JavaScript、Python、自定义代码和 npm 包，也能构建 AI 工作流与多步骤智能体，并选择不同模型服务。\n\n**技术亮点**  \n采用可视化编排与代码扩展结合的方式，支持自托管或云端部署，并提供自定义节点扩展能力。项目使用 Vue 3、TypeScript、Node.js 和 Express，核心工作流执行引擎与集成节点拆分为独立包。\n\n**适合谁用**  \n适合需要自动化跨应用流程的个人与团队，尤其是希望兼顾可视化搭建、代码控制、AI 集成和数据部署自主权的技术团队。",
+      "degraded": false
+    },
+    {
+      "id": "electron/electron",
+      "owner": "electron",
+      "name": "electron",
+      "url": "https://github.com/electron/electron",
+      "stars": 124498,
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "one_liner": "Electron：使用 Web 技术构建跨平台桌面应用的框架。",
+      "detail_md": "**解决什么问题**  \n让开发者无需为 Windows、macOS、Linux 分别采用不同的应用开发技术栈，即可用一套 JavaScript、HTML 和 CSS 代码构建桌面应用。\n\n**核心功能**  \n提供桌面窗口管理、网页内容渲染及与操作系统交互的能力；应用可利用 Node.js 后端功能，并通过 Electron API 扩展桌面体验。项目为 macOS、Windows 和 Linux 提供预构建版本。\n\n**技术亮点**  \n将 Chromium 与 Node.js 集成到应用中，采用主进程和渲染进程的多进程架构：主进程负责应用生命周期和窗口管理，渲染进程加载网页内容。开发者也可结合原生代码实现更深入的系统集成。\n\n**适合谁用**  \n适合熟悉 JavaScript 和 Web 前端技术、希望开发跨平台桌面软件的个人与团队，也适用于需要复用 Web 技术栈并接入桌面能力的项目。",
+      "degraded": false
+    },
+    {
+      "id": "eslint/eslint",
+      "owner": "eslint",
+      "name": "eslint",
+      "url": "https://github.com/eslint/eslint",
+      "stars": 27770,
+      "description": "Find and fix problems in your JavaScript code.",
+      "one_liner": "ESLint 是用于提升 JavaScript 代码质量的可配置静态检查工具。",
+      "detail_md": "**解决什么问题**  \n帮助开发者发现代码中的潜在错误、不良实践和风格不一致，减少问题并让代码更统一。\n\n**核心功能**  \n内置数百条规则，可按项目配置检查范围与警告级别；部分规则能自动修复问题，也可提供需人工确认的修改建议。通过命令行或 Node.js API 执行检查，并生成格式化结果。\n\n**技术亮点**  \n使用 Espree 将 JavaScript 解析为抽象语法树（AST），再由规则分析代码；架构可扩展，支持运行时添加插件、自定义规则、解析器、处理器及共享配置。\n\n**适合谁用**  \n适合希望在个人项目或团队协作中统一代码规范、提前发现代码问题的 JavaScript 开发者；使用 TypeScript、React 等技术的项目也可借助社区解析器或插件扩展支持。",
+      "degraded": false
+    },
+    {
+      "id": "ruvnet/RuView",
+      "owner": "ruvnet",
+      "name": "RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "stars": 110030,
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "one_liner": "把普通 WiFi 信号转化为无需摄像头与穿戴设备的空间感知数据。",
+      "detail_md": "**解决什么问题**  \n摄像头受视线、光线和隐私限制，穿戴设备也需要用户佩戴。RuView 利用人体对 WiFi 无线信号的扰动，在不采集影像的情况下感知室内活动；相关能力仍需按实际环境与硬件验证，不应替代医疗或安全认证设备。\n\n**核心功能**  \n通过 ESP32 等设备采集 WiFi 信道状态信息（CSI），用于检测人员存在与活动、估测呼吸和心率、识别姿态与房间变化，并可对接 Home Assistant 等智能家居平台。\n\n**技术亮点**  \n项目采用多节点、多信道信号融合，结合滤波、特征提取及机器学习处理 CSI 数据；主要实现包含 Rust 感知处理、ESP32 传感节点和边缘部署能力，也提供模型训练、可视化与自动化集成。\n\n**适合谁用**  \n适合研究 WiFi 感知的开发者与研究人员，以及希望进行无摄像头空间占用监测或智能家居联动的团队；部署前应评估硬件兼容性、环境校准和模型准确性。",
+      "degraded": false
+    },
+    {
+      "id": "gohugoio/hugo",
+      "owner": "gohugoio",
+      "name": "hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "stars": 90847,
+      "description": "The world’s fastest framework for building websites.",
+      "one_liner": "Hugo：用 Go 构建的快速、灵活静态网站生成器。",
+      "detail_md": "**解决什么问题**  \nHugo 将内容、模板与静态资源构建为可部署的网站，免去运行动态应用服务器的需要；它面向需要快速生成网站的场景，并支持开发时通过内置服务器预览变更。\n\n**核心功能**  \n提供模板渲染、多语言内容与分类体系；可处理 CSS、Sass、图像及 JavaScript 等资源，并支持内容、主题、模板、翻译和配置的模块化共享。\n\n**技术亮点**  \n项目以 Go 编写，强调构建速度和灵活性；内置资源处理流水线，可执行打包、转换、压缩等操作，适用于多种网站构建与发布流程。\n\n**适合谁用**  \n适合个人与团队制作文档站、博客、企业或项目网站、作品集、活动页面及简历等；尤其适用于希望生成静态站点，并重视构建效率、内容组织和多语言支持的使用者。",
+      "degraded": false
+    },
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 168500,
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "one_liner": "UI UX Pro Max：为 AI 助手提供跨平台 UI/UX 设计智能",
+      "detail_md": "**解决什么问题**  \n帮助开发者减少界面设计中的盲目试错，针对不同产品领域提供匹配的设计建议，并提示常见反模式。\n\n**核心功能**  \n可按产品需求生成设计系统，推荐界面风格、配色、字体、页面结构与交互效果；还提供 UX 指南、图表建议及多种技术栈指引，并支持将设计系统持久化保存。\n\n**技术亮点**  \n内置 192 条行业推理规则，结合 BM25 搜索匹配设计信息；涵盖 79 种可搜索 UI 风格、192 套配色、74 组字体搭配，并可通过 CLI 安装到多种 AI 编程助手。\n\n**适合谁用**  \n适合使用 AI 编程助手构建网站、仪表板或移动应用的开发者、设计师与产品团队，尤其适用于希望快速建立一致视觉规范、并依据具体框架获取 UI 实现建议的人。",
+      "degraded": false
+    },
+    {
+      "id": "mongodb/mongo",
+      "owner": "mongodb",
+      "name": "mongo",
+      "url": "https://github.com/mongodb/mongo",
+      "stars": 28770,
+      "description": "The MongoDB Database",
+      "one_liner": "面向灵活数据与规模化应用的文档数据库",
+      "detail_md": "**解决什么问题**  \nMongoDB 为应用提供可随业务演进调整的数据存储方式，减少固定数据结构对开发的约束，同时支持从单机部署扩展到分布式集群。\n\n**核心功能**  \n以 JSON 文档模型存储数据，提供完整查询能力、聚合、文本搜索及地理空间等二级索引；支持 TTL 索引、自动分片和内置复制，并由 `mongos` 负责分片集群的查询路由。\n\n**技术亮点**  \n动态模式便于适应数据结构变化；分片用于水平扩展，复制与自动故障转移提升可用性。项目包含数据库服务端 `mongod` 和分片路由器 `mongos`，并提供多语言驱动生态。\n\n**适合谁用**  \n适合构建数据结构多变、需要丰富查询与索引能力的应用团队，也适用于需要高可用或水平扩展的部署场景；可从单服务器数据库起步，并通过驱动连接不同语言和环境。",
+      "degraded": false
+    },
+    {
+      "id": "keycloak/keycloak",
+      "owner": "keycloak",
+      "name": "keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "stars": 38564,
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "one_liner": "开源身份与访问管理平台，统一守护应用和服务的访问安全。",
+      "detail_md": "**解决什么问题**  \n应用各自处理用户存储、登录认证和权限控制，会增加开发与维护负担。Keycloak集中管理身份与访问，让应用和服务可委托其完成认证及授权。\n\n**核心功能**  \n提供单点登录与单点登出，支持 OpenID Connect、OAuth 2.0 和 SAML；可对接 LDAP、Active Directory 及外部身份提供商，也支持社交登录、多因素认证、会话管理和细粒度授权，并通过管理控制台维护用户、角色、客户端及配置。\n\n**技术亮点**  \n以 realm 隔离用户、凭据、角色与群组；可将外部身份源信息映射到用户及会话，并定制认证流程和令牌声明。提供服务提供者接口（SPI）扩展服务器能力，应用可通过标准协议集成。\n\n**适合谁用**  \n适合需要统一登录入口、集中身份治理或跨应用认证的团队，包括企业平台、SaaS 服务及内部系统；尤其适用于已有 LDAP/Active Directory，或需要兼容多种身份协议的组织。",
+      "degraded": false
+    },
+    {
+      "id": "kalil0321/reverse-api-engineer",
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars": 8558,
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "one_liner": "Reverse API Engineer：自动捕获网站流量并生成多语言 API 客户端",
+      "detail_md": "**解决什么问题**  \n许多网站没有公开 API，或 API 文档缺失；手动用开发者工具分析请求、处理认证与分页并编写客户端，既繁琐又容易遗漏。项目通过真实浏览器操作捕获网站与后端的通信，减少手动逆向整理工作。\n\n**核心功能**  \n支持 AI 代理自动浏览，也支持用户手动操作浏览器；可从捕获的网络流量生成可运行的类型化客户端，覆盖 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C 和 PowerShell。生成结果可包含认证处理、分页辅助、错误处理、示例代码与 README；CLI 还支持保存和重用历史捕获。\n\n**技术亮点**  \n以 HAR 或浏览器网络流量作为生成依据，支持 Playwright、Chrome DevTools MCP 等浏览器驱动方式，并可接入 Claude、OpenCode、Codex、Copilot、Cursor 等模型 SDK。项目以 Python CLI 形式提供，生成普通源码文件，便于检查、修改和纳入现有工程。\n\n**适合谁用**  \n适合需要程序化调用网站数据的开发者，以及处理招聘、电商、SaaS 仪表盘或内部工具的团队；当网站已有可复现的浏览器流程、但接口文档不足或手工梳理成本较高时尤其适用。",
+      "degraded": false
+    },
+    {
+      "id": "NVIDIA/NOCA",
+      "owner": "NVIDIA",
+      "name": "NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "stars": 11132,
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "one_liner": "NOCA 是用于研究安全桌面智能体的实验工具包。",
+      "detail_md": "**解决什么问题**  \n研究者需要观察 AI 智能体如何操作桌面应用、浏览器和终端，也需要评估安全限制、工具授权与不同模型配置的影响；NOCA 提供运行和检查这类实验的工具。\n\n**核心功能**  \n可通过命令行创建和管理虚拟机与智能体沙箱，运行任务并监控过程；智能体具备规划、工具执行和结果评估能力，可通过计算机、浏览器及终端工具操作目标环境。研究者还能配置工具审批、接收输入请求，并查看记录的动作、事件与结果。\n\n**技术亮点**  \n采用隔离的 OpenShell 沙箱运行智能体，目标机器与沙箱分离，并通过 HTTPS 控制服务连接；命令行路由模型请求，避免将模型提供方凭据交给沙箱。规划、执行和评估可使用不同模型配置，任务状态与执行事件可供检查。\n\n**适合谁用**  \n适合研究智能体安全、规划与执行、模型配置比较及任务行为分析的研究者，也适合需要在桌面、浏览器和终端任务中开展可重复实验、检查审批与执行轨迹的开发和评测人员。",
+      "degraded": false
+    },
+    {
+      "id": "earendil-works/pi",
+      "owner": "earendil-works",
+      "name": "pi",
+      "url": "https://github.com/earendil-works/pi",
+      "stars": 128956,
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "one_liner": "面向开发者的可扩展 AI 编程代理与工具链",
+      "detail_md": "**解决什么问题**  \nPi 为开发者提供可在项目目录中使用的 AI 编程代理，帮助处理代码任务；它强调适配用户的工作流，而非要求用户迁就固定流程。\n\n**核心功能**  \n提供交互式命令行、打印与 JSON 模式、RPC 控制及 TypeScript SDK；可通过扩展、技能、提示模板和主题定制，也支持将定制内容打包并经 npm 或 Git 分享。\n\n**技术亮点**  \n采用模块化 monorepo，包含多模型供应商统一 API、代理运行时、编码代理 CLI 和终端 UI 等组件；支持 Linux、macOS、Windows 使用场景，并提供基于 TypeScript 的 SDK。\n\n**适合谁用**  \n适合希望在终端中借助 AI 完成编程任务、需要将代理接入自动化或应用，或想按自身习惯扩展和分享编程工具的开发者。",
+      "degraded": false
+    },
+    {
+      "id": "appwrite/appwrite",
+      "owner": "appwrite",
+      "name": "appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "stars": 59204,
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "one_liner": "Appwrite 是面向开发者与智能体的开源应用开发平台。",
+      "detail_md": "**解决什么问题**  \n它将常见后端能力整合起来，减少团队自行搭建身份验证、数据存储、文件管理和应用托管等基础设施的工作；可使用托管云服务，也可自行部署。\n\n**核心功能**  \n提供身份验证、数据库、文件存储、无服务器函数、网站托管、消息通知、实时订阅和 MCP，让应用与编程智能体能通过统一平台使用这些服务。\n\n**技术亮点**  \n采用混合单体与微服务架构，支持 REST、WebSocket、GraphQL 等接口；通过内存缓存、消息队列和后台工作进程处理请求与耗时任务。服务以 Docker 容器交付，核心运行环境包括 PHP、Swoole、Redis，并支持多种数据库适配器。\n\n**适合谁用**  \n适合想快速构建 Web、移动端或智能体应用的个人开发者与团队，尤其适用于希望少维护后端基础设施、需要多语言 SDK，或重视自托管与基础设施控制的项目。",
+      "degraded": false
+    },
+    {
+      "id": "alibaba/open-code-review",
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "stars": 60346,
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "one_liner": "AI 驱动的代码审查命令行工具，兼顾覆盖率与定位准确性。",
+      "detail_md": "**解决什么问题**\n通用 AI Agent 审查代码时，可能遗漏变更文件、报告位置不准确，且结果易受提示词影响。Open Code Review 通过工程化约束审查流程，提升覆盖完整性和结果稳定性。\n\n**核心功能**\n读取 Git diff，对变更进行审查并生成行级结构化意见；Agent 可读取完整文件、搜索代码库及检查关联变更以补充上下文。`ocr scan` 支持审查整个文件，适合代码库或目录审计；也可集成 CI/CD 与多种编程助手。\n\n**技术亮点**\n采用确定性工程与 Agent 混合架构：工程逻辑负责文件筛选、分组、规则匹配和评论定位，Agent 负责动态决策与上下文检索。支持配置 LLM，兼顾大型变更集的审查稳定性、质量与资源消耗。\n\n**适合谁用**\n适合希望在本地或 CI 流程中引入 AI 审查的开发者、团队及代码维护者，尤其适用于变更较多、需要审计陌生代码，或使用 Claude Code、Codex、Cursor 等工具的项目。",
+      "degraded": false
+    },
+    {
+      "id": "mrdoob/three.js",
+      "owner": "mrdoob",
+      "name": "three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "stars": 122266,
+      "description": "JavaScript 3D Library.",
+      "one_liner": "three.js 是用于在浏览器中创建和渲染 3D 图形的 JavaScript 库。",
+      "detail_md": "**解决什么问题**  \n它简化了浏览器端 3D 图形开发，让开发者无需从底层直接处理复杂的图形渲染细节，就能构建交互式 3D 场景。\n\n**核心功能**  \n提供场景、相机、几何体、材质、灯光、动画及模型加载等能力，并支持使用 WebGL 或 WebGPU 渲染；SVG 与 CSS3D 渲染器可通过扩展使用。\n\n**技术亮点**  \n兼顾跨浏览器使用与通用 3D 开发；TSL 以可组合的节点方式编写着色逻辑，并可面向 WebGL、WebGPU 后端。\n\n**适合谁用**  \n适合希望在网页中制作 3D 展示、动画、交互体验或可视化内容的 JavaScript 开发者；初学者可从场景和基础几何体入门，进阶开发者也可构建自定义材质与着色器。",
+      "degraded": false
+    },
+    {
+      "id": "evanw/esbuild",
+      "owner": "evanw",
+      "name": "esbuild",
+      "url": "https://github.com/evanw/esbuild",
+      "stars": 40302,
+      "description": "An extremely fast bundler for the web",
+      "one_liner": "esbuild 是面向现代 Web 开发的高速构建工具。",
+      "detail_md": "**解决什么问题**  \n传统 Web 构建工具速度较慢，处理 JavaScript、样式及其依赖会拖慢开发与发布流程；esbuild 以提升构建性能为目标，并提供易用的现代打包能力。\n\n**核心功能**  \n支持打包 ESM 和 CommonJS，内置 JavaScript、CSS、TypeScript 与 JSX 处理；提供摇树优化、代码压缩、Source Map、代码分割、监听重建、本地服务和插件。\n\n**技术亮点**  \n项目强调无需缓存的高性能，并提供命令行、JavaScript 和 Go 接口；既可执行完整构建，也可单独转换代码，适合接入其他工具。\n\n**适合谁用**  \n适合希望加快前端构建的开发者与团队，也适合需要构建或转换 JavaScript、TypeScript、JSX、CSS 的工具作者；可通过 CLI、JavaScript API 或 Go API 使用。",
+      "degraded": false
+    }
+  ]
+}
