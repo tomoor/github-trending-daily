@@ -199,6 +199,83 @@
       "one_liner": "Explore Deep Research in Zread, the AI code wiki with multilingual guides, architecture insights, a…",
       "detail_md": "> 注: 未获得 DeepWiki 深度解读, 仅展示简介\n\nExplore Deep Research in Zread, the AI code wiki with multilingual guides, architecture insights, and community buzz, helping you dive into any GitHub repo in depth.",
       "degraded": true
+    },
+    {
+      "id": "ccch1mneyyy/dsh-Go",
+      "owner": "ccch1mneyyy",
+      "name": "dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "stars": 77005,
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "one_liner": "DSH Go：把 DeepSeek Harness 带到手机上",
+      "detail_md": "**解决什么问题**  \n让用户能在手机上使用 DSH 编程助手，不必始终守在电脑旁；既可在手机本地运行，也可连接电脑或服务器上的 DSH。它是基于 DeepSeek Harness 的社区第三方项目，模型请求发送给用户配置的模型提供方。\n\n**核心功能**  \n提供聊天与网页模式，支持切换模型、图片和语音输入、工具审批与插件界面；可分享、导出和回放对话，并能在授权后读取手机屏幕、点按和输入。Android 本地环境包含 Ubuntu、Node.js 与 DSH，无需 Root 或另装 Termux；远程连接支持 SSH 和 DSHarness Remote。\n\n**技术亮点**  \n界面采用 Flutter 与 Dart，Android 原生能力由 Kotlin 提供；纯 Dart 的 DSH 客户端连接本机或远程引擎。本地 Android 运行时以 Ubuntu 用户态和 PRoot 承载 DSH，并通过 SSH 或加密远程通道连接其他主机。\n\n**适合谁用**  \n适合想用手机与 DSH 对话、随时处理编程任务，或需要远程操作电脑和服务器的用户；也适合希望拓展插件、参与项目开发的人。Android 8 及以上可安装；iOS 仍在开发和真机测试阶段。",
+      "degraded": false
+    },
+    {
+      "id": "mlflow/mlflow",
+      "owner": "mlflow",
+      "name": "mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "stars": 30187,
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "one_liner": "MLflow：贯通机器学习与生成式 AI 生命周期的开源平台",
+      "detail_md": "**解决什么问题**  \n机器学习实验、模型管理与 AI 应用上线常分散在不同工具中，难以追踪结果、评估质量和协作。MLflow 提供统一平台，帮助团队调试、评估、监控和优化 AI 应用，并管理传统机器学习模型的完整生命周期。\n\n**核心功能**  \n支持实验参数、指标和产物记录，模型版本与生命周期管理、评估及部署；面向 LLM 和智能体，提供执行追踪、质量评估、提示词版本管理与优化，以及统一的 AI Gateway。\n\n**技术亮点**  \n开源且支持自行托管；追踪兼容 OpenTelemetry，可连接多种 LLM 提供方与智能体框架，并支持多种编程语言。集成能力减少接入既有技术栈的障碍，传统模型与生成式 AI 工作流也可在同一平台管理。\n\n**适合谁用**  \n适合数据科学家、机器学习工程师及构建 LLM 应用或智能体的开发团队，也适用于需要协作管理实验、模型版本、应用质量和生产部署的组织。",
+      "degraded": false
+    },
+    {
+      "id": "Gamer92000/echo-dot-assist",
+      "owner": "Gamer92000",
+      "name": "echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "stars": 3594,
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "one_liner": "把旧款 Amazon Echo 改造成不连接亚马逊云的 Home Assistant 语音终端。",
+      "detail_md": "**解决什么问题**  \n旧款 Echo 原本依赖 Alexa 云服务，难以直接作为本地 Home Assistant 语音设备使用。本项目替换 Alexa 客户端，让设备连接 Home Assistant Assist，并通过防火墙阻止其访问亚马逊云。\n\n**核心功能**  \n支持多款 Echo Dot、Echo、Echo Show 和 Echo Input；提供语音唤醒、Assist 对话、定时器、公告、音乐播放、蓝牙及设备间 Drop In。设备可被 Home Assistant 自动发现，并提供设置页面与自动化实体。\n\n**技术亮点**  \n以 `hassmic` 守护进程接入 Home Assistant，默认使用 ESPHome，也支持 Wyoming；保留 Echo 原有麦克风处理和本地唤醒词引擎。多台 Echo 可在局域网协商由哪台响应，更新包经签名验证。\n\n**适合谁用**  \n适合拥有项目支持型号、熟悉设备解锁与刷写，并已部署 Home Assistant Assist 的用户；安装会清除 Echo 数据，存在设备损坏风险，需先阅读项目警告和对应型号说明。",
+      "degraded": false
+    },
+    {
+      "id": "ccch1mneyyy/dsh-TUI",
+      "owner": "ccch1mneyyy",
+      "name": "dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "stars": 9563,
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "one_liner": "DeepSeek Harness 的 Claude Code 风格终端交互界面。",
+      "detail_md": "**解决什么问题**  \n为 DeepSeek Harness 提供终端内的对话与操作界面，让用户无需依赖图形界面即可查看 Agent 工作过程、管理会话并使用工具；它以插件方式接入，不修改 DSH 核心。\n\n**核心功能**  \n支持流式 Markdown、工具卡片、命令和文件补全、`@` 文件引用、历史搜索，以及新建、恢复、压缩和导出会话；界面展示实时工作状态、上下文用量、TPS、缓存命中率与 token 信息，并可接入 MCP、Skills、子代理和问卷交互。\n\n**技术亮点**  \n采用事件驱动投影与差分终端输出，并通过消息虚拟化、回放合并和有界缓存控制长会话的渲染与内存开销；TUI 负责交互呈现，模型调用、工具执行及会话持久化仍由 DSH 服务处理。\n\n**适合谁用**  \n适合使用 DeepSeek Harness、偏好终端工作流的开发者，以及需要在终端中持续查看 Agent 状态、调用工具或管理长会话的用户；运行需要交互式 TTY、官方 `dsh` CLI，模型请求还需配置 `DEEPSEEK_API_KEY`。",
+      "degraded": false
+    },
+    {
+      "id": "armanlife/arman-vpn-client",
+      "owner": "armanlife",
+      "name": "arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "stars": 2279,
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "one_liner": "Arman VPN 是面向多平台的开源 VPN 客户端。",
+      "detail_md": "**解决什么问题**  \n为希望通过 Firefox 账户使用 Mozilla VPN 服务的用户提供跨平台客户端，将网络流量经 Mozilla 服务器和 Fastly 基础设施传输；项目为独立非官方项目，与 Mozilla 无关联。\n\n**核心功能**  \n支持 Android、Windows、macOS、Linux 及 Android TV；可选服务器或自动择优，支持智能分流、加密 DNS、多账户管理、连接测试和网页面板。每个 Firefox 账户每月提供 50 GB 流量额度。\n\n**技术亮点**  \n客户端界面采用 Flutter，VPN 核心使用 Go；核心通过 SOCKS5 接入，并以 HTTP/2 或 HTTP/3 隧道连接上游服务。另提供 TLS 分片、上游 SOCKS5 代理和中继选项，以应对部分网络限制。\n\n**适合谁用**  \n适合想在多种设备上使用该 VPN 服务、需要按应用或网站分流，或希望通过网页面板管理账户、服务器与连接设置的个人用户及 Linux 服务器管理员。",
+      "degraded": false
+    },
+    {
+      "id": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 25647,
+      "description": "The Open Standard for Generative UI",
+      "one_liner": "OpenUI：面向生成式界面的流式框架，以精简语言将模型输出转为可交互 UI。",
+      "detail_md": "**解决什么问题**  \n传统 AI 应用常把筛选、提交表单等交互再次交给大模型处理，增加延迟和 token 消耗。OpenUI 将界面生成与后续执行分开，让生成的界面在应用中独立响应交互。\n\n**核心功能**  \n提供 OpenUI Lang、组件库、按组件定义生成模型提示词，以及随模型输出逐步解析和渲染界面的能力；还包括聊天 UI、流式适配器、工具调用运行时和增量编辑。支持 React，并提供 Vue、Svelte 等集成。\n\n**技术亮点**  \nOpenUI Lang 面向流式生成，较等价 JSON 表达可减少 token；组件可通过类型约束定义，限制模型可生成的 UI。运行时可直接执行查询、变更和响应式状态更新，减少不必要的大模型往返。\n\n**适合谁用**  \n希望构建 AI 助手、智能聊天界面、仪表盘、表单、CRUD 或监控工具的开发者；也适合需要将大模型生成界面接入 React、Vue、Svelte，或 LangChain、LangGraph 应用的团队。",
+      "degraded": false
+    },
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars": 7268,
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "one_liner": "把自然语言需求转化为可用于游戏的 2D 素材与地图。",
+      "detail_md": "**解决什么问题**  \n制作游戏素材时，角色、动画、特效与地图往往需要分别规划和处理；本项目提供以 Codex 为核心的工作流，将素材生成、后处理及地图场景组装集中起来。\n\n**核心功能**  \n通过 `$generate2dsprite` 生成角色、NPC、动画序列、法术特效和透明道具，并输出处理后的 PNG、GIF 等素材；通过 `$generate2dmap` 创建单张或分层地图，以及道具摆放、碰撞和区域资料。 \n\n**技术亮点**  \nCodex 负责图像生成与素材规划，本地 Python 处理器负责去背、切帧、对齐、品质检查和透明格式导出；地图流程按需求选择，简单地图可保持单张图，需互动或遮挡时则组合基础地图与透明道具。 \n\n**适合谁用**  \n适合使用 Codex 的独立游戏开发者、原型制作者及游戏美术，希望用自然语言快速生成 2D 角色、动画或地图，并将结果接入游戏场景；项目聚焦游戏素材与地图，不是完整游戏包自动化工具。",
+      "degraded": false
     }
   ]
 }
