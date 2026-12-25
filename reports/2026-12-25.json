@@ -1,0 +1,204 @@
+{
+  "doc_token": "RDkodDrSNoSIm4xYbtpcWAqJncb",
+  "doc_url": "https://my.feishu.cn/docx/RDkodDrSNoSIm4xYbtpcWAqJncb",
+  "items": [
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 169972,
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "one_liner": "UI UX Pro Max：为 AI 助手提供跨平台 UI/UX 设计智能",
+      "detail_md": "**解决什么问题**  \n帮助开发者和设计者减少界面设计中的盲目选择，为产品类型、视觉风格、配色、字体与交互提供系统化参考，避免常见的可访问性和响应式设计问题。\n\n**核心功能**  \n可按产品需求生成定制化设计系统建议，涵盖页面模式、风格优先级、配色氛围、字体搭配、关键效果与反模式；内置可搜索的 UI 风格、产品配色、字体组合、图表类型、UX 指南及多种技术栈资料。\n\n**技术亮点**  \n采用本地可搜索数据和 BM25 搜索引擎进行设计匹配，并提供面向多个 AI 编码助手的 CLI 安装方式；设计系统生成结合产品类别、风格、配色、页面模式与字体等领域信息。\n\n**适合谁用**  \n适合需要设计或审查网页、移动端及桌面端界面的开发者、设计师和产品团队，尤其适用于希望借助 AI 编码助手快速获得设计规范、跨技术栈指导及交付前体验检查的项目。",
+      "degraded": false
+    },
+    {
+      "id": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "name": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "stars": 9363,
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "one_liner": "Gemini DemoLab：为 AI 编程代理提供可复用的研究与设计技能。",
+      "detail_md": "**解决什么问题**  \n通用编程代理处理复杂研究或前端设计任务时，往往缺少具体流程与设计指导。DemoLab 将这些技能按需提供，帮助代理获得任务所需的方法，而不必把所有指导都塞进每次提示中。\n\n**核心功能**  \n包含 `deep-research`，用于并行调查复杂主题、核验一手来源并整合带引用的报告；以及 `gemini-frontend-design`，用于根据需求设计和构建网站与 Web 应用，涵盖布局、配色、字体、图像、文案和动效。\n\n**技术亮点**  \n以可独立安装的 Agent Skills 形式提供，支持按任务启用；研究技能采用多代理并行协作，前端技能则提供覆盖设计与构建环节的指导，并可安装为多种 AI 编程助手的插件。\n\n**适合谁用**  \n适合使用 AI 编程代理开展资料研究、网站或 Web 应用设计与开发，以及交互式演示制作的开发者和创作者；尤其适用于希望按需复用研究流程或前端设计指导的团队。",
+      "degraded": false
+    },
+    {
+      "id": "google/skills",
+      "owner": "google",
+      "name": "skills",
+      "url": "https://github.com/google/skills",
+      "stars": 27425,
+      "description": "Agent Skills for Google products and technologies",
+      "one_liner": "Google 官方面向智能体的产品与技术技能指南库",
+      "detail_md": "**解决什么问题**  \n帮助智能体和开发者快速获取 Google 产品及技术的实用指导，减少查找文档、理解配置与规划云端工作负载的成本。\n\n**核心功能**  \n提供 Gemini API、BigQuery、Cloud Run、Cloud SQL、Firebase、GKE 等技能，涵盖入门操作、云端认证与部署流程，以及安全、可靠性和成本优化建议；可通过 `npx skills add google/skills` 安装并选择所需技能。\n\n**技术亮点**  \n内容以可选择安装的 Agent Skills 形式组织，针对具体产品提供操作指引与推荐路径；例如 Gemini 技能覆盖多语言 Gen AI SDK、函数调用、多模态、结构化输出及实时 API。\n\n**适合谁用**  \n适合使用 Google Cloud 或 Google 技术的开发者、云平台与数据工程团队，以及希望让智能体按产品场景提供配置、开发和架构建议的用户。",
+      "degraded": false
+    },
+    {
+      "id": "NVIDIA/NOCA",
+      "owner": "NVIDIA",
+      "name": "NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "stars": 12266,
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "one_liner": "NVIDIA NOCA：在隔离沙箱中编排 AI 代理操作桌面、浏览器与终端。",
+      "detail_md": "**解决什么问题**  \n研究和评估 AI 代理如何在真实桌面应用、浏览器及终端中执行任务，并观察安全控制、工具调用和任务结果。\n\n**核心功能**  \n提供命令行工具管理沙箱、目标机器和任务；代理可将自然语言目标拆解为步骤，调用电脑、浏览器或终端工具执行，并评估结果。支持操作审批、暂停与恢复、执行记录检查，以及连接 MCP 工具。\n\n**技术亮点**  \nCLI 使用 Go，代理运行时使用 Python；代理在 NVIDIA OpenShell 沙箱中运行，通过 HTTPS 控制独立目标机器。模型路由由 CLI 管理，可配置不同模型端点，并将提供商凭据与代理沙箱隔离。\n\n**适合谁用**  \n适合研究计算机使用代理的研究人员与开发者，尤其是需要测试桌面自动化、浏览器交互、终端操作、安全策略或不同模型配置，并检查任务轨迹与结果的人。",
+      "degraded": false
+    },
+    {
+      "id": "earendil-works/pi",
+      "owner": "earendil-works",
+      "name": "pi",
+      "url": "https://github.com/earendil-works/pi",
+      "stars": 129381,
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "one_liner": "Pi 是一款可按个人工作流定制的轻量、可扩展 AI 编程代理。",
+      "detail_md": "**解决什么问题**  \n它让开发者能在项目目录中使用 AI 编程代理，同时避免被固定功能和交互方式束缚；Pi 提供实用默认能力，但刻意不内置子代理、计划模式等功能，留给用户按需扩展。\n\n**核心功能**  \n可交互地完成编程任务，也能通过打印或 JSON 模式自动化、经 RPC 控制，或使用 TypeScript SDK 构建应用。用户可添加扩展、技能、提示模板和主题，并将定制内容打包分享；扩展还能注册工具、命令、事件处理及自定义界面。\n\n**技术亮点**  \n项目采用模块化架构：除编码代理 CLI 外，还包含统一多模型提供方 API、代理运行时、持久化对话与任务运行时，以及终端 UI 库。扩展以 TypeScript 模块运行，可通过生命周期事件和注册接口改变代理行为；也可在交互、命令行自动化、RPC 与 SDK 场景中复用。\n\n**适合谁用**  \n适合希望在终端中借助 AI 处理代码任务的开发者，也适合需要自动化代理调用、接入模型服务或按团队规范定制工具与交互的个人和团队。扩展拥有与 Pi 进程相同的操作系统权限，因此应只加载可信来源的扩展。",
+      "degraded": false
+    },
+    {
+      "id": "stablyai/orca",
+      "owner": "stablyai",
+      "name": "orca",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 210707,
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "one_liner": "面向 AI 编程智能体的跨平台开发与协作工作台",
+      "detail_md": "**解决什么问题**  \n使用 AI 编程时，智能体、终端、代码评审与任务管理常分散在不同工具中，且并行任务容易相互干扰。Orca 将这些环节整合到一个工作环境，方便开发者持续跟进并介入智能体的工作。 \n\n**核心功能**  \n支持在 Slack、Linear 或 GitHub 发起修复任务并生成经过测试的 PR；可并行运行智能体、评审和标注 diff、管理 GitHub 与 Linear 任务，并通过手机接收通知和继续对话。 \n\n**技术亮点**  \n支持 macOS、Windows 和 Linux，可运行 Claude Code、Codex 等 CLI 智能体；借助隔离的 Git worktree 实现并行开发，并支持 SSH 远程工作环境、终端分屏、内置 Chromium 设计模式及 CLI 工作流脚本化。 \n\n**适合谁用**  \n适合希望把 AI 智能体融入日常开发的个人开发者与团队，尤其是需要并行处理代码任务、远程运行智能体、审查 AI 生成改动或自动化重复工作的人。",
+      "degraded": false
+    },
+    {
+      "id": "kalil0321/reverse-api-engineer",
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars": 9952,
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "one_liner": "把网站浏览流量转成多语言、可复用的 API 客户端。",
+      "detail_md": "**解决什么问题**  \n许多网站后端接口没有公开文档，手动开开发者工具查请求、复制参数并拼装客户端既繁琐又容易遗漏。Reverse API Engineer 通过记录浏览器与网站交互时产生的网络流量，帮助开发者梳理实际使用的接口，减少手工逆向分析。\n\n**核心功能**  \n支持由 AI 代理自动浏览，或由用户手动操作浏览器；捕获请求并保存为 HAR，再调用配置的 AI SDK 分析流量并生成客户端。提供 Agent、Manual、Engineer 三种模式，可重处理已有捕获；输出支持 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C 和 PowerShell，并生成示例用法与 README。CLI 还支持运行历史、JSON 输出及脚本化调用。\n\n**技术亮点**  \n基于 Python 3.11+，结合浏览器自动化、HAR 流量分析和 AI 代码生成；可选择 Claude、OpenCode、Codex、Copilot、Cursor 等后端，并支持 Playwright MCP、Chrome DevTools MCP 等捕获方式。生成客户端可包含类型信息、认证处理、分页辅助与结构化错误处理。\n\n**适合谁用**  \n适合需要对接网站未公开或缺少文档的 HTTP API 的开发者，也适用于分析招聘、电商、SaaS 控制台及内部工具接口的团队。生成代码在投入生产前仍应审查；启用自动化抓取时，也需考虑目标网站的反机器人限制。",
+      "degraded": false
+    },
+    {
+      "id": "f/prompts.chat",
+      "owner": "f",
+      "name": "prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "stars": 181093,
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "one_liner": "面向多种 AI 模型的开源提示词与智能体社区。",
+      "detail_md": "**解决什么问题**  \n帮助用户解决提示词难以编写、整理和复用的问题，也让团队能集中管理提示词，并通过社区分享和改进，减少重复摸索。\n\n**核心功能**  \n提供提示词浏览、分类与语义搜索，支持创建、分享、投票、版本管理和个性化订阅；内容可用于 ChatGPT、Claude、Gemini 等模型。项目还提供 AI 智能体与团队目录、提示工程互动指南，以及 CLI、MCP 服务和自托管能力。\n\n**技术亮点**  \n开源提示词库支持多种数据格式，并提供 Hugging Face 数据集；可自行部署并配置品牌、主题与身份认证，使用 PostgreSQL。另有类型安全的提示词构建工具，覆盖聊天、图像、视频和音频等生成场景。\n\n**适合谁用**  \n适合希望快速查找和复用提示词的普通 AI 用户、学习提示工程的学生与创作者，以及开发 AI 应用、需要规范提示词或为团队搭建私有提示词库的工程师和组织。",
+      "degraded": false
+    },
+    {
+      "id": "hacksider/Deep-Live-Cam",
+      "owner": "hacksider",
+      "name": "Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "stars": 101880,
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "one_liner": "Deep-Live-Cam：用单张人脸照片实时换脸并生成视频。",
+      "detail_md": "**解决什么问题**  \n降低换脸视频与实时摄像头效果的制作门槛，让创作者无需复杂流程即可将照片中的人脸应用到影像或直播画面中。项目也提醒用户须合法、合乎伦理地使用，并在使用真人脸时取得同意、标注合成内容。\n\n**核心功能**  \n支持对图片、视频进行换脸，也可接入摄像头实时处理；提供多人脸处理与人脸映射、嘴部遮罩、面部增强等能力，可用于制作短片、直播画面和创意内容。\n\n**技术亮点**  \n以单张人脸图像作为输入，支持 CPU 推理及 NVIDIA CUDA、Apple CoreML、Windows DirectML、Intel OpenVINO 等执行提供程序；项目使用 ONNX 模型，并借助 FFmpeg 处理视频相关操作。\n\n**适合谁用**  \n适合进行 AI 媒体创作、角色动画、视频编辑、直播演示与视觉实验的创作者；手动安装需要一定技术能力，也可选择预配置版本。使用真人肖像应先征得同意，并清楚标注深度伪造内容。",
+      "degraded": false
+    },
+    {
+      "id": "alibaba/open-code-review",
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "stars": 60835,
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "one_liner": "OpenCodeReview：结合确定性工程与 AI Agent 的开源代码审查 CLI 工具。",
+      "detail_md": "**解决什么问题**  \n通用 AI Agent 审查代码时可能漏看文件、定位偏移或结果不稳定。OpenCodeReview 为审查流程增加工程约束，帮助团队更全面、准确地发现代码缺陷。\n\n**核心功能**  \n读取 Git diff 并生成行级结构化审查意见；支持审查工作区变更、分支范围和单个提交，也可用 `ocr scan` 扫描整个仓库、目录或文件。Agent 能读取完整文件、搜索代码库并结合其他变更获取上下文。支持委托模式、会话恢复、规则配置及 CI/CD 集成。\n\n**技术亮点**  \n将确定性文件筛选、文件分组、规则匹配与评论定位、反思模块结合 Agent 的动态分析和上下文检索；可配置 LLM，也能交由宿主编程 Agent 执行审查，兼顾覆盖率、定位精度与灵活性。\n\n**适合谁用**  \n适合希望把 AI 代码审查融入日常开发或 CI/CD 的个人开发者、团队与开源项目维护者，尤其适用于变更量较大、需要审计整个代码库，或使用 Claude Code、Codex、Cursor 等编程 Agent 的场景。",
+      "degraded": false
+    },
+    {
+      "id": "BerriAI/litellm",
+      "owner": "BerriAI",
+      "name": "litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "stars": 65772,
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "one_liner": "LiteLLM：用统一接口接入百余种大语言模型",
+      "detail_md": "**解决什么问题**  \n不同模型服务商的 SDK、认证方式、请求格式和错误处理各不相同，增加了开发与运维成本。LiteLLM 将这些差异统一起来，让应用能通过一致的接口调用多家模型，并可集中管理模型访问。\n\n**核心功能**  \n提供 Python SDK 和可自托管的 AI Gateway，兼容 OpenAI API 格式，支持百余种模型服务商及聊天、嵌入、图像、音频等接口。Gateway 还支持身份验证、虚拟密钥、费用追踪、负载均衡、重试与故障回退、缓存、护栏及管理面板。\n\n**技术亮点**  \n将多家供应商的模型调用抽象到统一 API，便于切换模型而无需重写业务代码；可作为库集成进 Python 应用，也可作为团队共享的代理服务部署，并提供可观测性集成能力。\n\n**适合谁用**  \n适合构建 LLM 应用的开发者，以及负责生成式 AI 平台、模型接入、权限与成本管理的团队。",
+      "degraded": false
+    },
+    {
+      "id": "fastrepl/anarlog",
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "stars": 14153,
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "one_liner": "Anarlog 是一款开源、本地优先且无需会议机器人加入的 AI 会议笔记应用。",
+      "detail_md": "**解决什么问题**  \n帮助用户记录会议并整理讨论内容，避免依赖会加入通话的机器人；同时让用户掌控会议录音、转录和笔记的存储方式，降低对云端工作区的依赖。\n\n**核心功能**  \n直接采集设备音频和麦克风，支持会议转录、手写笔记与 AI 摘要；可搜索会议、与转录内容对话，并导出 Markdown。还提供 CLI 和 MCP 接口，供用户或 AI 助手访问本地会议资料。\n\n**技术亮点**  \n桌面应用采用 Rust 与 GPUI；会议记录保存在本地 SQLite，录音保存在本地文件。转录与摘要模型可分别选择，支持设备端模型、本地模型服务、自带 API 密钥或可选托管 AI；社区应用采用 MIT 许可证。\n\n**适合谁用**  \n适合重视隐私与数据自主权的个人和团队，以及希望审计或自行扩展软件的开发者；也适用于创始人、顾问、研究人员、产品经理及经常参加客户会议的从业者。",
+      "degraded": false
+    },
+    {
+      "id": "anthropics/skills",
+      "owner": "anthropics",
+      "name": "skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 211866,
+      "description": "Public repository for Agent Skills",
+      "one_liner": "为 Claude 提供可扩展的任务技能示例与规范。",
+      "detail_md": "**解决什么问题**  \nClaude 面对特定领域任务时，通用能力可能缺少稳定、可复用的流程与背景指引；本项目提供技能示例，展示如何让 Claude 按明确指令处理专业任务。\n\n**核心功能**  \n包含创意设计、开发技术、企业沟通及文档处理等技能，覆盖网页应用测试、MCP 服务生成、品牌规范和 Office/PDF 文档等场景；另提供 Agent Skills 规范与技能模板。\n\n**技术亮点**  \n技能按独立文件夹组织，以 `SKILL.md` 保存元数据和指令，可按任务动态加载；基础技能只需包含 YAML frontmatter 与 Markdown 指引，也可配合脚本和资源构建更复杂的流程。\n\n**适合谁用**  \n适合 Claude 用户寻找现成技能参考，也适合开发者创建、定制技能，或研究如何将团队工作流转化为可重复执行的指引。项目声明内容主要用于演示与教育，关键用途应在实际环境中充分测试。",
+      "degraded": false
+    },
+    {
+      "id": "pingdotgg/t3code",
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "stars": 110966,
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "one_liner": "面向编程智能体的开源统一控制界面。",
+      "detail_md": "**解决什么问题**  \n使用多个编程智能体时，开发者往往需要在不同工具与设备间切换。T3 Code 将已安装并登录的智能体集中到一个界面中，不转售 token，也无需替换现有订阅。\n\n**核心功能**  \n支持 Claude Code、Codex、OpenCode 等多种智能体，可在对话线程中切换模型或交接任务；网页、桌面和手机端共享同一服务器与线程。每个线程可使用独立 Git worktree，查看差异并提交、推送和创建 PR；还可通过局域网、Tailscale 或 T3 Connect 远程连接。\n\n**技术亮点**  \n采用 Node WebSocket 服务端连接各类智能体与客户端，提供 Web、Electron 桌面端及 React Native 移动端；远程连接是架构的一部分。源码以 MIT 许可证开放，便于检查与分叉。\n\n**适合谁用**  \n适合日常使用命令行编程智能体、希望统一管理多个 provider 的个人开发者与团队；也适合需要跨设备查看进度、远程操控开发环境，或希望自行托管和定制开源工具的用户。",
+      "degraded": false
+    },
+    {
+      "id": "anthropics/sandbox-runtime",
+      "owner": "anthropics",
+      "name": "sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "stars": 8348,
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "one_liner": "面向 AI 代理与命令行进程的跨平台安全沙箱",
+      "detail_md": "**解决什么问题**  \n普通进程可能读取敏感文件、写入非预期目录，或通过网络访问未经许可的服务。Sandbox Runtime 在操作系统层为进程及其子进程施加限制，无需依赖容器，帮助降低这些风险。\n\n**核心功能**  \n可通过 `srt` 命令行工具或 TypeScript 库包装任意命令；按配置限制文件读取与写入、网络域名和 Unix 套接字访问，并监测部分违规行为。也可用于限制 AI 代理和本地 MCP 服务的权限。\n\n**技术亮点**  \n根据平台调用原生隔离机制：macOS 使用 `sandbox-exec` 与 Seatbelt，Linux 使用 `bubblewrap` 和网络命名空间隔离，Windows 使用专用本地账户、受限令牌及 WFP 网络过滤。HTTP/HTTPS 与其他 TCP 流量由代理按域名规则控制；默认拒绝网络访问，并要求明确配置允许项。\n\n**适合谁用**  \n适合构建或运行 AI 代理、MCP 服务，以及需要以最小权限执行脚本、开发工具和其他本地进程的开发者与团队。项目提供 CLI 与库两种接入方式；当前定位为研究预览，配置和 API 可能变化，使用时应结合项目文档评估平台支持与已知限制。",
+      "degraded": false
+    },
+    {
+      "id": "pydantic/monty",
+      "owner": "pydantic",
+      "name": "monty",
+      "url": "https://github.com/pydantic/monty",
+      "stars": 9850,
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "one_liner": "Monty：为 AI 生成的 Python 代码提供快速、安全的沙箱。",
+      "detail_md": "**解决什么问题**  \n运行大模型生成的代码时，容器沙箱往往带来延迟、部署复杂度和成本。Monty 提供轻量的 Python 执行环境，并隔离代码与宿主系统。\n\n**核心功能**  \n支持运行 Python 3.14 子集、持久化 REPL 会话、调用宿主显式提供的外部函数，并可暂停和恢复执行、设置资源限制。提供 Python、JavaScript/TypeScript 和 Rust 接口。\n\n**技术亮点**  \n核心解释器以 Rust 实现，使用 Ruff 解析 Python，并由自有字节码虚拟机执行；沙箱默认无法访问文件系统、环境变量或网络，只能通过宿主明确提供的函数和挂载交互。\n\n**适合谁用**  \n需要在 AI Agent、Code Mode 或应用中运行模型生成代码，同时希望控制宿主访问权限与执行资源的开发者和团队。",
+      "degraded": false
+    },
+    {
+      "id": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "stars": 16910,
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "one_liner": "Horizon：聚合多源信息并用 AI 生成个性化双语新闻日报。",
+      "detail_md": "**解决什么问题**  \n新闻分散在多个平台，信息过载且重复内容多；Horizon 自动收集、去重和筛选，帮助用户快速找到值得阅读的内容。\n\n**核心功能**  \n支持 RSS、Hacker News、Reddit、Telegram、Twitter/X、GitHub 等来源；可进行 AI 打分过滤、背景补充和评论摘要，生成中英双语日报，并发布到 GitHub Pages、邮件或 Webhook。\n\n**技术亮点**  \n采用可配置的信息源、处理配置文件、模型和分发渠道；通过抓取、去重、分析过滤、内容丰富到摘要生成的流水线处理新闻，也支持 Docker、GitHub Actions 定时运行和 MCP 集成。\n\n**适合谁用**  \n适合希望定期追踪多个资讯来源、减少筛选时间的开发者、研究者和技术爱好者；也适合想自托管日报、定制信息源与 AI 分析方式的个人或团队。",
+      "degraded": false
+    },
+    {
+      "id": "x119/OpenIHU",
+      "owner": "x119",
+      "name": "OpenIHU",
+      "url": "https://github.com/x119/OpenIHU",
+      "stars": 226,
+      "description": "Take control of your Volvo.",
+      "one_liner": "Explore Deep Research in Zread, the AI code wiki with multilingual guides, architecture insights, a…",
+      "detail_md": "> 注: 未获得 DeepWiki 深度解读, 仅展示简介\n\nExplore Deep Research in Zread, the AI code wiki with multilingual guides, architecture insights, and community buzz, helping you dive into any GitHub repo in depth.",
+      "degraded": true
+    }
+  ]
+}
