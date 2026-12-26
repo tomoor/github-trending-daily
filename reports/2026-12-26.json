@@ -1,0 +1,171 @@
+{
+  "doc_token": "VozBdnYyaoZ5vjxx2IZcE6k5nFh",
+  "doc_url": "https://my.feishu.cn/docx/VozBdnYyaoZ5vjxx2IZcE6k5nFh",
+  "items": [
+    {
+      "id": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "stars": 18002,
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "one_liner": "Horizon：可定制的 AI 新闻雷达与双语日报工具",
+      "detail_md": "**解决什么问题**  \n新闻分散在多个平台，信息重复且筛选耗时。Horizon 将多源内容汇总、去重并辅助筛选，帮助读者更快发现值得关注的新闻。\n\n**核心功能**  \n支持抓取 Hacker News、RSS、Reddit、Telegram、Twitter/X、GitHub 和 OpenBB 等来源；可为新闻打分过滤、补充背景、总结社区评论，并生成中英双语日报。日报还能发布到 GitHub Pages，或通过邮件、Webhook 推送。\n\n**技术亮点**  \n采用可配置的信息源、处理配置文件、AI 模型、语言与分发渠道；流水线涵盖抓取、去重、分析过滤、内容补充和摘要生成，并支持 Docker、GitHub Actions 定时运行及 MCP 工具接入。\n\n**适合谁用**  \n适合希望定期追踪多个资讯来源、减少手动筛选与整理工作的个人读者；也适合想自托管日报、按兴趣定制信息源，并将新闻摘要接入邮件、团队聊天或 AI 助手工作流的用户。",
+      "degraded": false
+    },
+    {
+      "id": "ccch1mneyyy/dsh-Go",
+      "owner": "ccch1mneyyy",
+      "name": "dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "stars": 77570,
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "one_liner": "把 DeepSeek Harness 带到手机上的跨平台 AI 助手",
+      "detail_md": "**解决什么问题**  \nDSH Go 让用户无需守在电脑旁，也能在手机上使用 DSH；支持在手机本机运行引擎，或连接电脑、服务器上的 DSH，减少移动使用和远程访问的门槛。它是基于 DeepSeek Harness 的社区第三方项目，模型请求仍由用户配置的服务提供方处理。\n\n**核心功能**  \n提供对话、模型切换、图片与语音输入、工具审批和提问；支持适配插件的原生卡片、表单与面板。用户还可分享、导出和回放对话，并在授权后让本机引擎读取屏幕、点按和输入。\n\n**技术亮点**  \n界面主要采用 Flutter 与 Dart，Android 原生层使用 Kotlin；本机 Android 环境包含 Ubuntu、Node.js 和 DSH，可免 Root、免装 Termux。远程连接支持 SSH 或 DSHarness Remote；仓库还提供 DSH 客户端、远程连接包及插件开发 SDK 和示例。\n\n**适合谁用**  \n适合希望用手机管理 AI 对话、在外连接个人电脑或服务器上 DSH，或尝试手机本机运行环境的用户；也适合需要为 DSH Go 开发适配插件的开发者。目前 Android 版已发布，iOS 仍在开发和测试。",
+      "degraded": false
+    },
+    {
+      "id": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "name": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "stars": 10168,
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "one_liner": "Gemini DemoLab：为 AI 编程助手提供研究与前端设计技能",
+      "detail_md": "**解决什么问题**  \n通用编程助手处理复杂研究或界面设计任务时，可能缺少可复用的工作流程与明确的设计指导。DemoLab 将这些指导封装为按需使用的技能，避免把所有要求都塞进每次提示。\n\n**核心功能**  \n项目目前包含两项技能：`deep-research` 可并行拆分研究主题、核验一手来源并汇总带引用的报告；`gemini-frontend-design` 面向网站和 Web 应用设计，指导布局、色彩、字体、图像与动效。\n\n**技术亮点**  \n采用轻量、开放的 Agent Skills 方式，为编码代理提供可复用的技能说明；研究技能强调并行协作、证据核验和报告综合，前端技能强调契合需求的视觉方向及交付前的页面检查。技能可单独安装，也可通过多种 AI 编程工具和包管理器使用。\n\n**适合谁用**  \n适合使用 AI 编程助手开展复杂主题调研、资料比较与报告撰写的人，也适合希望构建或改版网站、Web 应用和交互演示，并需要更系统设计指导的开发者与设计者。",
+      "degraded": false
+    },
+    {
+      "id": "alibaba/open-code-review",
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "stars": 61259,
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "one_liner": "OpenCodeReview：面向代码审查的 AI 命令行工具",
+      "detail_md": "**解决什么问题**  \n通用 AI Agent 审查代码时，可能漏看变更文件、定位评论不准，且审查质量容易受提示词影响。OpenCodeReview 通过确定性工程约束审查流程，减少覆盖不全和位置漂移等问题。\n\n**核心功能**  \n读取 Git diff，将变更文件交由可配置的大语言模型审查，并生成精确到代码行的结构化意见；Agent 可读取完整文件、搜索代码库、结合其他变更文件理解上下文。`ocr scan` 还能审查整个文件或目录，适用于全量代码检查。\n\n**技术亮点**  \n采用确定性工程与 Agent 协作：工程逻辑负责文件筛选、相关文件打包和规则匹配，Agent 负责动态决策与上下文检索；独立的位置校准和评论反思模块用于提升意见的定位与内容准确性。\n\n**适合谁用**  \n适合希望在本地或 CI 流程中自动审查代码变更的个人开发者与团队，也适用于需要审计陌生代码库、检查完整目录或将审查能力接入 Claude Code、Codex、Cursor 等编码 Agent 的用户。",
+      "degraded": false
+    },
+    {
+      "id": "mlflow/mlflow",
+      "owner": "mlflow",
+      "name": "mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "stars": 30298,
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "one_liner": "开源 AI 工程平台，覆盖机器学习与生成式 AI 全生命周期。",
+      "detail_md": "**解决什么问题**  \n机器学习和 AI 应用开发常面临实验结果难比较、模型版本难追溯、上线后质量与成本难监控等问题；MLflow 提供统一工具管理从开发到生产的流程。\n\n**核心功能**  \n支持记录实验参数、指标与产物，比较运行结果；管理模型版本及其来源，并提供评估、部署能力。针对大语言模型和智能体，还支持调用追踪、质量评估、提示词管理与 AI Gateway。\n\n**技术亮点**  \n提供 API、界面与自动记录能力，支持多种机器学习框架及模型服务方式；追踪采用 OpenTelemetry，并可连接多种 LLM 服务与智能体框架。存储组件可配置，适用于本地试用或扩展至数据库、对象存储及云端部署。\n\n**适合谁用**  \n适合数据科学家、机器学习工程师及 AI 应用团队，用于实验协作、模型治理和应用上线；个人可从本地记录开始，团队也可自托管并共享追踪与存储服务。",
+      "degraded": false
+    },
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 171731,
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "one_liner": "UI UX Pro Max：为 AI 辅助开发提供跨平台 UI/UX 设计智能。",
+      "detail_md": "**解决什么问题**  \n帮助开发者减少界面设计中的盲目选型与风格不一致，根据产品类型和需求，快速确定页面结构、视觉风格、配色及字体，并规避常见体验问题。\n\n**核心功能**  \n提供 79 种可搜索 UI 风格、192 套行业配色、74 种字体组合、25 种图表建议、119 条 UX 指南及 192 条行业推理规则；可生成完整设计系统，并为多种前端、移动端和桌面技术栈提供专属指南。\n\n**技术亮点**  \n通过 BM25 搜索和行业规则匹配设计建议，覆盖反模式与交付前检查；可作为 AI 技能或 CLI 使用，支持按风格、字体、图表、UX 等领域检索，也能生成并持久化设计系统。\n\n**适合谁用**  \n适合使用 AI 编程助手的产品设计师、前端与全栈开发者，以及需要快速构建落地页、仪表板、移动应用或跨平台界面的个人和团队；尤其适用于希望获得有依据的设计建议、又不想从零整理规范的项目。",
+      "degraded": false
+    },
+    {
+      "id": "kalil0321/reverse-api-engineer",
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars": 11478,
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "one_liner": "将网站实际调用的接口流量转化为可复用的多语言 API 客户端。",
+      "detail_md": "**解决什么问题**  \n网站后端接口常缺少文档，手动查看开发者工具、复制请求并编写客户端费时且容易遗漏认证、分页等细节。本项目通过浏览器捕获真实网络请求，减少手工逆向整理接口的工作。\n\n**核心功能**  \n支持用户手动操作浏览器，或由 AI Agent 自动浏览目标网站；捕获网络流量并保存为 HAR，再由配置的模型生成可运行的 API 客户端。提供 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C 和 PowerShell 等语言输出。\n\n**技术亮点**  \n以 HAR 作为浏览器流量与代码生成之间的衔接，支持多种浏览器驱动模式和 AI SDK 配置，生成的客户端面向实际接口调用，而非仅展示请求示例；项目提供交互式 CLI，可用于启动捕获与生成流程。\n\n**适合谁用**  \n适合需要调用未公开或文档不足的网站 API 的开发者，也适用于数据采集、职位搜索、电商接口整理、已登录后台工作流分析，以及希望让编程代理自动探索网站并生成客户端的用户。",
+      "degraded": false
+    },
+    {
+      "id": "Gamer92000/echo-dot-assist",
+      "owner": "Gamer92000",
+      "name": "echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "stars": 3747,
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "one_liner": "把旧款 Amazon Echo 改造成不连接 Amazon 云的 Home Assistant 语音卫星。",
+      "detail_md": "**解决什么问题**  \n旧款 Echo 的语音助理依赖 Alexa 和 Amazon 云。本项目以 `hassmic` 替换 Alexa 客户端，让 Echo 继续利用原有麦克风处理与本地唤醒词能力，将语音交互交给 Home Assistant。\n\n**核心功能**  \n支持多款 Echo、Echo Dot、Echo Show 与 Echo Input，连接 Home Assistant Assist，提供语音唤醒、计时器、播报、回声间通话、音乐播放及蓝牙功能；部分机型还支持屏幕显示语音内容。\n\n**技术亮点**  \n核心是 C 语言守护进程，通过逆向分析的 Amazon 混音器接口接入设备音频，并以 ESPHome 原生 API 或 Wyoming 与 Home Assistant 通信；保留 Amazon 音频前端和本地唤醒词引擎，同时提供多设备适配、网络内唤醒仲裁及防火墙隔离。\n\n**适合谁用**  \n适合拥有受支持型号、愿意自行解锁并安装系统组件，且希望把旧 Echo 接入 Home Assistant、减少其对 Amazon 云依赖的进阶用户。安装会解锁引导程序并写入系统分区，存在设备变砖风险；项目文档也提示代码未经审计，需自行评估风险。",
+      "degraded": false
+    },
+    {
+      "id": "ccch1mneyyy/dsh-TUI",
+      "owner": "ccch1mneyyy",
+      "name": "dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "stars": 9652,
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "one_liner": "面向 DeepSeek Harness 的 Claude Code 风格终端交互界面。",
+      "detail_md": "**解决什么问题**  \n为 DeepSeek Harness 提供终端内的交互入口，弥补命令行使用中对话呈现、工具状态观察和会话管理体验不足；作为 Cordis 插件挂载，不修改 Harness 核心。\n\n**核心功能**  \n支持流式 Markdown、工具卡片、命令与文件补全、`@` 文件引用、历史搜索和中英切换；可查看 Agent 工作状态、上下文用量、TPS 与 token 信息，并提供会话恢复、新建、压缩、导出、模型切换及 rewind。\n\n**技术亮点**  \n通过事件驱动投影和差分输出更新界面，使用消息虚拟化、回放合并与有界缓存应对长会话；模型调用、工具执行及会话持久化仍由 DSH 服务负责。\n\n**适合谁用**  \n适合已使用 DeepSeek Harness、偏好终端工作流的开发者，以及需要在命令行中查看 Agent 执行状态、管理长对话或使用 MCP、Skills、子代理等能力的用户；运行需可交互终端、官方 `dsh` CLI，模型调用还需配置 API Key。",
+      "degraded": false
+    },
+    {
+      "id": "pydantic/monty",
+      "owner": "pydantic",
+      "name": "monty",
+      "url": "https://github.com/pydantic/monty",
+      "stars": 10199,
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "one_liner": "面向 AI 生成代码的 Rust 安全 Python 沙箱",
+      "detail_md": "**解决什么问题**  \n运行大语言模型生成的 Python 代码时，传统容器沙箱启动较慢、部署复杂且成本较高。Monty 提供轻量的执行环境，并默认隔离文件系统、环境变量和网络，宿主机能力仅通过显式提供的函数与挂载开放。\n\n**核心功能**  \n解析并执行 Python 子集，支持持久化交互会话、调用宿主函数、暂停与恢复执行，以及执行时间、递归深度等资源限制；提供 Python、JavaScript/TypeScript 和 Rust 使用方式。\n\n**技术亮点**  \n核心解释器以 Rust 实现，使用 Ruff 的 Python 解析器，并通过自有字节码虚拟机执行；不依赖 CPython、FFI 或 C 依赖。沙箱不具备宿主机的隐式访问权限，且可通过工作进程池隔离崩溃风险。\n\n**适合谁用**  \n适合构建 AI 智能体、代码模式或其他需要执行不可信 Python 代码的应用，尤其关注低延迟、受控宿主能力访问与资源边界的开发团队；它实现的是 Python 子集，并非完整 Python 环境。",
+      "degraded": false
+    },
+    {
+      "id": "armanlife/arman-vpn-client",
+      "owner": "armanlife",
+      "name": "arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "stars": 2468,
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "one_liner": "Arman VPN：跨平台、免费开源的 Firefox 账户 VPN 客户端。",
+      "detail_md": "**解决什么问题**  \n为希望通过 VPN 转发网络流量、选择出口位置或按应用与网站分流的用户，提供桌面和移动端客户端；项目为独立开发，与 Mozilla 无关联。\n\n**核心功能**  \n支持 Android、Windows、macOS、Linux；可测试延迟后选服务器，或自动选择，并提供智能分流、加密 DNS、浅色与深色主题及自动更新。\n\n**技术亮点**  \n通过 Mozilla 服务器与 Fastly 基础设施，以 HTTP/2、HTTP/3 安全隧道传输流量；提供 TLS 分片、上游 SOCKS5 代理等连接选项，并以开源方式发布。\n\n**适合谁用**  \n适合需要跨平台 VPN、希望自选或自动挑选服务器，以及需要分流设置的个人用户；Linux 服务器用户也可使用网页面板管理账户和连接。",
+      "degraded": false
+    },
+    {
+      "id": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 25971,
+      "description": "The Open Standard for Generative UI",
+      "one_liner": "面向大模型生成式界面的跨框架流式开发框架。",
+      "detail_md": "**解决什么问题**  \n传统模型输出多以文本或冗长 JSON 表达，难以在生成过程中逐步呈现结构化界面，也不易约束模型只能使用应用支持的组件。OpenUI 以专用语言和组件定义连接模型输出与应用渲染。\n\n**核心功能**  \n开发者可定义组件库并从中生成模型提示；解析器将流式输出转换为结构化元素，渲染器逐步呈现界面。项目还提供现成组件库、聊天界面，以及 React、Vue、Svelte 等集成和脚手架工具。\n\n**技术亮点**  \n核心 OpenUI Lang 面向流式生成，支持渐进解析与渲染；组件可通过类型化契约约束，提示内容能依据获准组件生成。项目介绍称，相比 JSON 最多可减少 67% token；架构不绑定特定模型提供方或聊天库。\n\n**适合谁用**  \n适合构建 AI 助手、Copilot、聊天应用及其他交互式产品的前端与全栈开发者；需要将模型生成内容转为受控界面、接入不同前端框架，或自行定制组件和聊天体验的团队也可使用。",
+      "degraded": false
+    },
+    {
+      "id": "BerriAI/litellm",
+      "owner": "BerriAI",
+      "name": "litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "stars": 66042,
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "one_liner": "LiteLLM：以统一接口连接多家大语言模型的开源 AI 网关。",
+      "detail_md": "**解决什么问题**  \n不同模型服务商的 API 格式、认证和错误处理各不相同，切换模型或统一管理调用往往需要额外适配。LiteLLM 提供兼容 OpenAI 格式的统一入口，减少接入多家模型的重复工作。\n\n**核心功能**  \n支持通过 Python SDK 或代理服务调用 100 多种模型，并覆盖聊天、嵌入、图像、音频等接口。代理还提供虚拟密钥、身份与权限管理、用量及费用追踪、管理仪表盘；路由器支持重试、故障回退和负载均衡。\n\n**技术亮点**  \n统一的 OpenAI 兼容 API 降低应用与模型供应商之间的耦合；可按团队需求选择库内直接调用，或部署集中式网关。路由策略可结合延迟、成本和负载选择模型部署，并可集成日志、监控与缓存能力。\n\n**适合谁用**  \n适合需要接入多个模型的应用开发者，以及负责团队模型平台、访问控制、费用管理和集中运维的工程团队。",
+      "degraded": false
+    },
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars": 7390,
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "one_liner": "面向 Codex 的 2D 游戏素材与地图生成工具",
+      "detail_md": "**解决什么问题**  \n将自然语言描述转化为可用于游戏的 2D 素材和地图，减少素材生成、切分处理及场景数据整理的重复工作。\n\n**核心功能**  \n提供 `$generate2dsprite` 与 `$generate2dmap` 两项技能，可生成角色、动画、特效、道具和地图；地图支持单张烘焙图或分层方案，并可输出碰撞、区域、道具摆放资料及预览图。\n\n**技术亮点**  \n以 Codex 内建图像生成为核心，由 agent 规划素材类型、布局与帧数，再由本地 Python 处理器执行去背、切帧、对齐、检查及透明 PNG/GIF 导出；依赖包括 Pillow 与 NumPy。\n\n**适合谁用**  \n适合使用 Codex 的独立游戏开发者、原型制作人员及 2D 美术工作者，尤其是需要快速制作角色动画、战斗特效或带碰撞与可复用道具的地图场景的人；项目聚焦游戏素材和地图，不负责自动生成完整游戏素材包。",
+      "degraded": false
+    },
+    {
+      "id": "pingdotgg/t3code",
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "stars": 112219,
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "one_liner": "T3 Code：统一管理本机与远程编程智能体的开源控制台。",
+      "detail_md": "**解决什么问题**  \n多个编程智能体各自运行、界面分散，且本地工作难以从其他设备跟进。T3 Code 将智能体集中到一个界面，并支持跨设备连接和远程操作。\n\n**核心功能**  \n支持 Claude Code、Codex、OpenCode 等智能体；可在同一线程中切换模型和委派任务。提供桌面、网页及手机端，支持查看代码差异、独立 worktree，以及提交、推送和创建 PR。\n\n**技术亮点**  \n采用本机运行智能体、服务端协调、多端连接的模式；通过 WebSocket 提供远程能力，并可经局域网、Tailscale 或 T3 Connect 连接。服务端使用事件驱动编排，客户端共享连接运行时；项目强调性能，并对数据传输和载荷设置检查。\n\n**适合谁用**  \n日常使用 AI 编程智能体、希望统一管理多个工具的开发者；需要在电脑上运行任务、再用网页或手机远程查看与审批的人；以及重视开源、希望使用自己已有智能体订阅的个人或团队。",
+      "degraded": false
+    }
+  ]
+}
