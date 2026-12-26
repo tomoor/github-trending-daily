@@ -166,6 +166,83 @@
       "one_liner": "T3 Code：统一管理本机与远程编程智能体的开源控制台。",
       "detail_md": "**解决什么问题**  \n多个编程智能体各自运行、界面分散，且本地工作难以从其他设备跟进。T3 Code 将智能体集中到一个界面，并支持跨设备连接和远程操作。\n\n**核心功能**  \n支持 Claude Code、Codex、OpenCode 等智能体；可在同一线程中切换模型和委派任务。提供桌面、网页及手机端，支持查看代码差异、独立 worktree，以及提交、推送和创建 PR。\n\n**技术亮点**  \n采用本机运行智能体、服务端协调、多端连接的模式；通过 WebSocket 提供远程能力，并可经局域网、Tailscale 或 T3 Connect 连接。服务端使用事件驱动编排，客户端共享连接运行时；项目强调性能，并对数据传输和载荷设置检查。\n\n**适合谁用**  \n日常使用 AI 编程智能体、希望统一管理多个工具的开发者；需要在电脑上运行任务、再用网页或手机远程查看与审批的人；以及重视开源、希望使用自己已有智能体订阅的个人或团队。",
       "degraded": false
+    },
+    {
+      "id": "google/or-tools",
+      "owner": "google",
+      "name": "or-tools",
+      "url": "https://github.com/google/or-tools",
+      "stars": 15084,
+      "description": "Google's Operations Research tools:",
+      "one_liner": "Google OR-Tools：用于建模和求解组合优化问题的开源工具套件。",
+      "detail_md": "**解决什么问题**  \n帮助把现实中的资源分配、排程、装箱、路径规划等问题转化为数学模型，在约束条件下寻找可行解或更优解。\n\n**核心功能**  \n提供约束规划与 CP-SAT、线性规划和混合整数求解器接口，以及背包、图与网络流算法；支持旅行商和车辆路径问题，可用于带容量、时间窗等限制的路线规划。\n\n**技术亮点**  \n核心以 C++ 实现，并提供 Python、C#、Java 封装；CP-SAT 将 SAT、约束规划与线性松弛等技术结合，适合处理复杂离散优化模型。\n\n**适合谁用**  \n适合需要优化排班、生产计划、物流配送、网络流或资源配置的开发者、运筹优化人员与研究者；可通过多种语言接口将求解能力集成到应用中。",
+      "degraded": false
+    },
+    {
+      "id": "anthropics/claude-code-action",
+      "owner": "anthropics",
+      "name": "claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "stars": 10898,
+      "description": "",
+      "one_liner": "Claude Code Action：在 GitHub 中运行 Claude 的自动化助手",
+      "detail_md": "**解决什么问题**  \n将 Claude Code 接入 GitHub issues、PR 与 Actions 工作流，帮助团队处理代码问答、审查和变更，减少手动分析与重复维护工作。\n\n**核心功能**  \n支持在评论中通过 `@claude` 交互，也可由 `prompt` 输入自动执行任务；能读取 issue/PR 上下文、评论、代码差异及 CI 信息，回答问题、评审代码、修改代码并反馈进度。\n\n**技术亮点**  \n作为 GitHub Action 运行于用户自己的 runner，自动判断交互或自动化模式，并支持 Anthropic API、AWS Bedrock、Google Vertex AI、Microsoft Foundry 等认证与模型服务方式；提供权限控制和安全配置选项。\n\n**适合谁用**  \n适合希望在 GitHub 中引入 AI 代码问答、PR 审查、按提示修改代码，或构建自动化维护流程的开发者与团队；使用者需配置工作流、凭证及相应权限。",
+      "degraded": false
+    },
+    {
+      "id": "future-agi/future-agi",
+      "owner": "future-agi",
+      "name": "future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "stars": 6237,
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "one_liner": "开源的一体化 AI Agent 评测、观测与优化平台。",
+      "detail_md": "**解决什么问题**  \nAI Agent 上线后容易出现幻觉、质量不稳定等问题，而评测、监控和安全防护往往分散在不同工具中；Future AGI 将这些环节整合到统一反馈闭环，帮助团队发现问题并持续改进。\n\n**核心功能**  \n提供对话模拟、50 多项评估指标、实时安全防护、OpenTelemetry 链路追踪、模型网关及提示词优化；生产调用的追踪数据也可用于后续评测和优化。\n\n**技术亮点**  \n开源并支持自托管，可通过 OpenTelemetry 和兼容 OpenAI 的 HTTP 接口接入现有技术栈；网关采用 Go 构建，追踪基于 OpenTelemetry，提供 Python 与 TypeScript 插桩方式。\n\n**适合谁用**  \n适合开发和运营 AI Agent、需要评估模型输出质量与安全性，或希望统一管理追踪、模拟测试和模型调用的团队；既可使用云服务，也可自行部署。",
+      "degraded": false
+    },
+    {
+      "id": "sergebulaev/linkedin-skills",
+      "owner": "sergebulaev",
+      "name": "linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "stars": 7012,
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "one_liner": "面向 Claude Code 与 Codex 的 LinkedIn 内容运营技能包",
+      "detail_md": "**解决什么问题**  \n帮助用户持续创作、审校和运营 LinkedIn 内容，减少构思选题、撰写互动文案、规划发布节奏及处理发布流程的重复工作。\n\n**核心功能**  \n提供 10 项技能，涵盖帖子与评论撰写、评论回复、文案审校与去除 AI 痕迹、热门开头分析、内容计划、互动数据分析、个人资料优化和员工倡导。默认先生成草稿并等待用户确认；可选接入 Apify 读取公开内容、Publora 发布。\n\n**技术亮点**  \n面向 Claude Code 和 Codex，技能说明与参考资料采用 Markdown，配套工具使用 Python。通过 URL 解析处理不同 LinkedIn 帖子标识；读取与发布分别封装为 Apify、Publora 接口，并支持不配置读取令牌时手动提供文本。\n\n**适合谁用**  \n适合 LinkedIn 创作者、营销人员、B2B 创业者及需要团队员工倡导的组织；尤其适用于希望借助 AI 提升内容产出效率，同时保留发布前审核权的用户。",
+      "degraded": false
+    },
+    {
+      "id": "meta/astryx",
+      "owner": "meta",
+      "name": "astryx",
+      "url": "https://github.com/meta/astryx",
+      "stars": 37687,
+      "description": "An open source design system that's fully customizable and agent ready",
+      "one_liner": "Astryx：面向现代开发与 AI 协作的可定制开源设计系统",
+      "detail_md": "**解决什么问题**  \n帮助团队快速构建一致、易访问且可按品牌定制的界面，减少重复开发与样式体系的绑定；让开发者和 AI 助手能基于相同组件、文档与工具协作。\n\n**核心功能**  \n提供 150 多个可复用 React UI 组件、主题与暗色模式、页面模板及命令行工具。CLI 支持搜索和查阅组件、文档与设计令牌，也可创建模板、管理主题、迁移代码及复制组件源码进行定制。\n\n**技术亮点**  \n基于 React 19+ 与 StyleX，提供完整 TypeScript 支持；使用预构建 CSS，无需额外构建插件，主题通过 CSS 自定义属性覆盖。组件内部可组合，样式可用项目现有的 Tailwind、CSS Modules 或原生 CSS 覆盖；CLI 也提供供程序和 AI 工具使用的类型化 JSON API。\n\n**适合谁用**  \n适合使用 React 构建产品的开发者与团队，尤其是需要统一多应用 UI、定制品牌主题、复用成熟界面模式，或希望让 AI 编程助手遵循统一设计规范的项目。",
+      "degraded": false
+    },
+    {
+      "id": "RxinnotRstar/Rxinns-video-museum",
+      "owner": "RxinnotRstar",
+      "name": "Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "stars": 6159,
+      "description": "收录某些奇怪的视频。",
+      "one_liner": "收录某些奇怪的视频。",
+      "detail_md": "> 注: 未获得 DeepWiki 深度解读, 仅展示简介\n\n收录某些奇怪的视频。",
+      "degraded": true
+    },
+    {
+      "id": "opendatalab/MinerU",
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "stars": 85949,
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "one_liner": "MinerU 将复杂文档解析为便于检索和使用的 AI 就绪内容。",
+      "detail_md": "**解决什么问题**  \nPDF、扫描件和办公文档常有复杂排版、图片、表格与公式，难以直接供人检索或供 AI 理解。MinerU 将这些内容解析为结构化结果，减少人工整理。\n\n**核心功能**  \n支持 PDF、图片及多种办公文档格式，可输出 Markdown、结构化数据等结果；提供 OCR、文档库检索，以及 Python SDK、HTTP API 和 WebUI，便于本地批处理或集成到应用中。\n\n**技术亮点**  \n具备多档解析能力，可按文档复杂度、速度和硬件条件选择；能识别文本、表格、公式与版面结构。支持 CPU 和多种平台的 GPU 加速，也可本地运行。\n\n**适合谁用**  \n适合需要处理论文、报告、合同等文档的研究人员、开发者与企业团队，也适合构建文档搜索、知识库或 AI Agent 阅读流程的用户。",
+      "degraded": false
     }
   ]
 }
