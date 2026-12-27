@@ -166,6 +166,61 @@
       "one_liner": "Pi Web：pi 编程智能体的本地浏览器工作台",
       "detail_md": "**解决什么问题**  \n为习惯浏览器操作的开发者提供 pi 智能体界面，无需只在命令行中管理会话、模型和项目资源；同时与 pi 共用本机配置及会话文件，避免两套数据割裂。\n\n**核心功能**  \n按项目浏览、继续、分支、重命名和导出对话，查看上下文占用与花费；浏览和上传项目文件、查看 Git Diff、预览多种格式，并切换 Git worktree。还可在网页中管理模型、Provider 登录、API Key、插件与技能。\n\n**技术亮点**  \n基于 Next.js 提供本地 Web 界面，通过 npm 或 macOS、Windows 桌面应用运行；默认仅监听本机地址。复用 pi 的配置与会话数据，并支持多语言界面、PWA 及扩展插件。\n\n**适合谁用**  \n适合使用 pi coding agent、希望在浏览器中管理 AI 编程会话和项目文件的开发者；尤其适合需要图形化查看对话分支、代码差异及文件预览，并希望与 pi 命令行共享工作状态的人。",
       "degraded": false
+    },
+    {
+      "id": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "stars": 126120,
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "one_liner": "Agent Reach：为 AI Agent 提供统一的互联网访问入口",
+      "detail_md": "**解决什么问题**  \n许多 CLI 智能体难以访问需要登录的平台、中文网站、视频字幕及整理好的结构化数据。Agent Reach 将这些能力封装起来，让智能体能通过统一命令搜索和读取内容。\n\n**核心功能**  \n支持网页、YouTube、GitHub、V2EX、B站等默认渠道，也可添加小红书、Reddit、LinkedIn、雪球等渠道；可按链接自动选择读取渠道，并提供字幕、转录、职位与行情等能力。还提供渠道管理、登录状态检查、更新和卸载命令。\n\n**技术亮点**  \n以统一 CLI 和 JSON 输出连接各平台工具；每项操作按优先级尝试后端，失败时自动回退。渠道工具、登录与设置集中管理，并通过专用浏览器处理需要登录的平台；项目基于 Python 3.10+。\n\n**适合谁用**  \n适合使用 Claude Code、Codex、OpenClaw 等 CLI Agent，且希望让智能体访问多平台公开或需登录内容的开发者与日常用户；也适用于需要提取视频字幕、查找中文社区信息或读取结构化数据的场景。",
+      "degraded": false
+    },
+    {
+      "id": "openai/whisper",
+      "owner": "openai",
+      "name": "whisper",
+      "url": "https://github.com/openai/whisper",
+      "stars": 116029,
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "one_liner": "Whisper 是一款支持多语言语音识别与翻译的通用模型。",
+      "detail_md": "**解决什么问题**  \n将音频中的语音自动转换为文字，减少人工听写成本；也可将非英语语音翻译为英语。\n\n**核心功能**  \n支持多语言转录、语音翻译和语言识别，可通过命令行或 Python API 使用；转录结果包含文本、分段信息及识别语言，并可选提取词级时间戳。\n\n**技术亮点**  \n采用 Transformer 编码器—解码器架构，将多种语音任务统一为序列预测；提供多种规模的模型，以适配不同的速度、精度和显存需求。\n\n**适合谁用**  \n适合构建语音转写、字幕和翻译工具的开发者，以及研究语音模型鲁棒性与泛化能力的研究人员。上线前应针对具体场景评估准确性；模型在不同语言和口音上的表现并不均衡。",
+      "degraded": false
+    },
+    {
+      "id": "HeyPuter/everything",
+      "owner": "HeyPuter",
+      "name": "everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "stars": 13544,
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "one_liner": "面向全领域软件的开源替代品集合。",
+      "detail_md": "**解决什么问题**  \n针对办公、协作、创作、工程、商业等领域依赖专有软件的问题，尝试从头构建免费、开源的替代应用，降低使用者对封闭产品的依赖。\n\n**核心功能**  \n项目以单体仓库汇集多个独立应用，覆盖文档、表格、演示、团队沟通、图像与视频编辑、CAD、项目管理、财务、开发工具及游戏等类别；各应用分别面向常见商业软件提供替代方案。\n\n**技术亮点**  \n采用开源、多应用单仓库组织方式，各子项目可单独安装依赖并启动开发环境；仓库要求 Node.js 22.12 或更新版本。具体技术栈与能力随应用而异，例如演示应用使用原生 JavaScript、Vite，并可编辑和导出 `.pptx` 文件。\n\n**适合谁用**  \n适合希望寻找开源软件替代品的个人与团队，也适合关注多领域应用、希望按子项目体验或参与开源开发的用户；不同应用的成熟度和适用范围需分别评估。",
+      "degraded": false
+    },
+    {
+      "id": "lusor-ai/lusor",
+      "owner": "lusor-ai",
+      "name": "lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "stars": 1432,
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "one_liner": "Lusor：让 AI 智能体操作真实手机应用",
+      "detail_md": "**解决什么问题**  \nAI 智能体通常难以直接使用手机上的真实应用。Lusor 提供连接层，让智能体能在用户自己的 iPhone、Android 手机或云端手机上执行任务，并返回执行结果与过程记录。\n\n**核心功能**  \n用户可用自然语言下达任务，让智能体打开应用、点击、输入和滑动；也可直接控制手机，或读取应用页面并提取信息。任务支持实时查看、录制回放、结构化 JSON 输出，以及在需要登录或人工判断时暂停询问。项目提供 API、TypeScript SDK、MCP 服务和应用操作指南。\n\n**技术亮点**  \n支持真实设备与云端手机；将自然语言智能体操作、确定性脚本和精确触控操作整合在统一接口中。SDK 根据 OpenAPI 规范提供类型化请求与响应；任务可持续跟踪，并支持屏幕实时查看和会话延续。\n\n**适合谁用**  \n希望让 AI 自动操作手机应用的开发者、构建智能体与自动化流程的团队，以及需要通过 Claude、ChatGPT、Cursor 等工具调用手机能力的用户。",
+      "degraded": false
+    },
+    {
+      "id": "NVIDIA/warp",
+      "owner": "NVIDIA",
+      "name": "warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "stars": 7867,
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "one_liner": "NVIDIA Warp：面向仿真与机器学习的 Python GPU 编程框架。",
+      "detail_md": "**解决什么问题**  \n为物理仿真、机器人及几何处理等计算密集任务提供高效执行方式，也支持将可微计算纳入机器学习流程。\n\n**核心功能**  \n开发者可用带类型标注的 Python 函数编写 kernel，由 Warp 即时编译后运行于 CPU 或 GPU；提供仿真、机器人、几何处理等领域的计算原语，并支持与 PyTorch、JAX、Paddle 等框架配合。\n\n**技术亮点**  \n以 Python 为编程入口，将函数即时编译为高效 kernel；同一套 kernel 可面向 CPU 或 GPU 执行，且支持自动微分，适用于需要梯度的模拟与优化任务。\n\n**适合谁用**  \n适合从事计算物理、机器人、几何处理与机器学习的开发者和研究人员，尤其是需要 GPU 加速仿真、构建可微计算流程，或将自定义 kernel 接入现有机器学习框架的团队。",
+      "degraded": false
     }
   ]
 }
