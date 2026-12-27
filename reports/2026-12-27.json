@@ -1,0 +1,171 @@
+{
+  "doc_token": "ZibjdNn0VoVge1xXcukcCNRCnR0",
+  "doc_url": "https://my.feishu.cn/docx/ZibjdNn0VoVge1xXcukcCNRCnR0",
+  "items": [
+    {
+      "id": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "stars": 19553,
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "one_liner": "Horizon：聚合信息源并生成个性化 AI 新闻日报。",
+      "detail_md": "**解决什么问题**  \n优质内容分散在订阅源、社区和时间线中，逐条浏览耗时；Horizon 将内容集中采集、筛选和去重，并补充背景与讨论，帮助读者从有限时间里找到值得关注的信息。\n\n**核心功能**  \n支持 RSS、Hacker News、Reddit、Telegram、X、GitHub 等来源；按 Profile 设定评分标准、筛选门槛和内容结构，可生成中英等多语言日报，并通过 Markdown、GitHub Pages、邮件、微信或 Webhook 阅读和接收。\n\n**技术亮点**  \n采用 Profile 驱动的处理流程，依次进行内容路由、评分、阈值筛选、主题去重和配额均衡；处理规则可通过 Markdown 定制，无需修改 Python 代码。既能通过 CLI 运行完整流程，也支持经 MCP 由 AI 助手调用各阶段。\n\n**适合谁用**  \n适合希望定期追踪科技、财经、AI 或其他专业领域动态的个人读者，也适合想统一管理多个信息源、定制筛选与摘要方式，并将日报自动发布或推送到常用渠道的用户。",
+      "degraded": false
+    },
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars": 8010,
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "one_liner": "面向 Codex 的 2D 游戏素材与地图生成工具。",
+      "detail_md": "**解决什么问题**  \n将自然语言创作需求转化为可用于游戏的 2D 角色、动画、特效和地图，减少素材生成与整理的重复工作。\n\n**核心功能**  \n提供 `$generate2dsprite` 与 `$generate2dmap` 两项技能：前者生成角色、动画、道具和特效；后者创建单张或分层地图，并可产出碰撞、区域资料与预览图。\n\n**技术亮点**  \n由 agent 规划素材类型、动画布局及地图流程，Codex 负责图像生成，本地 Python 处理器执行去背、切格、对齐、检查及 PNG/GIF 输出；地图可按需求采用可复用透明道具的分层方案。\n\n**适合谁用**  \n适合使用 Codex 制作 2D 游戏的开发者、独立游戏创作者及原型设计者，尤其适用于需要快速生成像素风角色动画、战斗特效或带碰撞与遮挡信息的地图场景者。",
+      "degraded": false
+    },
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 172952,
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "one_liner": "AI 驱动的 UI/UX 设计技能，为多平台产品提供设计建议与规范。",
+      "detail_md": "**解决什么问题**  \n帮助开发者和设计者减少界面设计中的反复摸索，针对产品类型与需求匹配视觉风格、配色、字体和页面结构，并提醒常见体验问题与设计反模式。\n\n**核心功能**  \n可生成定制化设计系统，提供可搜索的 UI 风格、行业配色、字体组合、图表类型、UX 指南及多技术栈规范；也能通过命令行按领域检索建议，并在交付前检查界面规范。\n\n**技术亮点**  \n内置 BM25 搜索引擎和行业推理规则，根据产品需求组合设计建议；支持 22 种技术栈，并可集成 Claude Code、Cursor、GitHub Copilot 等多种 AI 编程助手。搜索脚本使用 Python 3.x 标准库。\n\n**适合谁用**  \n适合希望借助 AI 快速搭建落地页、仪表板、移动应用或其他产品界面的开发者、设计师与产品团队，尤其适用于需要跨框架参考设计规范、但希望保留自主实现能力的项目。",
+      "degraded": false
+    },
+    {
+      "id": "google/or-tools",
+      "owner": "google",
+      "name": "or-tools",
+      "url": "https://github.com/google/or-tools",
+      "stars": 15286,
+      "description": "Google's Operations Research tools:",
+      "one_liner": "Google OR-Tools：面向组合优化的开源求解工具集",
+      "detail_md": "**解决什么问题**  \nOR-Tools 用于把现实中的资源分配、排程、路径规划等问题转化为数学模型并求解，帮助找到满足约束且优化目标的方案。它覆盖线性与整数规划、约束规划、车辆路径及图网络等问题。\n\n**核心功能**  \n提供 CP-SAT、GLOP、PDLP 等求解器及多种求解器接口；内置背包、装箱、旅行商、车辆路径、最短路径、最大流、最小费用流和线性指派等算法。\n\n**技术亮点**  \n核心以 C++ 编写，支持 Python、C# 和 Java 调用；项目开源、可移植，并提供 Make、CMake 与 Bazel 构建支持，便于集成到不同技术栈。\n\n**适合谁用**  \n适合需要解决运筹优化问题的开发者、研究人员和企业团队，尤其是物流配送、生产排程、资源配置、网络流与组合优化场景。",
+      "degraded": false
+    },
+    {
+      "id": "kalil0321/reverse-api-engineer",
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars": 12837,
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "one_liner": "将浏览器访问的网站流量转化为可复用的类型化 API 客户端。",
+      "detail_md": "**解决什么问题**  \n网站后端接口常缺少文档，手动查看网络请求、整理认证参数并编写客户端耗时；本项目通过捕获浏览器流量，减少这些重复的逆向梳理工作。\n\n**核心功能**  \n支持用户手动操作浏览器，或由 AI 代理自动浏览并采集请求；捕获结果可生成带认证、分页和错误处理的客户端代码，并提供示例与 README。\n\n**技术亮点**  \n提供 Playwright、Chrome DevTools MCP 等浏览器采集方式，以及 Claude、OpenCode、Codex、Copilot、Cursor 等 SDK 选项；输出覆盖 Python、JavaScript、TypeScript、Go 等十种语言。\n\n**适合谁用**  \n适合需要调用未公开或文档不足的网站 API 的开发者，以及处理招聘、电商、登录态后台或内部工具数据的团队；生成代码在用于生产前仍应审查。",
+      "degraded": false
+    },
+    {
+      "id": "anthropics/claude-code-action",
+      "owner": "anthropics",
+      "name": "claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "stars": 11004,
+      "description": "",
+      "one_liner": "面向 GitHub 工作流的 Claude 代码助手",
+      "detail_md": "**解决什么问题**  \n让团队在 GitHub Issues 和 Pull Requests 中直接调用 Claude，减少代码答疑、审查与常见修改的人工往返。\n\n**核心功能**  \n可响应评论中的 `@claude`，也可依照工作流提供的提示词自动执行任务；能够分析代码、审查 PR、回答问题并提交代码修改，还可整合 GitHub 评论、变更和 CI 信息。\n\n**技术亮点**  \n作为 GitHub Action 运行于用户自己的 runner，依据提示词或触发事件自动选择执行模式；支持 Anthropic API、AWS Bedrock、Google Vertex AI、Microsoft Foundry 等认证与模型接入方式，并提供进度跟踪和结构化输出。\n\n**适合谁用**  \n适合在 GitHub 上协作的开发团队、维护者和开源项目，用于 PR 评审、Issue 答疑、文档同步及定制化自动化；配置权限与凭证时应结合项目安全要求。",
+      "degraded": false
+    },
+    {
+      "id": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 26763,
+      "description": "The Open Standard for Generative UI",
+      "one_liner": "面向生成式界面的开源框架，让 AI 输出可交互的 UI。",
+      "detail_md": "**解决什么问题**  \n传统 AI 应用多以文字或预设界面回应，难以针对请求动态组合交互组件。OpenUI 让模型根据应用提供的组件库生成界面，并在生成内容流入时逐步渲染。\n\n**核心功能**  \n核心语言 OpenUI Lang 用简洁的逐行语法描述界面；开发者可定义组件并据此生成模型提示，渲染器解析流式输出。它还提供图表、表单、表格等组件，以及 React、Vue、Svelte、Angular、SwiftUI、Jetpack Compose 等运行时，并支持将界面呈现为 Slack、Teams 等平台的交互消息。\n\n**技术亮点**  \nOpenUI Lang 面向流式生成，界面可随模型输出逐步显示；相较 JSON 格式，项目基准测试显示最多可减少 67% 的令牌用量。组件库限定模型可生成的界面内容；运行时还可处理数据访问、状态与用户交互，让生成后的界面在不调用模型的情况下执行交互。\n\n**适合谁用**  \n适合开发 AI 助手、数据看板、表单及工具型应用的团队，尤其是希望复用自有设计系统、支持多端呈现，或让模型生成可操作界面而不局限于 Markdown 文本的开发者。",
+      "degraded": false
+    },
+    {
+      "id": "alibaba/open-code-review",
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "stars": 61869,
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "one_liner": "OpenCodeReview：结合确定性工程与 AI Agent 的代码审查 CLI 工具",
+      "detail_md": "**解决什么问题**  \n减少代码审查中变更覆盖不全、缺陷定位偏移和审查结果不稳定等问题，帮助团队更可靠地发现代码缺陷。\n\n**核心功能**  \n读取 Git diff，对变更文件进行 AI 审查并生成行级结构化意见；Agent 可读取完整文件、搜索代码库、查看相关变更以补足上下文。`ocr scan` 支持审查整个文件，适用于代码库或目录审计。\n\n**技术亮点**  \n采用确定性工程与 Agent 混合设计：工程逻辑负责文件筛选、关联文件打包和规则匹配，降低遗漏并支持并发审查；独立定位与反思模块提升意见准确性。Agent 专注动态决策和上下文检索，并使用针对审查场景优化的提示词与工具集。\n\n**适合谁用**  \n需要提升审查覆盖率和一致性的个人开发者与团队，尤其适合处理较大变更、审计陌生代码库，或希望在 Claude Code、Codex、Cursor 等 Agent 中接入代码审查能力的用户。",
+      "degraded": false
+    },
+    {
+      "id": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "name": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "stars": 10762,
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "one_liner": "Gemini DemoLab：面向编程代理的创意与研究技能库。",
+      "detail_md": "**解决什么问题**  \n编程代理处理复杂调研或设计网页时，若缺少明确流程与设计指导，成果可能不够可靠、精致或贴合需求。DemoLab 将可复用技能按需提供给代理，避免把所有规则塞进每次提示。\n\n**核心功能**  \n包含 `deep-research` 与 `gemini-frontend-design`：前者组织并行子代理开展多角度研究、核验来源并综合报告；后者指导网站和 Web 应用的设计与构建，覆盖布局、配色、字体、图像及动效。\n\n**技术亮点**  \n技能以轻量、开放的方式封装为工作指引，可按任务调用；研究强调并行调查与基于来源的综合，前端设计则强调视觉方向一致、适配页面场景，并检查响应式呈现与动效偏好。\n\n**适合谁用**  \n适合使用 AI 编程代理的开发者、设计师与研究人员：需要深入调研复杂主题、制作或改版网站界面，或希望为代理补充可重复使用的研究和设计工作流。",
+      "degraded": false
+    },
+    {
+      "id": "future-agi/future-agi",
+      "owner": "future-agi",
+      "name": "future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "stars": 6460,
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "one_liner": "开源的一站式 AI 智能体评测、观测与改进平台。",
+      "detail_md": "**解决什么问题**  \nAI 智能体上线后可能出现幻觉、质量不稳等问题；团队若分别拼接评测、追踪和安全工具，难以形成改进闭环。Future AGI 将模拟、评测、保护、监控与优化整合到同一平台。\n\n**核心功能**  \n支持多轮及语音场景模拟、50 多项评测指标、护栏扫描、跨框架追踪、LLM 网关和提示词优化；生产追踪数据可用于后续改进。\n\n**技术亮点**  \n采用 OpenTelemetry 追踪与 OpenAI 兼容接口，支持 50 多种框架及 100 多个模型提供方；提供 Python、TypeScript 等工具，并可通过 Docker Compose 自托管。\n\n**适合谁用**  \n适合开发和运营客服、语音、RAG、自动化及编程智能体的团队，尤其是希望统一评测与监控、加强上线安全，或需要自行部署和掌控数据的组织。",
+      "degraded": false
+    },
+    {
+      "id": "sergebulaev/linkedin-skills",
+      "owner": "sergebulaev",
+      "name": "linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "stars": 7250,
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "one_liner": "面向 LinkedIn 内容运营的 AI 技能套件",
+      "detail_md": "**解决什么问题**  \n帮助创作者和团队降低撰写、润色、规划及发布 LinkedIn 内容的重复工作，并减少内容风格不自然、互动跟进分散等问题。\n\n**核心功能**  \n提供 10 项专用技能，覆盖帖子与评论撰写、评论回复、内容规划、个人资料优化、员工倡导、互动者分析及 AI 痕迹审查。可读取帖子和评论；发布前先生成草稿并等待用户明确批准。\n\n**技术亮点**  \n面向 Claude Code 和 Codex，以模块化技能协作；可选接入 Apify 读取公开内容、Publora 发布，也支持不配置服务时仅生成可复制草稿。发布流程采用“起草、审核、批准后发布”，避免未经确认直接发帖。\n\n**适合谁用**  \n适合需要稳定经营 LinkedIn 的个人创作者、创业者、营销人员及团队；尤其适用于需要持续产出帖子、参与评论互动、规划内容日历或管理员工倡导项目的人。",
+      "degraded": false
+    },
+    {
+      "id": "meta/astryx",
+      "owner": "meta",
+      "name": "astryx",
+      "url": "https://github.com/meta/astryx",
+      "stars": 37822,
+      "description": "An open source design system that's fully customizable and agent ready",
+      "one_liner": "Astryx：面向人类与 AI 协作开发的开源 React 设计系统",
+      "detail_md": "**解决什么问题**  \nAstryx 为前端项目提供一致、可复用且易定制的界面基础，减少团队从零构建设计规范、组件和页面模式的重复工作。它也致力于让开发者与 AI 助手依据同一套 API、文档和工具构建界面。\n\n**核心功能**  \n提供 150 多个支持无障碍与 TypeScript 的 UI 组件、品牌主题与暗色模式、页面模板及设计令牌；配套 CLI 可搜索组件和文档、生成模板、配置主题并协助升级。组件可组合，必要时还能复制源码到项目中定制。\n\n**技术亮点**  \n基于 React 19+ 与 StyleX，消费者可使用预构建 CSS，无须引入特定构建插件或绑定某种样式方案；支持通过 CSS 自定义属性覆盖主题，也可用 `className` 配合现有 CSS、Tailwind 等工具。CLI 同时提供终端命令、类型化 JSON API 和程序化导入。\n\n**适合谁用**  \n适合使用 React 的前端团队、设计系统维护者，以及希望快速搭建一致界面的开发者；也适合将 AI 编程助手纳入开发流程、希望人和机器共用组件规范与文档的项目。",
+      "degraded": false
+    },
+    {
+      "id": "RxinnotRstar/Rxinns-video-museum",
+      "owner": "RxinnotRstar",
+      "name": "Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "stars": 6306,
+      "description": "收录某些奇怪的视频。",
+      "one_liner": "收录某些奇怪的视频。",
+      "detail_md": "> 注: 未获得 DeepWiki 深度解读, 仅展示简介\n\n收录某些奇怪的视频。",
+      "degraded": true
+    },
+    {
+      "id": "opendatalab/MinerU",
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "stars": 86281,
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "one_liner": "将复杂文档解析为适合 AI 使用的结构化内容",
+      "detail_md": "**解决什么问题**  \nPDF、扫描件和办公文档常包含复杂排版、表格、公式与图片，直接用于搜索、分析或大模型处理并不方便。MinerU 将这些内容解析并转换为机器可读格式，便于后续检索与利用。\n\n**核心功能**  \n支持 PDF、图片及 Word、PPT、Excel 等多种格式，提取文本、表格、公式和图像；输出 Markdown、结构化内容或 JSON。提供命令行、Web 界面、Python SDK 和 HTTP API，也支持文档库检索及按页、段落定位阅读。\n\n**技术亮点**  \n结合 OCR、版面分析与视觉语言模型处理文档，针对不同复杂度提供多档解析模式；支持本地运行与批量处理，并可按硬件使用 CPU、GPU 等推理环境。对扫描和拍照文档，可处理倾斜与透视畸变。\n\n**适合谁用**  \n适合需要批量整理文献、报告、合同及办公文件的研究人员、开发者和企业团队，也适合构建知识库、文档检索系统或 AI Agent 文档阅读流程的用户。",
+      "degraded": false
+    },
+    {
+      "id": "agegr/pi-web",
+      "owner": "agegr",
+      "name": "pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "stars": 9293,
+      "description": "Web UI for the pi coding agent",
+      "one_liner": "Pi Web：pi 编程智能体的本地浏览器工作台",
+      "detail_md": "**解决什么问题**  \n为习惯浏览器操作的开发者提供 pi 智能体界面，无需只在命令行中管理会话、模型和项目资源；同时与 pi 共用本机配置及会话文件，避免两套数据割裂。\n\n**核心功能**  \n按项目浏览、继续、分支、重命名和导出对话，查看上下文占用与花费；浏览和上传项目文件、查看 Git Diff、预览多种格式，并切换 Git worktree。还可在网页中管理模型、Provider 登录、API Key、插件与技能。\n\n**技术亮点**  \n基于 Next.js 提供本地 Web 界面，通过 npm 或 macOS、Windows 桌面应用运行；默认仅监听本机地址。复用 pi 的配置与会话数据，并支持多语言界面、PWA 及扩展插件。\n\n**适合谁用**  \n适合使用 pi coding agent、希望在浏览器中管理 AI 编程会话和项目文件的开发者；尤其适合需要图形化查看对话分支、代码差异及文件预览，并希望与 pi 命令行共享工作状态的人。",
+      "degraded": false
+    }
+  ]
+}
