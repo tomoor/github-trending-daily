@@ -1,0 +1,116 @@
+{
+  "doc_token": "KxuKdn9HgorRGlxeMJGcEeZ5nfc",
+  "doc_url": "https://my.feishu.cn/docx/KxuKdn9HgorRGlxeMJGcEeZ5nfc",
+  "items": [
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars": 10481,
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "one_liner": "将自然语言创意转化为可用于游戏的 2D 素材与地图。",
+      "detail_md": "**解决什么问题**  \n减少游戏开发中制作角色、动画特效及地图素材的重复劳动，并将生成结果整理为便于接入项目的文件。\n\n**核心功能**  \n提供 `$generate2dsprite` 与 `$generate2dmap` 两项技能，可生成角色、NPC、动画帧、法术与特效，也能制作单张或分层地图；需要时还会输出透明道具、碰撞与区域资料、摆放信息及预览图。\n\n**技术亮点**  \n以 Codex 内建图像生成为创作入口，由 agent 规划素材与流程，再用本地 Python 处理器进行去背、切帧、对齐、检查及 PNG/GIF 输出；像素处理按确定性流程执行，地图则按需求选择单图或分层方案。\n\n**适合谁用**  \n适合使用 Codex 的独立游戏开发者、原型制作团队及像素美术创作者，尤其是需要快速准备角色动画、战斗特效或带碰撞与互动区域的 2D 场景者；项目聚焦素材和地图，并非完整游戏制作自动化。",
+      "degraded": false
+    },
+    {
+      "id": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "stars": 22433,
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "one_liner": "AI 驱动的个性化新闻采集、筛选与日报生成工具。",
+      "detail_md": "**解决什么问题**  \n资讯分散在订阅源、社区和社交平台，筛选阅读耗时；Horizon 将内容集中收集、去重和排序，再整理成日报。\n\n**核心功能**  \n支持 RSS、Hacker News、Reddit、Telegram、X、GitHub 等来源；可按 Profile 定义评分标准、筛选阈值和内容结构，并补充背景、历史报道或社区讨论。日报可保存为 Markdown、发布到 GitHub Pages，或通过邮件、微信和 Webhook 推送。\n\n**技术亮点**  \n采用 Profile 驱动的处理流程，覆盖内容路由、评分、阈值筛选、主题去重、配额均衡和多语言生成；Profile 可通过编辑 Markdown 定制，无需修改 Python 代码，也支持 CLI 与 MCP 调用。\n\n**适合谁用**  \n适合需要持续跟踪多类资讯的开发者、研究者、投资关注者及内容创作者，也适合希望自定义选稿规则、自动生成并定时接收个人或团队简报的用户。",
+      "degraded": false
+    },
+    {
+      "id": "thisnick/agent-wechat",
+      "owner": "thisnick",
+      "name": "agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "stars": 3350,
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "one_liner": "面向桌面、命令行与 AI 智能体的开源微信客户端。",
+      "detail_md": "**解决什么问题**  \n让用户不运行官方微信客户端，也能通过桌面应用、命令行、HTTP API 或 AI 智能体使用微信；避免依赖界面模拟和 RPA。\n\n**核心功能**  \n支持私聊与群聊、富媒体消息、语音和视频通话、朋友圈、收藏、联系人及群管理、转账与红包；提供 `wx` CLI、HTTP/WebSocket API、桌面客户端和 OpenClaw 插件。支持读取和写入受支持的官方 Linux 微信 Profile，具体功能有相应限制。\n\n**技术亮点**  \n后端使用 Rust Daemon 统一提供 API，多个客户端共享同一套服务；聊天记录和联系人等主要保存在微信 Profile 中，Daemon 单独保存凭据、任务与事件。纯 Rust 的 `wechat-protocol` 支持异步传输，并可编译到 WebAssembly。\n\n**适合谁用**  \n适合希望在桌面或服务器管理微信、用脚本和 API 自动化处理消息、将微信接入 OpenClaw 智能体的用户，也适合需要在 Rust、Node.js 或 WebAssembly 项目中复用协议与相关库的开发者。",
+      "degraded": false
+    },
+    {
+      "id": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 27646,
+      "description": "Autonomous Hacking Agent for Red Team",
+      "one_liner": "面向授权安全评估的自主红队智能体。",
+      "detail_md": "**解决什么问题**  \nDecepticon 面向传统扫描器难以覆盖的多阶段安全评估任务，帮助团队在明确授权和规则范围内组织测试，而非只输出静态扫描结果。\n\n**核心功能**  \n提供终端 CLI 和专业智能体协作，支持从侦察到漏洞验证等评估环节；结果可保存在工作区与知识图谱中。当前开源版本以 Python CLI 和 Docker Compose 服务栈为主。\n\n**技术亮点**  \n采用 LangGraph 编排，将管理服务与 Kali 沙箱置于隔离网络，并按需启动专项工作负载；每个评估目标可由独立上下文的专业智能体处理。\n\n**适合谁用**  \n适合开展授权红队演练、渗透测试和安全研究的专业团队，也适合希望集成智能体能力的开发者；使用者应确保获得目标系统所有者的明确书面授权。",
+      "degraded": false
+    },
+    {
+      "id": "NVIDIA/warp",
+      "owner": "NVIDIA",
+      "name": "warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "stars": 8579,
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "one_liner": "NVIDIA Warp：面向仿真与机器学习的 Python 加速框架",
+      "detail_md": "**解决什么问题**  \n为需要高性能计算的仿真、机器人和几何处理任务，提供从 Python 编写并运行 CPU/GPU 内核的方式，减少直接编写底层并行代码的负担。\n\n**核心功能**  \n将带类型标注的 Python 函数即时编译为内核，并在 CPU 或 GPU 上执行；提供物理仿真、机器人、几何处理等运算原语，内核可微分，也可用于机器学习流程。\n\n**技术亮点**  \n以 Python 函数定义内核，通过 JIT 编译生成高效代码；支持 CPU 与 GPU 执行，并能与 PyTorch、JAX、Paddle 等框架结合，便于将仿真计算接入机器学习工作流。\n\n**适合谁用**  \n适合开发物理仿真、机器人、几何计算和优化应用的研究人员与工程师，也适合希望在 Python 项目中实现 GPU 加速或可微分仿真，并与机器学习框架协同工作的开发者。",
+      "degraded": false
+    },
+    {
+      "id": "lusor-ai/lusor",
+      "owner": "lusor-ai",
+      "name": "lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "stars": 2447,
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "one_liner": "Lusor让AI代理通过真实手机应用执行任务。",
+      "detail_md": "**解决什么问题**  \nAI代理通常难以直接操作手机上的真实应用，跨应用执行任务也需要处理连接、屏幕读取和点击输入等环节。Lusor提供一套接口，让代理在真实的iPhone、Android手机或云端手机上完成这些操作，并返回执行结果。\n\n**核心功能**  \n用户可用自然语言创建代理并下达任务，实时跟踪执行过程；遇到登录或需要判断的情况，代理可以暂停并向用户提问。项目还支持读取应用页面、执行精确的点击与滑动操作、返回结构化数据和任务录屏。\n\n**技术亮点**  \n提供基于OpenAPI生成、具备类型定义的TypeScript SDK，以及供Claude、ChatGPT、Cursor等工具连接的MCP服务。页面读取可按`app://`地址机械导航；任务执行结果可通过会话读取，手机操作也支持无模型的直接控制。\n\n**适合谁用**  \n适合希望让AI代理操作手机应用的开发者、构建移动端自动化流程的团队，以及想从现有AI应用调用手机能力的用户。可通过SDK、API或MCP接入，也可连接个人手机或使用云端手机。",
+      "degraded": false
+    },
+    {
+      "id": "google/or-tools",
+      "owner": "google",
+      "name": "or-tools",
+      "url": "https://github.com/google/or-tools",
+      "stars": 16425,
+      "description": "Google's Operations Research tools:",
+      "one_liner": "Google OR-Tools 是面向组合优化问题的开源求解工具集。",
+      "detail_md": "**解决什么问题**  \n帮助将复杂决策转化为数学模型，并寻找满足约束、优化目标的方案，适用于排程、资源分配、物流路径和生产计划等问题。\n\n**核心功能**  \n提供约束规划与 CP-SAT、线性规划、混合整数求解器接口，以及背包、装箱、图算法和车辆路径问题求解能力，可用于最短路、流量分配、指派和带时间窗的路线规划。\n\n**技术亮点**  \n以 C++ 实现核心，并提供 Python、C#、Java 封装；支持多种求解器和建模场景，具备跨平台特性，且可通过 Make、CMake、Bazel 构建。\n\n**适合谁用**  \n适合运筹优化、物流供应链、制造排程等领域的工程师与研究人员，也适合希望在应用中集成优化能力的软件开发者；可按熟悉的语言建模并调用求解器。",
+      "degraded": false
+    },
+    {
+      "id": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "stars": 128396,
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "one_liner": "让 AI Agent 通过统一命令搜索和阅读更多互联网平台",
+      "detail_md": "**解决什么问题**  \n许多 CLI Agent 难以访问需要登录的平台、中文网站以及视频字幕等内容，也难以稳定获取结构化信息。Agent Reach 将相关工具整合起来，让 Agent 能触达原本不易访问的数据。\n\n**核心功能**  \n通过 `agent-reach` 搜索和阅读 B站、YouTube、GitHub、V2EX、网页等内容，并支持小红书、雪球、Reddit 等可选渠道；也能读取链接、管理渠道、登录状态及安装更新。\n\n**技术亮点**  \n提供统一命令入口和结构化 JSON 输出；每种平台操作可按顺序调用首选工具，并在失败时尝试备用工具。工具、登录状态和配置集中管理，浏览器渠道共用专用浏览器。\n\n**适合谁用**  \n适合使用 Claude Code、Codex、OpenClaw 等 CLI Agent，希望用自然语言驱动 AI 搜索、阅读多平台内容或获取整理后数据的用户；尤其适用于需要中文平台、登录态内容或视频转录的场景。",
+      "degraded": false
+    },
+    {
+      "id": "opendatalab/MinerU",
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "stars": 88115,
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "one_liner": "MinerU：将复杂文档解析为适合 AI 使用的结构化内容",
+      "detail_md": "**解决什么问题**  \nPDF、扫描件及办公文档常含复杂版式、表格、公式和图片，难以直接用于检索、分析或大模型处理。MinerU 将这些文档转为机器可读内容，减少人工整理成本。\n\n**核心功能**  \n支持 PDF、图片、Word、PPT、Excel、HTML、EPUB、OFD 等格式；可识别文字、表格、公式与图片，并导出 Markdown、结构化内容或 JSON。提供本地批量解析、浏览器核对、Python SDK、HTTP API 和文档库检索。\n\n**技术亮点**  \nPDF 与图片提供 Flash、Basic、Standard、Advanced 四档解析，可按版面复杂度、速度和硬件选择；支持 CPU、CUDA、Apple Silicon MPS 或 WebGPU，并通过版面分析、OCR及模型推理处理复杂文档。\n\n**适合谁用**  \n适合需要处理论文、报告、合同或扫描资料的研究人员、开发者与企业团队，也适合构建文档检索、知识库、数据抽取及 AI Agent 工作流的用户。",
+      "degraded": false
+    },
+    {
+      "id": "sergebulaev/linkedin-skills",
+      "owner": "sergebulaev",
+      "name": "linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "stars": 8753,
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "one_liner": "面向 Claude Code 与 Codex 的 LinkedIn 内容运营技能集",
+      "detail_md": "**解决什么问题**  \n帮助用户降低 LinkedIn 内容创作、互动与规划的重复工作，并在发布前检查文案、减少常见 AI 写作痕迹。\n\n**核心功能**  \n包含 10 项技能，覆盖帖子、评论和回复撰写，文案润色与审核、热门帖开头分析、内容排期、个人资料优化、员工倡导，以及评论回复追踪和互动者受众分析。可选接入 Apify 读取公开内容；接入 Publora 后可发布，默认则由用户复制文案。\n\n**技术亮点**  \n以 Claude Code 和 Codex 技能文件为核心，辅助代码使用纯 Python，参考资料采用 Markdown。操作遵循“解析输入、生成草稿、等待用户批准”的流程；不配置外部服务时仍可生成供复制的文案。\n\n**适合谁用**  \n适合需要持续经营 LinkedIn 的创作者、求职者、创业者、B2B 营销人员及团队；尤其适用于希望借助 Claude Code 或 Codex 辅助写作、互动、规划和受众分析，同时保留发布审核权的用户。",
+      "degraded": false
+    }
+  ]
+}
