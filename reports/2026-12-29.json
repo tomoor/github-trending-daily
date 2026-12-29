@@ -111,6 +111,17 @@
       "one_liner": "面向 Claude Code 与 Codex 的 LinkedIn 内容运营技能集",
       "detail_md": "**解决什么问题**  \n帮助用户降低 LinkedIn 内容创作、互动与规划的重复工作，并在发布前检查文案、减少常见 AI 写作痕迹。\n\n**核心功能**  \n包含 10 项技能，覆盖帖子、评论和回复撰写，文案润色与审核、热门帖开头分析、内容排期、个人资料优化、员工倡导，以及评论回复追踪和互动者受众分析。可选接入 Apify 读取公开内容；接入 Publora 后可发布，默认则由用户复制文案。\n\n**技术亮点**  \n以 Claude Code 和 Codex 技能文件为核心，辅助代码使用纯 Python，参考资料采用 Markdown。操作遵循“解析输入、生成草稿、等待用户批准”的流程；不配置外部服务时仍可生成供复制的文案。\n\n**适合谁用**  \n适合需要持续经营 LinkedIn 的创作者、求职者、创业者、B2B 营销人员及团队；尤其适用于希望借助 Claude Code 或 Codex 辅助写作、互动、规划和受众分析，同时保留发布审核权的用户。",
       "degraded": false
+    },
+    {
+      "id": "yushui2022/Moltskin-Browser",
+      "owner": "yushui2022",
+      "name": "Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "stars": 1673,
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "one_liner": "面向多账号管理与自动化的开源隔离指纹浏览器。",
+      "detail_md": "**解决什么问题**  \n为多账号使用和自动化任务提供彼此隔离的浏览器环境，降低配置、Cookie、代理及浏览器指纹相互混用的问题；同时支持用户在本机管理数据与浏览器配置。\n\n**核心功能**  \n可创建独立浏览器配置，分别设置指纹与代理，并进行批量操作、凭证和 2FA 管理；还提供多窗口同步、AI Agent、MCP、CLI、Playwright 等自动化接入方式。\n\n**技术亮点**  \n项目基于带 C++ 补丁的 Chromium 159，按配置文件隔离系统、硬件、屏幕等指纹；本地服务采用 FastAPI 与 SQLite，并使用系统密钥链或 Windows DPAPI 加密密钥，强调本地优先。\n\n**适合谁用**  \n适合需要管理多个浏览器账号、进行多环境测试或构建合规浏览器自动化流程的个人与团队，也适合希望用 AI Agent、MCP 或 Playwright 驱动隔离浏览器的开发者。",
+      "degraded": false
     }
   ]
 }
