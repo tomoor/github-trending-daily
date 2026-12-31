@@ -1,0 +1,127 @@
+{
+  "doc_token": "Mb8SdABWYoljARxP48FcpHKvnFl",
+  "doc_url": "https://my.feishu.cn/docx/Mb8SdABWYoljARxP48FcpHKvnFl",
+  "items": [
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars": 15667,
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "one_liner": "将自然语言需求转化为可用于游戏的 2D 角色动画与地图资源。",
+      "detail_md": "**解决什么问题**  \n制作游戏素材常需反复规划、生成、去背和整理，地图还可能需要碰撞与分层数据；本项目将这些环节整合为面向 Codex 的工作流，聚焦 2D 资产与地图场景。\n\n**核心功能**  \n提供 `$generate2dsprite` 与 `$generate2dmap` 两项技能，可生成角色、怪物、动画序列、法术特效及单张或分层地图；按需输出透明 PNG、GIF、地图预览、碰撞与区域等资料。\n\n**技术亮点**  \n由 agent 规划素材类型、帧数与布局，Codex 执行图像生成，本地 Python 处理器以确定性流程完成去背、切帧、对齐、检查与导出；地图也可按需求选用轻量或分层流程。\n\n**适合谁用**  \n适合使用 Codex 的独立游戏开发者、原型制作人员及 2D 美术协作者，尤其是需要快速准备像素风角色动画、特效、可复用地图物件或带场景数据的游戏地图的团队。",
+      "degraded": false
+    },
+    {
+      "id": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars": 363313,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "one_liner": "面向 AI 编程代理的工程实践技能库。",
+      "detail_md": "**解决什么问题**  \n针对 AI 代理开发中需求理解偏差、沟通冗长、缺少有效反馈，以及代码库设计复杂等问题，提供可重复使用的工程方法，帮助开发者保留对流程和代码的掌控。\n\n**核心功能**  \n包含需求澄清与文档整理、规格和任务拆解、测试驱动开发、疑难问题诊断、代码审查、架构改进、Issue 分诊及协作交接等技能；既支持手动调用，也有可由代理按任务触发的技能。\n\n**技术亮点**  \n技能以小型、可组合、易调整为设计取向，面向多种模型与代理工具；通过访谈建立共享术语和决策文档，并以红绿重构、自动化测试和分阶段诊断形成反馈闭环。\n\n**适合谁用**  \n适合使用 Claude Code、Codex、GitHub Copilot、Gemini CLI 等 AI 编程代理的开发者，尤其是希望改善需求对齐、开发质量、代码库可维护性或团队工作流的人。",
+      "degraded": false
+    },
+    {
+      "id": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "stars": 55838,
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "one_liner": "Shannon：面向 Web 应用与 API 的开源自主 AI 渗透测试工具",
+      "detail_md": "**解决什么问题**  \n软件发布频繁，传统人工渗透测试难以覆盖每次构建与上线，常规扫描又可能产生未经验证的告警。Shannon 将代码分析与对运行中应用的测试结合，帮助团队更及时地发现可利用的安全漏洞。\n\n**核心功能**  \n分析源代码中的架构、入口、信任边界与数据流，并对运行中的应用及 API 开展侦察和漏洞验证，覆盖注入、XSS、SSRF、认证与授权等问题。仅将能以实际利用证明确认的漏洞纳入报告；支持认证测试、可中断后续跑、CI/CD 集成，并生成 PDF、Markdown、JSON 和 SARIF 报告。\n\n**技术亮点**  \n采用多阶段智能体流程：汇总代码分析与测试候选、去重并进入利用验证，无法复现的候选会被剔除。每次扫描在隔离的临时 Docker 容器中运行；支持自带模型密钥及多种模型服务，结果可用于流水线门禁。\n\n**适合谁用**  \n适合希望在本地或 CI/CD 中定期测试自有 Web 应用和 API 的开发者、安全团队及中小团队。测试会主动执行利用操作，应仅在拥有或获明确授权的沙箱、测试或开发环境中运行。",
+      "degraded": false
+    },
+    {
+      "id": "opendatalab/MinerU",
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "stars": 90344,
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "one_liner": "MinerU：将复杂文档转化为 AI 可用数据",
+      "detail_md": "**解决什么问题**  \nPDF、扫描件和办公文档常包含复杂版式、表格、公式与图片，直接供 AI 阅读或检索时容易丢失结构。MinerU 将这些文档解析为适合后续处理的 Markdown 和结构化数据。\n\n**核心功能**  \n支持 PDF、图片及 Word、PPT、Excel、EPUB、OFD、HTML 等格式；可进行 OCR 与版面解析，提取文本、表格、公式和插图，并导出 Markdown、Structured Content 或 JSON。还提供本地批量转换、WebUI、Python SDK、HTTP API，以及文档库检索和分段续读能力。\n\n**技术亮点**  \nPDF 和图片提供 Flash、Basic、Standard、Advanced 四档解析，可按版面复杂度、速度和设备选择；支持 CPU、CUDA、Apple Silicon MPS 或 WebGPU 部署。档位设计兼顾解析质量与资源需求，适用于不同硬件和文档场景。\n\n**适合谁用**  \n适合需要处理论文、报告、合同、扫描档案等资料的个人与团队，也适合构建文档问答、知识库或 AI Agent 工作流的开发者；可用于单文件转换、本地批处理、应用集成及文档检索。",
+      "degraded": false
+    },
+    {
+      "id": "soxoj/maigret",
+      "owner": "soxoj",
+      "name": "maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "stars": 42729,
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "one_liner": "Maigret：通过用户名发现账号并汇集公开信息的 OSINT 工具",
+      "detail_md": "**解决什么问题**  \n面对同一用户名可能分散在大量网站、难以逐一核查的情况，Maigret 自动搜索相关账号，并从公开页面汇集可提取的信息，帮助研究者形成线索档案。\n\n**核心功能**  \n支持检查一万多个网站，默认扫描流量排名靠前的 500 个站点；可按分类或国家筛选，也能递归搜索发现的用户名和身份标识。工具可提取账号资料及关联账号链接，提供命令行、Web 界面、报告导出和可选 AI 分析。\n\n**技术亮点**  \n使用可自动更新的站点数据库，支持离线回退；可作为 Python 库集成进其他工具和自动化流程，并支持通过 Tor、I2P 或代理访问相关站点。结果可视化为图谱并导出多种格式。\n\n**适合谁用**  \n适合 OSINT 研究人员、安全测试人员、调查与研究团队，以及需要将用户名搜索能力集成到 Python 程序或数据分析流程中的开发者。应仅用于合法、合规的用途。",
+      "degraded": false
+    },
+    {
+      "id": "firecrawl/firecrawl",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": 227069,
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "one_liner": "Firecrawl：将网页内容转化为 AI 可用数据的开源工具。",
+      "detail_md": "**解决什么问题**  \n网页内容分散在不同网站，页面结构复杂，且动态网页不易直接读取。Firecrawl 为 AI 智能体和应用提供统一方式来搜索、读取和操作网页，并将内容整理成适合处理的格式。\n\n**核心功能**  \n支持网页搜索、单页抓取、整站爬取、URL 发现和批量抓取；可输出 Markdown、结构化 JSON、HTML、截图等内容，也支持与网页交互及自动化信息搜集。\n\n**技术亮点**  \n可处理 JavaScript 渲染的动态页面，并提供本地运行、云端服务和自托管服务；通过 API、CLI、MCP 及多语言 SDK 接入 AI 工具与应用，支持把网页内容转换为更精简、易消费的数据。\n\n**适合谁用**  \n适合构建 AI 智能体、RAG 知识库、网页数据采集与研究流程的开发者，也适合需要批量获取网站内容的团队；可按需求选择本地使用、云端 API 或自托管部署。",
+      "degraded": false
+    },
+    {
+      "id": "shinyobjectz/raea",
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "stars": 9188,
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "one_liner": "raea：面向 AI 创作的本地 GPU 渲染引擎",
+      "detail_md": "**解决什么问题**  \n把自然语言创意转化为可运行、可预览和可导出的视听作品，减少在视频、动画、3D 与游戏创作中反复切换工具的负担。项目以 React 和 TypeScript 描述作品，并在本机 GPU 上渲染。\n\n**核心功能**  \n支持视频与动态图形制作、3D 场景构建、游戏实时运行及声音处理；提供桌面应用中的 AI 对话、时间线编辑、作品审阅与反馈，也可通过命令行渲染、播放和检查作品质量。\n\n**技术亮点**  \n作品用 React、TypeScript 编写；渲染引擎基于 Bevy，结合 GPU 合成与硬件编码，并支持离线导出和实时播放。同一份作品代码可渲染成视频、运行成游戏，也能生成单帧供 AI 检查和迭代。\n\n**适合谁用**  \n适合希望借助 AI 制作视频、动态图形、3D 内容或游戏的创作者，也适合熟悉 React、TypeScript，想用代码定义作品并通过本地 GPU 完成渲染的开发者。AI 编程代理可直接编写、渲染和检查项目。",
+      "degraded": false
+    },
+    {
+      "id": "hatchet-dev/hatchet",
+      "owner": "hatchet-dev",
+      "name": "hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "stars": 8664,
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "one_liner": "Hatchet：面向后台任务、AI 代理与持久化工作流的编排平台",
+      "detail_md": "**解决什么问题**  \n应用常需自行处理异步任务的排队、失败重试、状态持久化与运行监控，复杂流程也难以在故障后恢复。Hatchet 将这些能力集中起来，帮助团队可靠地运行长任务和分布式工作流。\n\n**核心功能**  \n支持独立后台任务、DAG 工作流及持久化任务组合；提供自动重试、超时、定时与 Cron 调度、事件触发、并发控制、限流和优先级调度。仪表盘可查看任务运行历史、状态、工作器与日志，并支持告警和指标监控。\n\n**技术亮点**  \n任务及执行状态可持久化，便于故障恢复、追踪和重放；使用 PostgreSQL 作为运行时与可观测性数据的持久层。提供 Python、TypeScript、Go、Ruby SDK，支持 Hatchet Cloud 托管或自行部署，并可通过水平扩展应对规模增长。\n\n**适合谁用**  \n需要可靠异步处理的应用团队、构建 AI 代理或长时间工作流的开发者，以及需要任务调度、数据管道和执行监控的平台团队。尤其适合重视可靠性、可观测性及自托管能力的组织。",
+      "degraded": false
+    },
+    {
+      "id": "bytedance/deer-flow",
+      "owner": "bytedance",
+      "name": "deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "stars": 88110,
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "one_liner": "DeerFlow 是面向复杂任务的开源智能体运行框架，组合子智能体、记忆、沙箱与可扩展技能。",
+      "detail_md": "**解决什么问题**  \n弥补原生大语言模型与可靠、可持续执行的复杂工作流之间的差距，帮助智能体在多轮推理和工具调用中保持连贯，并将复杂任务拆解为可并行处理的子任务。\n\n**核心功能**  \n支持主智能体协调子智能体、按需加载技能与工具、持久化记忆和上下文管理，并通过沙箱执行代码、操作文件；可作为框架构建自定义智能体，也可部署完整应用使用。\n\n**技术亮点**  \n基于 LangGraph 构建智能体运行时，采用 Harness 与应用分层设计；提供 Next.js 聊天界面、Gateway API，并支持扩展技能和工具。\n\n**适合谁用**  \n适合需要构建自定义智能体系统的开发者与团队，也适合希望部署完整应用、处理研究分析、数据任务或其他长流程工作的用户。",
+      "degraded": false
+    },
+    {
+      "id": "physicsdolphin/nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "stars": 7303,
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "one_liner": "面向 NVIDIA GTX 16 至 RTX 40 的 UEFI Tensor 性能解锁工具",
+      "detail_md": "**解决什么问题**  \n针对部分 GeForce 显卡 Tensor 计算吞吐受限的问题，在操作系统及 NVIDIA 驱动加载前执行解锁，让支持的张量计算路径恢复性能。\n\n**核心功能**  \n通过 U 盘启动 UEFI 程序，完成显卡解锁后自动链式引导进入 Windows、Linux 等系统；提供制盘脚本、运行日志和系统内诊断工具。无需刷写 VBIOS，断电后解锁状态清除，每次启动需重新执行。\n\n**技术亮点**  \n利用驱动加载前的 UEFI 阶段执行固件事务，按显卡代际处理解锁流程，并对关键写入进行读回验证；支持 Turing、Ampere GA10x 与 Ada。项目以 Rust 构建 EFI 程序，采用 GPL-2.0 许可。\n\n**适合谁用**  \n适合拥有受支持显卡、熟悉 UEFI 启动和硬件风险，并希望提升 AI 推理或其他 Tensor 工作负载性能的进阶用户。GTX 16 系为理论兼容；Pascal 及更早、GA100 和 RTX 50 系不受支持，具体机型还应核对兼容性与前置条件。",
+      "degraded": false
+    },
+    {
+      "id": "OpenBMB/MiniCPM-o",
+      "owner": "OpenBMB",
+      "name": "MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "stars": 27934,
+      "description": "See, listen, and speak while thinking and acting.",
+      "one_liner": "端侧多模态大模型，支持视觉、语音与实时全双工交互。",
+      "detail_md": "**解决什么问题**  \nMiniCPM-o 面向需要理解多种输入、并进行自然实时交互的应用，减少视觉、语音与文本能力各自割裂带来的使用限制；模型系列重视高性能与高效部署，适用于本地设备运行。\n\n**核心功能**  \n可处理图像、视频、文本和音频，并生成文本与语音；支持中英双语实时语音对话、可配置音色、参考音频声音克隆，以及实时场景中的主动提醒与评论。\n\n**技术亮点**  \n以 MiniCPM-o 4.5 为例，模型总参数量为 9B，采用端到端全模态架构；输入与输出流可在毫秒级时间线上同步处理，实现边看、边听、边说。支持高分辨率图像、视频理解和 30 多种语言，并提供量化及多种推理框架适配。\n\n**适合谁用**  \n适合开发本地多模态助手、实时语音视频交互应用的开发者，也适合希望在手机、Mac 或 GPU 设备上部署模型的个人与团队；研究者可借助相关框架开展模型微调与实验。",
+      "degraded": false
+    }
+  ]
+}
