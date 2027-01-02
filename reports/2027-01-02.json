@@ -166,6 +166,61 @@
       "one_liner": "React Bits：面向创意界面的可定制 React 动效组件集",
       "detail_md": "**解决什么问题**  \n从零制作精致的界面动画与视觉效果耗时较多；React Bits 提供可直接使用、修改的组件，帮助开发者更快提升界面的表现力，而非提供一套通用按钮、输入框等基础控件。\n\n**核心功能**  \n项目收录文本动画、交互动效、UI 组件与动态背景，并提供 Background Studio、Shape Magic、Texture Lab 等创意工具。组件可通过属性定制或直接编辑源码，也可复制代码，或用 shadcn、jsrepo CLI 安装所需组件。\n\n**技术亮点**  \n每个组件提供 JavaScript + CSS、JavaScript + Tailwind、TypeScript + CSS、TypeScript + Tailwind 四种实现；按需复制或安装，不必引入整套组件库。项目强调依赖精简与可摇树优化；不同动效按需使用 GSAP、Motion、three.js 或 ogl 等依赖。\n\n**适合谁用**  \n适合使用 React、希望快速打造更具辨识度的落地页、作品集、产品展示或互动界面的前端开发者与设计工程师，也适合想直接掌控并扩展组件源码的团队。动效较多时应留意性能，并针对移动设备调整效果。",
       "degraded": false
+    },
+    {
+      "id": "shinyobjectz/raea",
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "stars": 10754,
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "one_liner": "面向 AI 创作视频、3D 场景与游戏的本地 GPU 引擎。",
+      "detail_md": "**解决什么问题**  \n让用户能用 AI 已熟悉的 React 与 TypeScript 描述多媒体作品，并在自己的电脑上渲染，减少在不同创作工具间切换的需要。\n\n**核心功能**  \n支持视频与动态图形制作、3D 场景构建、游戏实时运行与导出，以及音频处理；可输出视频、单帧图像，也能检查画面和声音质量。桌面应用提供对话创作、时间线编辑、作品预览和评审反馈。\n\n**技术亮点**  \n以 TypeScript、React 编写作品，由基于 Bevy 的引擎在 GPU 上绘制；同一份代码可用于离线渲染或实时游玩。作品数据可供 AI 检视，支持迭代修正；引擎可在本机运行，无需账号。\n\n**适合谁用**  \n适合希望借助 AI 创作视频、动态图形、3D 内容或游戏的创作者与开发者，也适合想用代码描述作品、自动渲染并反复检查修改的团队。",
+      "degraded": false
+    },
+    {
+      "id": "anefzaoui/misterdownloadmanager",
+      "owner": "anefzaoui",
+      "name": "misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "stars": 29437,
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "one_liner": "免费开源、面向多平台的高速下载管理器",
+      "detail_md": "**解决什么问题**  \n帮助用户集中管理网页文件、视频与种子下载，支持断线续传和浏览器接管下载；为寻找免费 IDM 替代品的用户提供熟悉的操作方式。\n\n**核心功能**  \n支持 HTTP、HTTPS、FTP、代理及多连接下载，并可暂停、恢复、限速、排队和定时下载；集成浏览器扩展、网页视频下载、BitTorrent 与磁力链接，也提供命令行工具和本地自动化 API。\n\n**技术亮点**  \n项目以 Rust 从头构建，开源协议为 GPL-3.0；下载引擎可将文件分段并发下载，具备崩溃安全的续传能力。界面支持 86 种语言，并提供 Windows、Linux 与实验性的 macOS 版本。\n\n**适合谁用**  \n适合希望替代 IDM、需要批量或定时管理下载、从浏览器下载文件或保存网页视频的个人用户；也适合希望通过终端或自动化接口管理任务的进阶用户。",
+      "degraded": false
+    },
+    {
+      "id": "storytold/craft-anything",
+      "owner": "storytold",
+      "name": "craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "stars": 59085,
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "one_liner": "Craft Anything：用 Rust 与 AI 研究并重建网站、应用和游戏。",
+      "detail_md": "**解决什么问题**  \n把观察、理解软件与制作相似版本的过程串联起来；针对网站、应用、游戏等目标收集信息并生成新项目，减少手动分析和反复试错。\n\n**核心功能**  \n按“研究—构建—检查—就绪”推进：研究目标，按需求指定的语言或框架生成项目，再与原件比对并列出差异，支持继续提出修改。提供简单模式与进阶工作台，也可通过 CLI 或 MCP 工具使用引擎。\n\n**技术亮点**  \n核心引擎以纯 Rust 实现，提供 CLI、MCP 与桌面应用；包含多类软件检查工具，并支持净室模式（默认只依据可见信息）和深度模式。可接入编码 agent；纯研究无需 AI。项目目前处于早期 alpha。\n\n**适合谁用**  \n适合想快速制作网站、应用或游戏原型的创作者与开发者，也适合需要检查软件、查看证据或通过 agent 自动化研究与重建流程的技术用户。",
+      "degraded": false
+    },
+    {
+      "id": "stanfordnlp/dspy",
+      "owner": "stanfordnlp",
+      "name": "dspy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "stars": 40298,
+      "description": "DSPy: The framework for programming—not prompting—language models",
+      "one_liner": "DSPy：用可组合的 Python 程序构建并优化语言模型应用",
+      "detail_md": "**解决什么问题**  \nDSPy 旨在减少对脆弱、手工编写提示词的依赖。开发者可以描述语言模型任务与程序结构，再根据任务表现优化提示词和模型权重，便于迭代构建 AI 系统。 \n\n**核心功能**  \n支持将语言模型调用组织成模块化程序，构建分类器、检索增强生成（RAG）流程和 Agent 循环；提供预测、思维链、检索、并行执行等组件，也包含程序优化与评估相关能力。 \n\n**技术亮点**  \n以声明式接口和可组合的 Python 代码表达任务，通过优化算法改进提示词或权重；可将多阶段语言模型调用编译为自我改进的流水线。 \n\n**适合谁用**  \n适合希望用 Python 开发语言模型应用的工程师与研究者，尤其是需要搭建、评估并持续优化分类、RAG 或 Agent 系统的团队。",
+      "degraded": false
+    },
+    {
+      "id": "monicahq/monica",
+      "owner": "monicahq",
+      "name": "monica",
+      "url": "https://github.com/monicahq/monica",
+      "stars": 26774,
+      "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+      "one_liner": "Monica 是开源的私人关系管理工具，帮助你记住生命中重要的人与事。",
+      "detail_md": "**解决什么问题**  \n日常忙碌容易忘记亲友的关系、经历、重要日期及后续联系。Monica 提供私密的个人记录空间，帮助你整理这些信息；它不是社交网络。\n\n**核心功能**  \n为联系人建立个人页面，记录彼此关系与人生事件；通过一次性或年度提醒记住重要日期。联系人页面可用自定义模板调整栏目和字段，也可按不同生活主题分设资料区。\n\n**技术亮点**  \n后端采用 PHP 8.4+ 与 Laravel，前端使用 Blade、Tailwind CSS 和 Alpine.js。支持 CardDAV/CalDAV 联系人与日历同步，并提供 JSON API，方便与其他工具或自有脚本集成。\n\n**适合谁用**  \n适合希望有条理地维护亲友信息、记录相处经历并及时联系的人；也适合重视隐私、希望自行托管服务，或需要将联系人同步至手机和电脑的人。",
+      "degraded": false
     }
   ]
 }
